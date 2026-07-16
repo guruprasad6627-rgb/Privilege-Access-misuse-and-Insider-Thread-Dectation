@@ -1,0 +1,5622 @@
+[
+  {
+    "timestamp": "2026-07-01T08:55:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "action": "LOGOUT",
+    "records_touched": 6,
+    "source_ip": "10.0.4.153",
+    "session_id": "u_sysadmin_1_0_8_55"
+  },
+  {
+    "timestamp": "2026-07-01T08:56:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "action": "LOGIN",
+    "records_touched": 13,
+    "source_ip": "10.0.4.153",
+    "session_id": "u_sysadmin_1_0_8_55"
+  },
+  {
+    "timestamp": "2026-07-01T08:57:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "action": "QUERY_READ",
+    "records_touched": 17,
+    "source_ip": "10.0.3.249",
+    "session_id": "u_sysadmin_1_0_8_55"
+  },
+  {
+    "timestamp": "2026-07-01T10:01:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "action": "LOGIN",
+    "records_touched": 5,
+    "source_ip": "10.0.1.174",
+    "session_id": "u_dba_1_0_10_1"
+  },
+  {
+    "timestamp": "2026-07-01T10:02:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "action": "PASSWORD_RESET",
+    "records_touched": 3,
+    "source_ip": "10.0.5.109",
+    "session_id": "u_dba_1_0_10_1"
+  },
+  {
+    "timestamp": "2026-07-01T10:03:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "action": "LOGIN",
+    "records_touched": 1,
+    "source_ip": "10.0.1.56",
+    "session_id": "u_dba_1_0_10_1"
+  },
+  {
+    "timestamp": "2026-07-01T10:38:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "LOGIN",
+    "records_touched": 4,
+    "source_ip": "10.0.3.225",
+    "session_id": "u_vendor_1_0_10_38"
+  },
+  {
+    "timestamp": "2026-07-01T10:39:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "QUERY_EXPORT",
+    "records_touched": 8,
+    "source_ip": "10.0.1.62",
+    "session_id": "u_vendor_1_0_10_38"
+  },
+  {
+    "timestamp": "2026-07-01T10:40:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "PASSWORD_RESET",
+    "records_touched": 3,
+    "source_ip": "10.0.1.188",
+    "session_id": "u_vendor_1_0_10_38"
+  },
+  {
+    "timestamp": "2026-07-01T10:41:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 3,
+    "source_ip": "10.0.5.197",
+    "session_id": "u_vendor_1_0_10_38"
+  },
+  {
+    "timestamp": "2026-07-01T10:42:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "LOGIN",
+    "records_touched": 5,
+    "source_ip": "10.0.4.243",
+    "session_id": "u_vendor_1_0_10_38"
+  },
+  {
+    "timestamp": "2026-07-01T11:16:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "LOGOUT",
+    "records_touched": 7,
+    "source_ip": "10.0.3.103",
+    "session_id": "u_support_1_0_11_16"
+  },
+  {
+    "timestamp": "2026-07-01T11:17:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_EXPORT",
+    "records_touched": 15,
+    "source_ip": "10.0.5.116",
+    "session_id": "u_support_1_0_11_16"
+  },
+  {
+    "timestamp": "2026-07-01T11:18:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 8,
+    "source_ip": "10.0.2.17",
+    "session_id": "u_support_1_0_11_16"
+  },
+  {
+    "timestamp": "2026-07-01T11:29:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "LOGOUT",
+    "records_touched": 6,
+    "source_ip": "10.0.5.234",
+    "session_id": "u_vendor_1_0_11_29"
+  },
+  {
+    "timestamp": "2026-07-01T11:30:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "LOGIN",
+    "records_touched": 10,
+    "source_ip": "10.0.5.156",
+    "session_id": "u_vendor_1_0_11_29"
+  },
+  {
+    "timestamp": "2026-07-01T11:31:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "QUERY_READ",
+    "records_touched": 5,
+    "source_ip": "10.0.3.196",
+    "session_id": "u_vendor_1_0_11_29"
+  },
+  {
+    "timestamp": "2026-07-01T11:32:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "LOGIN",
+    "records_touched": 18,
+    "source_ip": "10.0.5.236",
+    "session_id": "u_vendor_1_0_11_29"
+  },
+  {
+    "timestamp": "2026-07-01T12:32:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "LOGOUT",
+    "records_touched": 18,
+    "source_ip": "10.0.4.57",
+    "session_id": "u_dba_1_0_12_32"
+  },
+  {
+    "timestamp": "2026-07-01T12:33:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 19,
+    "source_ip": "10.0.3.208",
+    "session_id": "u_dba_1_0_12_32"
+  },
+  {
+    "timestamp": "2026-07-01T12:34:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "LOGIN",
+    "records_touched": 6,
+    "source_ip": "10.0.4.88",
+    "session_id": "u_dba_1_0_12_32"
+  },
+  {
+    "timestamp": "2026-07-01T13:09:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "LOGIN",
+    "records_touched": 3,
+    "source_ip": "10.0.4.25",
+    "session_id": "u_dba_1_0_13_9"
+  },
+  {
+    "timestamp": "2026-07-01T13:10:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "QUERY_EXPORT",
+    "records_touched": 12,
+    "source_ip": "10.0.5.68",
+    "session_id": "u_dba_1_0_13_9"
+  },
+  {
+    "timestamp": "2026-07-01T13:11:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "LOGIN",
+    "records_touched": 15,
+    "source_ip": "10.0.5.32",
+    "session_id": "u_dba_1_0_13_9"
+  },
+  {
+    "timestamp": "2026-07-01T13:12:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "QUERY_READ",
+    "records_touched": 3,
+    "source_ip": "10.0.5.76",
+    "session_id": "u_dba_1_0_13_9"
+  },
+  {
+    "timestamp": "2026-07-01T13:13:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "action": "LOGOUT",
+    "records_touched": 15,
+    "source_ip": "10.0.2.68",
+    "session_id": "u_sysadmin_1_0_13_13"
+  },
+  {
+    "timestamp": "2026-07-01T13:14:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "action": "QUERY_READ",
+    "records_touched": 8,
+    "source_ip": "10.0.5.138",
+    "session_id": "u_sysadmin_1_0_13_13"
+  },
+  {
+    "timestamp": "2026-07-01T13:15:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "action": "QUERY_EXPORT",
+    "records_touched": 19,
+    "source_ip": "10.0.4.230",
+    "session_id": "u_sysadmin_1_0_13_13"
+  },
+  {
+    "timestamp": "2026-07-01T13:16:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "action": "PASSWORD_RESET",
+    "records_touched": 13,
+    "source_ip": "10.0.3.57",
+    "session_id": "u_sysadmin_1_0_13_13"
+  },
+  {
+    "timestamp": "2026-07-01T13:17:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "action": "LOGIN",
+    "records_touched": 17,
+    "source_ip": "10.0.4.24",
+    "session_id": "u_sysadmin_1_0_13_13"
+  },
+  {
+    "timestamp": "2026-07-01T14:01:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 3,
+    "source_ip": "10.0.1.59",
+    "session_id": "u_support_1_0_14_1"
+  },
+  {
+    "timestamp": "2026-07-01T14:02:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 2,
+    "source_ip": "10.0.3.19",
+    "session_id": "u_support_1_0_14_1"
+  },
+  {
+    "timestamp": "2026-07-01T14:03:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "LOGOUT",
+    "records_touched": 8,
+    "source_ip": "10.0.3.172",
+    "session_id": "u_support_1_0_14_1"
+  },
+  {
+    "timestamp": "2026-07-01T16:13:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 16,
+    "source_ip": "10.0.4.49",
+    "session_id": "u_support_1_0_16_13"
+  },
+  {
+    "timestamp": "2026-07-01T16:14:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 4,
+    "source_ip": "10.0.4.91",
+    "session_id": "u_support_1_0_16_13"
+  },
+  {
+    "timestamp": "2026-07-01T16:15:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 14,
+    "source_ip": "10.0.4.222",
+    "session_id": "u_support_1_0_16_13"
+  },
+  {
+    "timestamp": "2026-07-01T16:16:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 4,
+    "source_ip": "10.0.1.104",
+    "session_id": "u_support_1_0_16_13"
+  },
+  {
+    "timestamp": "2026-07-01T16:17:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "LOGOUT",
+    "records_touched": 11,
+    "source_ip": "10.0.1.64",
+    "session_id": "u_support_1_0_16_13"
+  },
+  {
+    "timestamp": "2026-07-01T16:24:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "LOGOUT",
+    "records_touched": 11,
+    "source_ip": "10.0.1.59",
+    "session_id": "u_dba_2_0_16_24"
+  },
+  {
+    "timestamp": "2026-07-01T16:25:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 11,
+    "source_ip": "10.0.4.69",
+    "session_id": "u_dba_2_0_16_24"
+  },
+  {
+    "timestamp": "2026-07-01T16:26:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 7,
+    "source_ip": "10.0.5.225",
+    "session_id": "u_dba_2_0_16_24"
+  },
+  {
+    "timestamp": "2026-07-01T16:40:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_READ",
+    "records_touched": 12,
+    "source_ip": "10.0.2.172",
+    "session_id": "u_dba_2_0_16_40"
+  },
+  {
+    "timestamp": "2026-07-01T16:41:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_EXPORT",
+    "records_touched": 3,
+    "source_ip": "10.0.5.163",
+    "session_id": "u_dba_2_0_16_40"
+  },
+  {
+    "timestamp": "2026-07-01T16:42:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 18,
+    "source_ip": "10.0.2.42",
+    "session_id": "u_dba_2_0_16_40"
+  },
+  {
+    "timestamp": "2026-07-01T16:55:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "action": "LOGOUT",
+    "records_touched": 18,
+    "source_ip": "10.0.3.197",
+    "session_id": "u_sysadmin_1_0_16_55"
+  },
+  {
+    "timestamp": "2026-07-01T16:56:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "action": "LOGOUT",
+    "records_touched": 11,
+    "source_ip": "10.0.1.76",
+    "session_id": "u_sysadmin_1_0_16_55"
+  },
+  {
+    "timestamp": "2026-07-01T18:56:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "LOGOUT",
+    "records_touched": 3,
+    "source_ip": "10.0.1.170",
+    "session_id": "u_dba_2_0_18_56"
+  },
+  {
+    "timestamp": "2026-07-01T18:57:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_READ",
+    "records_touched": 10,
+    "source_ip": "10.0.1.219",
+    "session_id": "u_dba_2_0_18_56"
+  },
+  {
+    "timestamp": "2026-07-01T18:58:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 4,
+    "source_ip": "10.0.4.72",
+    "session_id": "u_dba_2_0_18_56"
+  },
+  {
+    "timestamp": "2026-07-02T09:05:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "QUERY_READ",
+    "records_touched": 16,
+    "source_ip": "10.0.4.55",
+    "session_id": "u_dba_2_1_9_5"
+  },
+  {
+    "timestamp": "2026-07-02T09:06:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 2,
+    "source_ip": "10.0.2.98",
+    "session_id": "u_dba_2_1_9_5"
+  },
+  {
+    "timestamp": "2026-07-02T09:07:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "LOGIN",
+    "records_touched": 13,
+    "source_ip": "10.0.3.238",
+    "session_id": "u_dba_2_1_9_5"
+  },
+  {
+    "timestamp": "2026-07-02T10:47:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "QUERY_READ",
+    "records_touched": 20,
+    "source_ip": "10.0.2.184",
+    "session_id": "u_vendor_1_1_10_47"
+  },
+  {
+    "timestamp": "2026-07-02T10:48:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "QUERY_EXPORT",
+    "records_touched": 7,
+    "source_ip": "10.0.3.130",
+    "session_id": "u_vendor_1_1_10_47"
+  },
+  {
+    "timestamp": "2026-07-02T10:49:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 9,
+    "source_ip": "10.0.1.24",
+    "session_id": "u_vendor_1_1_10_47"
+  },
+  {
+    "timestamp": "2026-07-02T10:50:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "LOGOUT",
+    "records_touched": 14,
+    "source_ip": "10.0.3.12",
+    "session_id": "u_vendor_1_1_10_47"
+  },
+  {
+    "timestamp": "2026-07-02T11:04:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "QUERY_READ",
+    "records_touched": 4,
+    "source_ip": "10.0.5.64",
+    "session_id": "u_dba_2_1_11_4"
+  },
+  {
+    "timestamp": "2026-07-02T11:05:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "PASSWORD_RESET",
+    "records_touched": 20,
+    "source_ip": "10.0.1.159",
+    "session_id": "u_dba_2_1_11_4"
+  },
+  {
+    "timestamp": "2026-07-02T11:06:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "LOGIN",
+    "records_touched": 14,
+    "source_ip": "10.0.5.145",
+    "session_id": "u_dba_2_1_11_4"
+  },
+  {
+    "timestamp": "2026-07-02T11:23:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "action": "QUERY_READ",
+    "records_touched": 18,
+    "source_ip": "10.0.3.157",
+    "session_id": "u_sysadmin_1_1_11_23"
+  },
+  {
+    "timestamp": "2026-07-02T11:24:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "action": "PASSWORD_RESET",
+    "records_touched": 1,
+    "source_ip": "10.0.5.77",
+    "session_id": "u_sysadmin_1_1_11_23"
+  },
+  {
+    "timestamp": "2026-07-02T11:25:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "action": "LOGOUT",
+    "records_touched": 4,
+    "source_ip": "10.0.2.68",
+    "session_id": "u_sysadmin_1_1_11_23"
+  },
+  {
+    "timestamp": "2026-07-02T12:34:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "action": "QUERY_READ",
+    "records_touched": 6,
+    "source_ip": "10.0.3.119",
+    "session_id": "u_dba_1_1_12_34"
+  },
+  {
+    "timestamp": "2026-07-02T12:35:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "action": "QUERY_READ",
+    "records_touched": 3,
+    "source_ip": "10.0.4.207",
+    "session_id": "u_dba_1_1_12_34"
+  },
+  {
+    "timestamp": "2026-07-02T12:36:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "action": "LOGOUT",
+    "records_touched": 4,
+    "source_ip": "10.0.1.167",
+    "session_id": "u_dba_1_1_12_34"
+  },
+  {
+    "timestamp": "2026-07-02T13:59:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "action": "LOGOUT",
+    "records_touched": 11,
+    "source_ip": "10.0.2.68",
+    "session_id": "u_sysadmin_1_1_13_59"
+  },
+  {
+    "timestamp": "2026-07-02T14:00:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 5,
+    "source_ip": "10.0.3.118",
+    "session_id": "u_sysadmin_1_1_13_59"
+  },
+  {
+    "timestamp": "2026-07-02T14:01:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "action": "QUERY_READ",
+    "records_touched": 3,
+    "source_ip": "10.0.1.118",
+    "session_id": "u_sysadmin_1_1_13_59"
+  },
+  {
+    "timestamp": "2026-07-02T14:49:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 15,
+    "source_ip": "10.0.5.181",
+    "session_id": "u_support_1_1_14_49"
+  },
+  {
+    "timestamp": "2026-07-02T14:50:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 18,
+    "source_ip": "10.0.1.29",
+    "session_id": "u_support_1_1_14_49"
+  },
+  {
+    "timestamp": "2026-07-02T14:51:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 5,
+    "source_ip": "10.0.5.10",
+    "session_id": "u_support_1_1_14_49"
+  },
+  {
+    "timestamp": "2026-07-02T14:52:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_READ",
+    "records_touched": 19,
+    "source_ip": "10.0.5.38",
+    "session_id": "u_support_1_1_14_49"
+  },
+  {
+    "timestamp": "2026-07-02T16:18:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 7,
+    "source_ip": "10.0.3.56",
+    "session_id": "u_dba_2_1_16_18"
+  },
+  {
+    "timestamp": "2026-07-02T16:19:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 19,
+    "source_ip": "10.0.5.16",
+    "session_id": "u_dba_2_1_16_18"
+  },
+  {
+    "timestamp": "2026-07-02T16:20:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_EXPORT",
+    "records_touched": 2,
+    "source_ip": "10.0.1.150",
+    "session_id": "u_dba_2_1_16_18"
+  },
+  {
+    "timestamp": "2026-07-02T16:21:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 17,
+    "source_ip": "10.0.5.41",
+    "session_id": "u_dba_2_1_16_18"
+  },
+  {
+    "timestamp": "2026-07-02T16:22:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 17,
+    "source_ip": "10.0.1.218",
+    "session_id": "u_dba_2_1_16_18"
+  },
+  {
+    "timestamp": "2026-07-02T17:36:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "action": "LOGOUT",
+    "records_touched": 7,
+    "source_ip": "10.0.5.68",
+    "session_id": "u_sysadmin_1_1_17_36"
+  },
+  {
+    "timestamp": "2026-07-02T17:37:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "action": "LOGIN",
+    "records_touched": 12,
+    "source_ip": "10.0.1.226",
+    "session_id": "u_sysadmin_1_1_17_36"
+  },
+  {
+    "timestamp": "2026-07-03T08:19:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "action": "QUERY_READ",
+    "records_touched": 19,
+    "source_ip": "10.0.5.168",
+    "session_id": "u_sysadmin_1_2_8_19"
+  },
+  {
+    "timestamp": "2026-07-03T08:20:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "action": "QUERY_EXPORT",
+    "records_touched": 15,
+    "source_ip": "10.0.4.114",
+    "session_id": "u_sysadmin_1_2_8_19"
+  },
+  {
+    "timestamp": "2026-07-03T08:21:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "action": "LOGOUT",
+    "records_touched": 7,
+    "source_ip": "10.0.5.122",
+    "session_id": "u_sysadmin_1_2_8_19"
+  },
+  {
+    "timestamp": "2026-07-03T09:07:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "LOGOUT",
+    "records_touched": 9,
+    "source_ip": "10.0.1.28",
+    "session_id": "u_dba_2_2_9_7"
+  },
+  {
+    "timestamp": "2026-07-03T09:08:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "PASSWORD_RESET",
+    "records_touched": 14,
+    "source_ip": "10.0.3.187",
+    "session_id": "u_dba_2_2_9_7"
+  },
+  {
+    "timestamp": "2026-07-03T09:09:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_READ",
+    "records_touched": 14,
+    "source_ip": "10.0.5.252",
+    "session_id": "u_dba_2_2_9_7"
+  },
+  {
+    "timestamp": "2026-07-03T09:46:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "action": "LOGOUT",
+    "records_touched": 14,
+    "source_ip": "10.0.3.104",
+    "session_id": "u_sysadmin_1_2_9_46"
+  },
+  {
+    "timestamp": "2026-07-03T09:47:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "action": "QUERY_EXPORT",
+    "records_touched": 18,
+    "source_ip": "10.0.2.50",
+    "session_id": "u_sysadmin_1_2_9_46"
+  },
+  {
+    "timestamp": "2026-07-03T09:48:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 13,
+    "source_ip": "10.0.2.158",
+    "session_id": "u_sysadmin_1_2_9_46"
+  },
+  {
+    "timestamp": "2026-07-03T09:49:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "action": "LOGOUT",
+    "records_touched": 10,
+    "source_ip": "10.0.4.141",
+    "session_id": "u_sysadmin_1_2_9_46"
+  },
+  {
+    "timestamp": "2026-07-03T10:24:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "LOGIN",
+    "records_touched": 7,
+    "source_ip": "10.0.4.90",
+    "session_id": "u_dba_2_2_10_24"
+  },
+  {
+    "timestamp": "2026-07-03T10:25:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "QUERY_EXPORT",
+    "records_touched": 8,
+    "source_ip": "10.0.2.7",
+    "session_id": "u_dba_2_2_10_24"
+  },
+  {
+    "timestamp": "2026-07-03T10:26:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "QUERY_READ",
+    "records_touched": 13,
+    "source_ip": "10.0.3.72",
+    "session_id": "u_dba_2_2_10_24"
+  },
+  {
+    "timestamp": "2026-07-03T10:27:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "LOGIN",
+    "records_touched": 9,
+    "source_ip": "10.0.3.165",
+    "session_id": "u_dba_2_2_10_24"
+  },
+  {
+    "timestamp": "2026-07-03T10:28:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "LOGOUT",
+    "records_touched": 13,
+    "source_ip": "10.0.5.85",
+    "session_id": "u_dba_2_2_10_24"
+  },
+  {
+    "timestamp": "2026-07-03T11:02:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "action": "LOGIN",
+    "records_touched": 12,
+    "source_ip": "10.0.2.175",
+    "session_id": "u_dba_1_2_11_2"
+  },
+  {
+    "timestamp": "2026-07-03T11:03:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "action": "QUERY_READ",
+    "records_touched": 4,
+    "source_ip": "10.0.3.200",
+    "session_id": "u_dba_1_2_11_2"
+  },
+  {
+    "timestamp": "2026-07-03T11:04:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "action": "PASSWORD_RESET",
+    "records_touched": 14,
+    "source_ip": "10.0.5.192",
+    "session_id": "u_dba_1_2_11_2"
+  },
+  {
+    "timestamp": "2026-07-03T11:05:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "action": "LOGIN",
+    "records_touched": 8,
+    "source_ip": "10.0.2.250",
+    "session_id": "u_dba_1_2_11_2"
+  },
+  {
+    "timestamp": "2026-07-03T11:42:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "LOGOUT",
+    "records_touched": 20,
+    "source_ip": "10.0.3.24",
+    "session_id": "u_vendor_1_2_11_42"
+  },
+  {
+    "timestamp": "2026-07-03T11:43:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "QUERY_READ",
+    "records_touched": 10,
+    "source_ip": "10.0.2.207",
+    "session_id": "u_vendor_1_2_11_42"
+  },
+  {
+    "timestamp": "2026-07-03T11:44:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "QUERY_READ",
+    "records_touched": 5,
+    "source_ip": "10.0.1.12",
+    "session_id": "u_vendor_1_2_11_42"
+  },
+  {
+    "timestamp": "2026-07-03T11:45:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "LOGIN",
+    "records_touched": 16,
+    "source_ip": "10.0.5.218",
+    "session_id": "u_vendor_1_2_11_42"
+  },
+  {
+    "timestamp": "2026-07-03T11:56:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "action": "LOGIN",
+    "records_touched": 11,
+    "source_ip": "10.0.4.206",
+    "session_id": "u_dba_1_2_11_56"
+  },
+  {
+    "timestamp": "2026-07-03T11:57:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "action": "LOGOUT",
+    "records_touched": 8,
+    "source_ip": "10.0.3.41",
+    "session_id": "u_dba_1_2_11_56"
+  },
+  {
+    "timestamp": "2026-07-03T14:15:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "LOGIN",
+    "records_touched": 15,
+    "source_ip": "10.0.5.253",
+    "session_id": "u_vendor_1_2_14_15"
+  },
+  {
+    "timestamp": "2026-07-03T14:16:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "PASSWORD_RESET",
+    "records_touched": 20,
+    "source_ip": "10.0.3.244",
+    "session_id": "u_vendor_1_2_14_15"
+  },
+  {
+    "timestamp": "2026-07-03T14:17:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 20,
+    "source_ip": "10.0.5.110",
+    "session_id": "u_vendor_1_2_14_15"
+  },
+  {
+    "timestamp": "2026-07-03T14:18:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "PASSWORD_RESET",
+    "records_touched": 15,
+    "source_ip": "10.0.2.191",
+    "session_id": "u_vendor_1_2_14_15"
+  },
+  {
+    "timestamp": "2026-07-03T14:19:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "QUERY_READ",
+    "records_touched": 15,
+    "source_ip": "10.0.3.193",
+    "session_id": "u_vendor_1_2_14_15"
+  },
+  {
+    "timestamp": "2026-07-03T16:04:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "LOGOUT",
+    "records_touched": 19,
+    "source_ip": "10.0.2.184",
+    "session_id": "u_vendor_1_2_16_4"
+  },
+  {
+    "timestamp": "2026-07-03T16:05:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 16,
+    "source_ip": "10.0.4.63",
+    "session_id": "u_vendor_1_2_16_4"
+  },
+  {
+    "timestamp": "2026-07-03T16:06:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "QUERY_READ",
+    "records_touched": 1,
+    "source_ip": "10.0.1.200",
+    "session_id": "u_vendor_1_2_16_4"
+  },
+  {
+    "timestamp": "2026-07-03T16:07:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 8,
+    "source_ip": "10.0.2.206",
+    "session_id": "u_vendor_1_2_16_4"
+  },
+  {
+    "timestamp": "2026-07-03T16:08:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "LOGOUT",
+    "records_touched": 17,
+    "source_ip": "10.0.4.13",
+    "session_id": "u_vendor_1_2_16_4"
+  },
+  {
+    "timestamp": "2026-07-03T17:07:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_READ",
+    "records_touched": 2,
+    "source_ip": "10.0.4.1",
+    "session_id": "u_dba_2_2_17_7"
+  },
+  {
+    "timestamp": "2026-07-03T17:08:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "PASSWORD_RESET",
+    "records_touched": 18,
+    "source_ip": "10.0.2.94",
+    "session_id": "u_dba_2_2_17_7"
+  },
+  {
+    "timestamp": "2026-07-03T17:09:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_READ",
+    "records_touched": 3,
+    "source_ip": "10.0.3.160",
+    "session_id": "u_dba_2_2_17_7"
+  },
+  {
+    "timestamp": "2026-07-03T19:17:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_READ",
+    "records_touched": 15,
+    "source_ip": "10.0.1.183",
+    "session_id": "u_support_1_2_19_17"
+  },
+  {
+    "timestamp": "2026-07-03T19:18:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_EXPORT",
+    "records_touched": 8,
+    "source_ip": "10.0.3.86",
+    "session_id": "u_support_1_2_19_17"
+  },
+  {
+    "timestamp": "2026-07-03T19:19:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_READ",
+    "records_touched": 18,
+    "source_ip": "10.0.1.36",
+    "session_id": "u_support_1_2_19_17"
+  },
+  {
+    "timestamp": "2026-07-04T09:54:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 12,
+    "source_ip": "10.0.3.193",
+    "session_id": "u_dba_2_3_9_54"
+  },
+  {
+    "timestamp": "2026-07-04T09:55:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 14,
+    "source_ip": "10.0.5.192",
+    "session_id": "u_dba_2_3_9_54"
+  },
+  {
+    "timestamp": "2026-07-04T09:56:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "PASSWORD_RESET",
+    "records_touched": 20,
+    "source_ip": "10.0.2.125",
+    "session_id": "u_dba_2_3_9_54"
+  },
+  {
+    "timestamp": "2026-07-04T09:57:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_READ",
+    "records_touched": 9,
+    "source_ip": "10.0.4.125",
+    "session_id": "u_dba_2_3_9_54"
+  },
+  {
+    "timestamp": "2026-07-04T09:58:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 13,
+    "source_ip": "10.0.3.172",
+    "session_id": "u_dba_2_3_9_54"
+  },
+  {
+    "timestamp": "2026-07-04T11:53:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "action": "LOGIN",
+    "records_touched": 5,
+    "source_ip": "10.0.4.172",
+    "session_id": "u_sysadmin_1_3_11_53"
+  },
+  {
+    "timestamp": "2026-07-04T11:54:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "action": "LOGIN",
+    "records_touched": 19,
+    "source_ip": "10.0.2.120",
+    "session_id": "u_sysadmin_1_3_11_53"
+  },
+  {
+    "timestamp": "2026-07-04T11:55:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "action": "LOGOUT",
+    "records_touched": 9,
+    "source_ip": "10.0.3.43",
+    "session_id": "u_sysadmin_1_3_11_53"
+  },
+  {
+    "timestamp": "2026-07-04T12:24:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "LOGIN",
+    "records_touched": 14,
+    "source_ip": "10.0.4.85",
+    "session_id": "u_dba_1_3_12_24"
+  },
+  {
+    "timestamp": "2026-07-04T12:25:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "PASSWORD_RESET",
+    "records_touched": 15,
+    "source_ip": "10.0.4.16",
+    "session_id": "u_dba_1_3_12_24"
+  },
+  {
+    "timestamp": "2026-07-04T12:26:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "LOGIN",
+    "records_touched": 14,
+    "source_ip": "10.0.4.232",
+    "session_id": "u_dba_1_3_12_24"
+  },
+  {
+    "timestamp": "2026-07-04T14:21:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_READ",
+    "records_touched": 9,
+    "source_ip": "10.0.1.121",
+    "session_id": "u_dba_2_3_14_21"
+  },
+  {
+    "timestamp": "2026-07-04T14:22:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 18,
+    "source_ip": "10.0.1.244",
+    "session_id": "u_dba_2_3_14_21"
+  },
+  {
+    "timestamp": "2026-07-04T14:23:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_EXPORT",
+    "records_touched": 8,
+    "source_ip": "10.0.1.200",
+    "session_id": "u_dba_2_3_14_21"
+  },
+  {
+    "timestamp": "2026-07-04T14:24:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "LOGOUT",
+    "records_touched": 2,
+    "source_ip": "10.0.1.244",
+    "session_id": "u_dba_2_3_14_21"
+  },
+  {
+    "timestamp": "2026-07-04T14:27:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "LOGOUT",
+    "records_touched": 11,
+    "source_ip": "10.0.1.218",
+    "session_id": "u_vendor_1_3_14_27"
+  },
+  {
+    "timestamp": "2026-07-04T14:28:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "QUERY_READ",
+    "records_touched": 16,
+    "source_ip": "10.0.1.111",
+    "session_id": "u_vendor_1_3_14_27"
+  },
+  {
+    "timestamp": "2026-07-04T14:47:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "QUERY_READ",
+    "records_touched": 4,
+    "source_ip": "10.0.5.7",
+    "session_id": "u_vendor_1_3_14_47"
+  },
+  {
+    "timestamp": "2026-07-04T14:48:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "QUERY_EXPORT",
+    "records_touched": 19,
+    "source_ip": "10.0.4.102",
+    "session_id": "u_vendor_1_3_14_47"
+  },
+  {
+    "timestamp": "2026-07-04T14:49:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "LOGOUT",
+    "records_touched": 7,
+    "source_ip": "10.0.1.152",
+    "session_id": "u_vendor_1_3_14_47"
+  },
+  {
+    "timestamp": "2026-07-04T15:46:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "LOGIN",
+    "records_touched": 20,
+    "source_ip": "10.0.5.7",
+    "session_id": "u_dba_2_3_15_46"
+  },
+  {
+    "timestamp": "2026-07-04T15:47:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 19,
+    "source_ip": "10.0.5.170",
+    "session_id": "u_dba_2_3_15_46"
+  },
+  {
+    "timestamp": "2026-07-04T15:48:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "LOGIN",
+    "records_touched": 3,
+    "source_ip": "10.0.4.35",
+    "session_id": "u_dba_2_3_15_46"
+  },
+  {
+    "timestamp": "2026-07-04T15:49:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 6,
+    "source_ip": "10.0.1.67",
+    "session_id": "u_dba_2_3_15_46"
+  },
+  {
+    "timestamp": "2026-07-04T15:50:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "QUERY_READ",
+    "records_touched": 11,
+    "source_ip": "10.0.2.117",
+    "session_id": "u_dba_2_3_15_46"
+  },
+  {
+    "timestamp": "2026-07-04T15:53:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "LOGOUT",
+    "records_touched": 10,
+    "source_ip": "10.0.5.207",
+    "session_id": "u_vendor_1_3_15_53"
+  },
+  {
+    "timestamp": "2026-07-04T15:54:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "LOGIN",
+    "records_touched": 19,
+    "source_ip": "10.0.1.89",
+    "session_id": "u_vendor_1_3_15_53"
+  },
+  {
+    "timestamp": "2026-07-04T18:17:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 9,
+    "source_ip": "10.0.4.63",
+    "session_id": "u_support_1_3_18_17"
+  },
+  {
+    "timestamp": "2026-07-04T18:18:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 19,
+    "source_ip": "10.0.5.172",
+    "session_id": "u_support_1_3_18_17"
+  },
+  {
+    "timestamp": "2026-07-04T18:19:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_READ",
+    "records_touched": 11,
+    "source_ip": "10.0.1.127",
+    "session_id": "u_support_1_3_18_17"
+  },
+  {
+    "timestamp": "2026-07-04T19:57:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_READ",
+    "records_touched": 6,
+    "source_ip": "10.0.5.248",
+    "session_id": "u_support_1_3_19_57"
+  },
+  {
+    "timestamp": "2026-07-04T19:58:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_EXPORT",
+    "records_touched": 20,
+    "source_ip": "10.0.5.199",
+    "session_id": "u_support_1_3_19_57"
+  },
+  {
+    "timestamp": "2026-07-04T19:59:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_READ",
+    "records_touched": 15,
+    "source_ip": "10.0.4.212",
+    "session_id": "u_support_1_3_19_57"
+  },
+  {
+    "timestamp": "2026-07-05T09:35:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "action": "LOGOUT",
+    "records_touched": 13,
+    "source_ip": "10.0.4.233",
+    "session_id": "u_sysadmin_1_4_9_35"
+  },
+  {
+    "timestamp": "2026-07-05T09:36:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 10,
+    "source_ip": "10.0.5.254",
+    "session_id": "u_sysadmin_1_4_9_35"
+  },
+  {
+    "timestamp": "2026-07-05T09:37:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "action": "QUERY_READ",
+    "records_touched": 10,
+    "source_ip": "10.0.5.159",
+    "session_id": "u_sysadmin_1_4_9_35"
+  },
+  {
+    "timestamp": "2026-07-05T10:17:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "action": "LOGOUT",
+    "records_touched": 10,
+    "source_ip": "10.0.2.164",
+    "session_id": "u_sysadmin_1_4_10_17"
+  },
+  {
+    "timestamp": "2026-07-05T10:18:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "action": "QUERY_READ",
+    "records_touched": 4,
+    "source_ip": "10.0.1.147",
+    "session_id": "u_sysadmin_1_4_10_17"
+  },
+  {
+    "timestamp": "2026-07-05T11:31:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "QUERY_READ",
+    "records_touched": 11,
+    "source_ip": "10.0.3.226",
+    "session_id": "u_dba_1_4_11_31"
+  },
+  {
+    "timestamp": "2026-07-05T11:32:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "PASSWORD_RESET",
+    "records_touched": 9,
+    "source_ip": "10.0.5.3",
+    "session_id": "u_dba_1_4_11_31"
+  },
+  {
+    "timestamp": "2026-07-05T11:33:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "PASSWORD_RESET",
+    "records_touched": 7,
+    "source_ip": "10.0.1.62",
+    "session_id": "u_dba_1_4_11_31"
+  },
+  {
+    "timestamp": "2026-07-05T11:34:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "LOGOUT",
+    "records_touched": 14,
+    "source_ip": "10.0.4.143",
+    "session_id": "u_dba_1_4_11_31"
+  },
+  {
+    "timestamp": "2026-07-05T12:30:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "action": "QUERY_READ",
+    "records_touched": 6,
+    "source_ip": "10.0.1.65",
+    "session_id": "u_sysadmin_1_4_12_30"
+  },
+  {
+    "timestamp": "2026-07-05T12:31:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 4,
+    "source_ip": "10.0.1.103",
+    "session_id": "u_sysadmin_1_4_12_30"
+  },
+  {
+    "timestamp": "2026-07-05T12:32:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 3,
+    "source_ip": "10.0.5.162",
+    "session_id": "u_sysadmin_1_4_12_30"
+  },
+  {
+    "timestamp": "2026-07-05T12:33:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "action": "LOGIN",
+    "records_touched": 5,
+    "source_ip": "10.0.2.208",
+    "session_id": "u_sysadmin_1_4_12_30"
+  },
+  {
+    "timestamp": "2026-07-05T12:34:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "action": "LOGOUT",
+    "records_touched": 10,
+    "source_ip": "10.0.1.64",
+    "session_id": "u_sysadmin_1_4_12_30"
+  },
+  {
+    "timestamp": "2026-07-05T12:41:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 3,
+    "source_ip": "10.0.1.43",
+    "session_id": "u_support_1_4_12_41"
+  },
+  {
+    "timestamp": "2026-07-05T12:42:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_EXPORT",
+    "records_touched": 20,
+    "source_ip": "10.0.5.236",
+    "session_id": "u_support_1_4_12_41"
+  },
+  {
+    "timestamp": "2026-07-05T12:43:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_EXPORT",
+    "records_touched": 15,
+    "source_ip": "10.0.1.120",
+    "session_id": "u_support_1_4_12_41"
+  },
+  {
+    "timestamp": "2026-07-05T12:44:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "action": "QUERY_READ",
+    "records_touched": 1,
+    "source_ip": "10.0.1.76",
+    "session_id": "u_dba_1_4_12_44"
+  },
+  {
+    "timestamp": "2026-07-05T12:44:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "LOGOUT",
+    "records_touched": 10,
+    "source_ip": "10.0.4.242",
+    "session_id": "u_support_1_4_12_41"
+  },
+  {
+    "timestamp": "2026-07-05T12:45:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "action": "QUERY_READ",
+    "records_touched": 13,
+    "source_ip": "10.0.2.79",
+    "session_id": "u_dba_1_4_12_44"
+  },
+  {
+    "timestamp": "2026-07-05T12:46:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "action": "PASSWORD_RESET",
+    "records_touched": 12,
+    "source_ip": "10.0.4.142",
+    "session_id": "u_dba_1_4_12_44"
+  },
+  {
+    "timestamp": "2026-07-05T12:47:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "action": "PASSWORD_RESET",
+    "records_touched": 12,
+    "source_ip": "10.0.4.191",
+    "session_id": "u_dba_1_4_12_44"
+  },
+  {
+    "timestamp": "2026-07-05T12:48:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "action": "LOGOUT",
+    "records_touched": 11,
+    "source_ip": "10.0.3.180",
+    "session_id": "u_dba_1_4_12_44"
+  },
+  {
+    "timestamp": "2026-07-05T13:19:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 7,
+    "source_ip": "10.0.3.31",
+    "session_id": "u_dba_2_4_13_19"
+  },
+  {
+    "timestamp": "2026-07-05T13:20:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "PASSWORD_RESET",
+    "records_touched": 6,
+    "source_ip": "10.0.2.56",
+    "session_id": "u_dba_2_4_13_19"
+  },
+  {
+    "timestamp": "2026-07-05T13:21:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "LOGOUT",
+    "records_touched": 16,
+    "source_ip": "10.0.3.186",
+    "session_id": "u_dba_2_4_13_19"
+  },
+  {
+    "timestamp": "2026-07-05T14:47:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "LOGOUT",
+    "records_touched": 7,
+    "source_ip": "10.0.3.170",
+    "session_id": "u_vendor_1_4_14_47"
+  },
+  {
+    "timestamp": "2026-07-05T14:48:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "LOGIN",
+    "records_touched": 6,
+    "source_ip": "10.0.2.45",
+    "session_id": "u_vendor_1_4_14_47"
+  },
+  {
+    "timestamp": "2026-07-05T14:49:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "LOGOUT",
+    "records_touched": 3,
+    "source_ip": "10.0.2.1",
+    "session_id": "u_vendor_1_4_14_47"
+  },
+  {
+    "timestamp": "2026-07-05T16:44:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 8,
+    "source_ip": "10.0.3.181",
+    "session_id": "u_support_1_4_16_44"
+  },
+  {
+    "timestamp": "2026-07-05T16:45:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_EXPORT",
+    "records_touched": 15,
+    "source_ip": "10.0.1.176",
+    "session_id": "u_support_1_4_16_44"
+  },
+  {
+    "timestamp": "2026-07-05T16:46:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_READ",
+    "records_touched": 9,
+    "source_ip": "10.0.5.170",
+    "session_id": "u_support_1_4_16_44"
+  },
+  {
+    "timestamp": "2026-07-05T16:47:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 14,
+    "source_ip": "10.0.1.140",
+    "session_id": "u_support_1_4_16_44"
+  },
+  {
+    "timestamp": "2026-07-05T18:48:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 10,
+    "source_ip": "10.0.2.93",
+    "session_id": "u_dba_2_4_18_48"
+  },
+  {
+    "timestamp": "2026-07-05T18:49:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 10,
+    "source_ip": "10.0.1.182",
+    "session_id": "u_dba_2_4_18_48"
+  },
+  {
+    "timestamp": "2026-07-06T11:30:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "action": "LOGIN",
+    "records_touched": 19,
+    "source_ip": "10.0.4.163",
+    "session_id": "u_dba_1_5_11_30"
+  },
+  {
+    "timestamp": "2026-07-06T11:31:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 3,
+    "source_ip": "10.0.4.90",
+    "session_id": "u_dba_1_5_11_30"
+  },
+  {
+    "timestamp": "2026-07-06T11:32:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 11,
+    "source_ip": "10.0.3.172",
+    "session_id": "u_dba_1_5_11_30"
+  },
+  {
+    "timestamp": "2026-07-06T11:33:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "action": "LOGIN",
+    "records_touched": 6,
+    "source_ip": "10.0.3.106",
+    "session_id": "u_dba_1_5_11_30"
+  },
+  {
+    "timestamp": "2026-07-06T12:59:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "QUERY_READ",
+    "records_touched": 10,
+    "source_ip": "10.0.5.149",
+    "session_id": "u_vendor_1_5_12_59"
+  },
+  {
+    "timestamp": "2026-07-06T13:00:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "LOGOUT",
+    "records_touched": 16,
+    "source_ip": "10.0.2.115",
+    "session_id": "u_vendor_1_5_12_59"
+  },
+  {
+    "timestamp": "2026-07-06T14:30:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "LOGOUT",
+    "records_touched": 18,
+    "source_ip": "10.0.4.117",
+    "session_id": "u_vendor_1_5_14_30"
+  },
+  {
+    "timestamp": "2026-07-06T14:31:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "QUERY_EXPORT",
+    "records_touched": 7,
+    "source_ip": "10.0.2.147",
+    "session_id": "u_vendor_1_5_14_30"
+  },
+  {
+    "timestamp": "2026-07-06T14:32:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 8,
+    "source_ip": "10.0.4.12",
+    "session_id": "u_vendor_1_5_14_30"
+  },
+  {
+    "timestamp": "2026-07-06T14:33:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "QUERY_READ",
+    "records_touched": 16,
+    "source_ip": "10.0.4.99",
+    "session_id": "u_vendor_1_5_14_30"
+  },
+  {
+    "timestamp": "2026-07-06T15:59:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "action": "QUERY_READ",
+    "records_touched": 16,
+    "source_ip": "10.0.4.63",
+    "session_id": "u_sysadmin_1_5_15_59"
+  },
+  {
+    "timestamp": "2026-07-06T16:00:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 18,
+    "source_ip": "10.0.2.99",
+    "session_id": "u_sysadmin_1_5_15_59"
+  },
+  {
+    "timestamp": "2026-07-06T16:00:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "LOGOUT",
+    "records_touched": 5,
+    "source_ip": "10.0.1.121",
+    "session_id": "u_support_1_5_16_0"
+  },
+  {
+    "timestamp": "2026-07-06T16:01:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "action": "QUERY_READ",
+    "records_touched": 20,
+    "source_ip": "10.0.5.192",
+    "session_id": "u_sysadmin_1_5_15_59"
+  },
+  {
+    "timestamp": "2026-07-06T16:01:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_EXPORT",
+    "records_touched": 11,
+    "source_ip": "10.0.5.178",
+    "session_id": "u_support_1_5_16_0"
+  },
+  {
+    "timestamp": "2026-07-06T16:02:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "action": "LOGIN",
+    "records_touched": 3,
+    "source_ip": "10.0.3.198",
+    "session_id": "u_sysadmin_1_5_15_59"
+  },
+  {
+    "timestamp": "2026-07-06T16:02:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 3,
+    "source_ip": "10.0.3.219",
+    "session_id": "u_support_1_5_16_0"
+  },
+  {
+    "timestamp": "2026-07-06T16:03:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "PASSWORD_RESET",
+    "records_touched": 13,
+    "source_ip": "10.0.3.161",
+    "session_id": "u_support_1_5_16_0"
+  },
+  {
+    "timestamp": "2026-07-06T16:04:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "LOGOUT",
+    "records_touched": 16,
+    "source_ip": "10.0.5.10",
+    "session_id": "u_support_1_5_16_0"
+  },
+  {
+    "timestamp": "2026-07-06T16:18:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_READ",
+    "records_touched": 3,
+    "source_ip": "10.0.3.65",
+    "session_id": "u_dba_2_5_16_18"
+  },
+  {
+    "timestamp": "2026-07-06T16:19:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_READ",
+    "records_touched": 4,
+    "source_ip": "10.0.4.222",
+    "session_id": "u_dba_2_5_16_18"
+  },
+  {
+    "timestamp": "2026-07-06T17:34:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "action": "LOGIN",
+    "records_touched": 20,
+    "source_ip": "10.0.1.228",
+    "session_id": "u_dba_1_5_17_34"
+  },
+  {
+    "timestamp": "2026-07-06T17:35:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 11,
+    "source_ip": "10.0.5.65",
+    "session_id": "u_dba_1_5_17_34"
+  },
+  {
+    "timestamp": "2026-07-06T17:36:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "action": "LOGIN",
+    "records_touched": 3,
+    "source_ip": "10.0.2.247",
+    "session_id": "u_dba_1_5_17_34"
+  },
+  {
+    "timestamp": "2026-07-06T17:37:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "action": "PASSWORD_RESET",
+    "records_touched": 19,
+    "source_ip": "10.0.1.196",
+    "session_id": "u_dba_1_5_17_34"
+  },
+  {
+    "timestamp": "2026-07-06T17:38:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "action": "LOGOUT",
+    "records_touched": 9,
+    "source_ip": "10.0.5.11",
+    "session_id": "u_dba_1_5_17_34"
+  },
+  {
+    "timestamp": "2026-07-06T17:52:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "QUERY_READ",
+    "records_touched": 2,
+    "source_ip": "10.0.2.133",
+    "session_id": "u_dba_2_5_17_52"
+  },
+  {
+    "timestamp": "2026-07-06T17:53:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "QUERY_EXPORT",
+    "records_touched": 20,
+    "source_ip": "10.0.4.161",
+    "session_id": "u_dba_2_5_17_52"
+  },
+  {
+    "timestamp": "2026-07-06T17:54:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 2,
+    "source_ip": "10.0.2.69",
+    "session_id": "u_dba_2_5_17_52"
+  },
+  {
+    "timestamp": "2026-07-06T17:55:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "PASSWORD_RESET",
+    "records_touched": 5,
+    "source_ip": "10.0.3.113",
+    "session_id": "u_dba_2_5_17_52"
+  },
+  {
+    "timestamp": "2026-07-06T17:56:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "LOGOUT",
+    "records_touched": 16,
+    "source_ip": "10.0.1.8",
+    "session_id": "u_dba_2_5_17_52"
+  },
+  {
+    "timestamp": "2026-07-06T18:04:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 3,
+    "source_ip": "10.0.4.251",
+    "session_id": "u_support_1_5_18_4"
+  },
+  {
+    "timestamp": "2026-07-06T18:05:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 4,
+    "source_ip": "10.0.4.43",
+    "session_id": "u_support_1_5_18_4"
+  },
+  {
+    "timestamp": "2026-07-06T18:06:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_EXPORT",
+    "records_touched": 1,
+    "source_ip": "10.0.1.84",
+    "session_id": "u_support_1_5_18_4"
+  },
+  {
+    "timestamp": "2026-07-06T18:07:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 10,
+    "source_ip": "10.0.3.96",
+    "session_id": "u_support_1_5_18_4"
+  },
+  {
+    "timestamp": "2026-07-06T18:51:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "QUERY_READ",
+    "records_touched": 18,
+    "source_ip": "10.0.1.142",
+    "session_id": "u_dba_2_5_18_51"
+  },
+  {
+    "timestamp": "2026-07-06T18:52:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 3,
+    "source_ip": "10.0.2.216",
+    "session_id": "u_dba_2_5_18_51"
+  },
+  {
+    "timestamp": "2026-07-06T18:53:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "LOGIN",
+    "records_touched": 15,
+    "source_ip": "10.0.1.166",
+    "session_id": "u_dba_2_5_18_51"
+  },
+  {
+    "timestamp": "2026-07-06T19:09:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 17,
+    "source_ip": "10.0.5.85",
+    "session_id": "u_support_1_5_19_9"
+  },
+  {
+    "timestamp": "2026-07-06T19:10:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 15,
+    "source_ip": "10.0.1.135",
+    "session_id": "u_support_1_5_19_9"
+  },
+  {
+    "timestamp": "2026-07-07T10:19:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "LOGIN",
+    "records_touched": 8,
+    "source_ip": "10.0.5.35",
+    "session_id": "u_vendor_1_6_10_19"
+  },
+  {
+    "timestamp": "2026-07-07T10:20:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "QUERY_READ",
+    "records_touched": 15,
+    "source_ip": "10.0.3.172",
+    "session_id": "u_vendor_1_6_10_19"
+  },
+  {
+    "timestamp": "2026-07-07T11:15:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "action": "LOGIN",
+    "records_touched": 6,
+    "source_ip": "10.0.1.157",
+    "session_id": "u_dba_1_6_11_15"
+  },
+  {
+    "timestamp": "2026-07-07T11:16:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 20,
+    "source_ip": "10.0.2.128",
+    "session_id": "u_dba_1_6_11_15"
+  },
+  {
+    "timestamp": "2026-07-07T11:17:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "action": "LOGOUT",
+    "records_touched": 5,
+    "source_ip": "10.0.2.119",
+    "session_id": "u_dba_1_6_11_15"
+  },
+  {
+    "timestamp": "2026-07-07T12:39:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "LOGOUT",
+    "records_touched": 4,
+    "source_ip": "10.0.1.80",
+    "session_id": "u_dba_2_6_12_39"
+  },
+  {
+    "timestamp": "2026-07-07T12:40:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 2,
+    "source_ip": "10.0.5.94",
+    "session_id": "u_dba_2_6_12_39"
+  },
+  {
+    "timestamp": "2026-07-07T12:41:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "LOGOUT",
+    "records_touched": 5,
+    "source_ip": "10.0.1.233",
+    "session_id": "u_dba_2_6_12_39"
+  },
+  {
+    "timestamp": "2026-07-07T13:29:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "action": "QUERY_READ",
+    "records_touched": 10,
+    "source_ip": "10.0.5.41",
+    "session_id": "u_dba_1_6_13_29"
+  },
+  {
+    "timestamp": "2026-07-07T13:30:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "action": "LOGIN",
+    "records_touched": 15,
+    "source_ip": "10.0.3.253",
+    "session_id": "u_dba_1_6_13_29"
+  },
+  {
+    "timestamp": "2026-07-07T13:40:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_READ",
+    "records_touched": 10,
+    "source_ip": "10.0.2.99",
+    "session_id": "u_dba_2_6_13_40"
+  },
+  {
+    "timestamp": "2026-07-07T13:41:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 4,
+    "source_ip": "10.0.2.98",
+    "session_id": "u_dba_2_6_13_40"
+  },
+  {
+    "timestamp": "2026-07-07T13:42:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "PASSWORD_RESET",
+    "records_touched": 12,
+    "source_ip": "10.0.5.76",
+    "session_id": "u_dba_2_6_13_40"
+  },
+  {
+    "timestamp": "2026-07-07T13:43:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "LOGOUT",
+    "records_touched": 10,
+    "source_ip": "10.0.1.251",
+    "session_id": "u_dba_2_6_13_40"
+  },
+  {
+    "timestamp": "2026-07-07T13:47:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "action": "LOGIN",
+    "records_touched": 5,
+    "source_ip": "10.0.5.225",
+    "session_id": "u_sysadmin_1_6_13_47"
+  },
+  {
+    "timestamp": "2026-07-07T13:48:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "action": "QUERY_EXPORT",
+    "records_touched": 17,
+    "source_ip": "10.0.5.234",
+    "session_id": "u_sysadmin_1_6_13_47"
+  },
+  {
+    "timestamp": "2026-07-07T13:49:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "action": "QUERY_READ",
+    "records_touched": 6,
+    "source_ip": "10.0.3.234",
+    "session_id": "u_sysadmin_1_6_13_47"
+  },
+  {
+    "timestamp": "2026-07-07T14:06:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 13,
+    "source_ip": "10.0.3.49",
+    "session_id": "u_support_1_6_14_6"
+  },
+  {
+    "timestamp": "2026-07-07T14:07:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 15,
+    "source_ip": "10.0.1.170",
+    "session_id": "u_support_1_6_14_6"
+  },
+  {
+    "timestamp": "2026-07-07T14:08:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_READ",
+    "records_touched": 20,
+    "source_ip": "10.0.1.13",
+    "session_id": "u_support_1_6_14_6"
+  },
+  {
+    "timestamp": "2026-07-07T14:09:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_READ",
+    "records_touched": 8,
+    "source_ip": "10.0.2.202",
+    "session_id": "u_support_1_6_14_6"
+  },
+  {
+    "timestamp": "2026-07-07T15:17:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "LOGOUT",
+    "records_touched": 16,
+    "source_ip": "10.0.3.199",
+    "session_id": "u_dba_2_6_15_17"
+  },
+  {
+    "timestamp": "2026-07-07T15:18:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "LOGIN",
+    "records_touched": 20,
+    "source_ip": "10.0.3.57",
+    "session_id": "u_dba_2_6_15_17"
+  },
+  {
+    "timestamp": "2026-07-07T15:43:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "LOGOUT",
+    "records_touched": 12,
+    "source_ip": "10.0.1.173",
+    "session_id": "u_vendor_1_6_15_43"
+  },
+  {
+    "timestamp": "2026-07-07T15:44:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "QUERY_READ",
+    "records_touched": 16,
+    "source_ip": "10.0.1.159",
+    "session_id": "u_vendor_1_6_15_43"
+  },
+  {
+    "timestamp": "2026-07-07T15:44:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "QUERY_READ",
+    "records_touched": 4,
+    "source_ip": "10.0.4.158",
+    "session_id": "u_vendor_1_6_15_44"
+  },
+  {
+    "timestamp": "2026-07-07T15:45:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "PASSWORD_RESET",
+    "records_touched": 11,
+    "source_ip": "10.0.5.57",
+    "session_id": "u_vendor_1_6_15_43"
+  },
+  {
+    "timestamp": "2026-07-07T15:45:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 9,
+    "source_ip": "10.0.1.177",
+    "session_id": "u_vendor_1_6_15_44"
+  },
+  {
+    "timestamp": "2026-07-07T15:46:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "LOGIN",
+    "records_touched": 15,
+    "source_ip": "10.0.3.167",
+    "session_id": "u_vendor_1_6_15_43"
+  },
+  {
+    "timestamp": "2026-07-07T15:46:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "QUERY_READ",
+    "records_touched": 7,
+    "source_ip": "10.0.4.114",
+    "session_id": "u_vendor_1_6_15_44"
+  },
+  {
+    "timestamp": "2026-07-07T15:47:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "QUERY_READ",
+    "records_touched": 4,
+    "source_ip": "10.0.2.12",
+    "session_id": "u_vendor_1_6_15_43"
+  },
+  {
+    "timestamp": "2026-07-07T15:51:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "action": "LOGIN",
+    "records_touched": 15,
+    "source_ip": "10.0.1.37",
+    "session_id": "u_sysadmin_1_6_15_51"
+  },
+  {
+    "timestamp": "2026-07-07T15:52:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "action": "QUERY_READ",
+    "records_touched": 13,
+    "source_ip": "10.0.5.94",
+    "session_id": "u_sysadmin_1_6_15_51"
+  },
+  {
+    "timestamp": "2026-07-07T15:53:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "action": "LOGIN",
+    "records_touched": 13,
+    "source_ip": "10.0.1.68",
+    "session_id": "u_sysadmin_1_6_15_51"
+  },
+  {
+    "timestamp": "2026-07-07T15:54:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "action": "LOGOUT",
+    "records_touched": 4,
+    "source_ip": "10.0.4.95",
+    "session_id": "u_sysadmin_1_6_15_51"
+  },
+  {
+    "timestamp": "2026-07-08T09:00:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 5,
+    "source_ip": "10.0.3.75",
+    "session_id": "u_support_1_7_9_0"
+  },
+  {
+    "timestamp": "2026-07-08T09:01:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_EXPORT",
+    "records_touched": 4,
+    "source_ip": "10.0.1.128",
+    "session_id": "u_support_1_7_9_0"
+  },
+  {
+    "timestamp": "2026-07-08T09:02:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 6,
+    "source_ip": "10.0.2.98",
+    "session_id": "u_support_1_7_9_0"
+  },
+  {
+    "timestamp": "2026-07-08T09:03:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "LOGOUT",
+    "records_touched": 8,
+    "source_ip": "10.0.5.144",
+    "session_id": "u_support_1_7_9_0"
+  },
+  {
+    "timestamp": "2026-07-08T09:26:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "action": "LOGOUT",
+    "records_touched": 2,
+    "source_ip": "10.0.3.154",
+    "session_id": "u_sysadmin_1_7_9_26"
+  },
+  {
+    "timestamp": "2026-07-08T09:27:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "action": "QUERY_EXPORT",
+    "records_touched": 12,
+    "source_ip": "10.0.1.148",
+    "session_id": "u_sysadmin_1_7_9_26"
+  },
+  {
+    "timestamp": "2026-07-08T09:28:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "action": "PASSWORD_RESET",
+    "records_touched": 7,
+    "source_ip": "10.0.2.169",
+    "session_id": "u_sysadmin_1_7_9_26"
+  },
+  {
+    "timestamp": "2026-07-08T09:29:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 8,
+    "source_ip": "10.0.1.90",
+    "session_id": "u_sysadmin_1_7_9_26"
+  },
+  {
+    "timestamp": "2026-07-08T09:30:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "action": "LOGOUT",
+    "records_touched": 12,
+    "source_ip": "10.0.1.196",
+    "session_id": "u_sysadmin_1_7_9_26"
+  },
+  {
+    "timestamp": "2026-07-08T10:47:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "QUERY_READ",
+    "records_touched": 12,
+    "source_ip": "10.0.5.152",
+    "session_id": "u_dba_1_7_10_47"
+  },
+  {
+    "timestamp": "2026-07-08T10:48:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "LOGIN",
+    "records_touched": 15,
+    "source_ip": "10.0.5.57",
+    "session_id": "u_dba_1_7_10_47"
+  },
+  {
+    "timestamp": "2026-07-08T10:49:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "PASSWORD_RESET",
+    "records_touched": 2,
+    "source_ip": "10.0.5.78",
+    "session_id": "u_dba_1_7_10_47"
+  },
+  {
+    "timestamp": "2026-07-08T10:50:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 1,
+    "source_ip": "10.0.1.123",
+    "session_id": "u_dba_1_7_10_47"
+  },
+  {
+    "timestamp": "2026-07-08T10:51:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "QUERY_READ",
+    "records_touched": 14,
+    "source_ip": "10.0.1.126",
+    "session_id": "u_dba_1_7_10_47"
+  },
+  {
+    "timestamp": "2026-07-08T11:07:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "LOGIN",
+    "records_touched": 12,
+    "source_ip": "10.0.2.151",
+    "session_id": "u_dba_1_7_11_7"
+  },
+  {
+    "timestamp": "2026-07-08T11:08:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "QUERY_EXPORT",
+    "records_touched": 1,
+    "source_ip": "10.0.2.68",
+    "session_id": "u_dba_1_7_11_7"
+  },
+  {
+    "timestamp": "2026-07-08T11:09:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "LOGIN",
+    "records_touched": 5,
+    "source_ip": "10.0.4.135",
+    "session_id": "u_dba_1_7_11_7"
+  },
+  {
+    "timestamp": "2026-07-08T12:04:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "LOGIN",
+    "records_touched": 11,
+    "source_ip": "10.0.2.202",
+    "session_id": "u_dba_1_7_12_4"
+  },
+  {
+    "timestamp": "2026-07-08T12:05:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "PASSWORD_RESET",
+    "records_touched": 1,
+    "source_ip": "10.0.3.220",
+    "session_id": "u_dba_1_7_12_4"
+  },
+  {
+    "timestamp": "2026-07-08T12:06:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "LOGIN",
+    "records_touched": 5,
+    "source_ip": "10.0.5.65",
+    "session_id": "u_dba_1_7_12_4"
+  },
+  {
+    "timestamp": "2026-07-08T12:36:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "action": "LOGOUT",
+    "records_touched": 20,
+    "source_ip": "10.0.5.173",
+    "session_id": "u_sysadmin_1_7_12_36"
+  },
+  {
+    "timestamp": "2026-07-08T12:37:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "action": "PASSWORD_RESET",
+    "records_touched": 1,
+    "source_ip": "10.0.5.238",
+    "session_id": "u_sysadmin_1_7_12_36"
+  },
+  {
+    "timestamp": "2026-07-08T12:38:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "action": "QUERY_EXPORT",
+    "records_touched": 1,
+    "source_ip": "10.0.2.70",
+    "session_id": "u_sysadmin_1_7_12_36"
+  },
+  {
+    "timestamp": "2026-07-08T12:39:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "action": "QUERY_EXPORT",
+    "records_touched": 11,
+    "source_ip": "10.0.3.2",
+    "session_id": "u_sysadmin_1_7_12_36"
+  },
+  {
+    "timestamp": "2026-07-08T12:40:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "action": "LOGIN",
+    "records_touched": 5,
+    "source_ip": "10.0.5.169",
+    "session_id": "u_sysadmin_1_7_12_36"
+  },
+  {
+    "timestamp": "2026-07-08T12:46:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "LOGIN",
+    "records_touched": 5,
+    "source_ip": "10.0.2.194",
+    "session_id": "u_vendor_1_7_12_46"
+  },
+  {
+    "timestamp": "2026-07-08T12:47:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "LOGOUT",
+    "records_touched": 2,
+    "source_ip": "10.0.1.70",
+    "session_id": "u_vendor_1_7_12_46"
+  },
+  {
+    "timestamp": "2026-07-08T13:42:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "LOGOUT",
+    "records_touched": 15,
+    "source_ip": "10.0.4.70",
+    "session_id": "u_vendor_1_7_13_42"
+  },
+  {
+    "timestamp": "2026-07-08T13:43:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "QUERY_READ",
+    "records_touched": 17,
+    "source_ip": "10.0.1.89",
+    "session_id": "u_vendor_1_7_13_42"
+  },
+  {
+    "timestamp": "2026-07-08T13:44:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 4,
+    "source_ip": "10.0.3.174",
+    "session_id": "u_vendor_1_7_13_42"
+  },
+  {
+    "timestamp": "2026-07-08T13:45:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "PASSWORD_RESET",
+    "records_touched": 16,
+    "source_ip": "10.0.5.171",
+    "session_id": "u_vendor_1_7_13_42"
+  },
+  {
+    "timestamp": "2026-07-08T13:46:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "QUERY_READ",
+    "records_touched": 2,
+    "source_ip": "10.0.2.102",
+    "session_id": "u_vendor_1_7_13_42"
+  },
+  {
+    "timestamp": "2026-07-08T14:04:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "action": "LOGIN",
+    "records_touched": 17,
+    "source_ip": "10.0.2.97",
+    "session_id": "u_sysadmin_1_7_14_4"
+  },
+  {
+    "timestamp": "2026-07-08T14:05:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "action": "QUERY_READ",
+    "records_touched": 15,
+    "source_ip": "10.0.3.41",
+    "session_id": "u_sysadmin_1_7_14_4"
+  },
+  {
+    "timestamp": "2026-07-08T14:42:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 16,
+    "source_ip": "10.0.1.24",
+    "session_id": "u_dba_2_7_14_42"
+  },
+  {
+    "timestamp": "2026-07-08T14:43:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 3,
+    "source_ip": "10.0.4.25",
+    "session_id": "u_dba_2_7_14_42"
+  },
+  {
+    "timestamp": "2026-07-08T14:44:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_EXPORT",
+    "records_touched": 5,
+    "source_ip": "10.0.5.16",
+    "session_id": "u_dba_2_7_14_42"
+  },
+  {
+    "timestamp": "2026-07-08T14:45:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "LOGOUT",
+    "records_touched": 18,
+    "source_ip": "10.0.5.85",
+    "session_id": "u_dba_2_7_14_42"
+  },
+  {
+    "timestamp": "2026-07-08T15:06:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "QUERY_READ",
+    "records_touched": 15,
+    "source_ip": "10.0.2.106",
+    "session_id": "u_dba_2_7_15_6"
+  },
+  {
+    "timestamp": "2026-07-08T15:07:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "QUERY_EXPORT",
+    "records_touched": 15,
+    "source_ip": "10.0.4.107",
+    "session_id": "u_dba_2_7_15_6"
+  },
+  {
+    "timestamp": "2026-07-08T15:08:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "LOGOUT",
+    "records_touched": 4,
+    "source_ip": "10.0.3.110",
+    "session_id": "u_dba_2_7_15_6"
+  },
+  {
+    "timestamp": "2026-07-08T15:36:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_READ",
+    "records_touched": 4,
+    "source_ip": "10.0.4.6",
+    "session_id": "u_support_1_7_15_36"
+  },
+  {
+    "timestamp": "2026-07-08T15:37:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_EXPORT",
+    "records_touched": 6,
+    "source_ip": "10.0.5.118",
+    "session_id": "u_support_1_7_15_36"
+  },
+  {
+    "timestamp": "2026-07-08T15:38:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_EXPORT",
+    "records_touched": 3,
+    "source_ip": "10.0.4.217",
+    "session_id": "u_support_1_7_15_36"
+  },
+  {
+    "timestamp": "2026-07-08T15:39:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 8,
+    "source_ip": "10.0.4.151",
+    "session_id": "u_support_1_7_15_36"
+  },
+  {
+    "timestamp": "2026-07-08T15:40:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_READ",
+    "records_touched": 17,
+    "source_ip": "10.0.1.102",
+    "session_id": "u_support_1_7_15_36"
+  },
+  {
+    "timestamp": "2026-07-08T16:04:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "LOGOUT",
+    "records_touched": 5,
+    "source_ip": "10.0.1.33",
+    "session_id": "u_dba_2_7_16_4"
+  },
+  {
+    "timestamp": "2026-07-08T16:05:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "QUERY_EXPORT",
+    "records_touched": 20,
+    "source_ip": "10.0.5.141",
+    "session_id": "u_dba_2_7_16_4"
+  },
+  {
+    "timestamp": "2026-07-08T16:06:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "QUERY_EXPORT",
+    "records_touched": 13,
+    "source_ip": "10.0.5.136",
+    "session_id": "u_dba_2_7_16_4"
+  },
+  {
+    "timestamp": "2026-07-08T16:07:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "QUERY_READ",
+    "records_touched": 15,
+    "source_ip": "10.0.5.155",
+    "session_id": "u_dba_2_7_16_4"
+  },
+  {
+    "timestamp": "2026-07-08T19:51:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_READ",
+    "records_touched": 2,
+    "source_ip": "10.0.4.5",
+    "session_id": "u_support_1_7_19_51"
+  },
+  {
+    "timestamp": "2026-07-08T19:52:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_READ",
+    "records_touched": 3,
+    "source_ip": "10.0.3.148",
+    "session_id": "u_support_1_7_19_51"
+  },
+  {
+    "timestamp": "2026-07-09T10:48:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_READ",
+    "records_touched": 17,
+    "source_ip": "10.0.2.213",
+    "session_id": "u_support_1_8_10_48"
+  },
+  {
+    "timestamp": "2026-07-09T10:49:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 3,
+    "source_ip": "10.0.2.210",
+    "session_id": "u_support_1_8_10_48"
+  },
+  {
+    "timestamp": "2026-07-09T10:50:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 12,
+    "source_ip": "10.0.1.107",
+    "session_id": "u_support_1_8_10_48"
+  },
+  {
+    "timestamp": "2026-07-09T10:51:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 13,
+    "source_ip": "10.0.5.96",
+    "session_id": "u_support_1_8_10_48"
+  },
+  {
+    "timestamp": "2026-07-09T11:16:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "LOGOUT",
+    "records_touched": 5,
+    "source_ip": "10.0.1.46",
+    "session_id": "u_dba_1_8_11_16"
+  },
+  {
+    "timestamp": "2026-07-09T11:17:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 15,
+    "source_ip": "10.0.5.195",
+    "session_id": "u_dba_1_8_11_16"
+  },
+  {
+    "timestamp": "2026-07-09T11:18:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "LOGOUT",
+    "records_touched": 15,
+    "source_ip": "10.0.5.165",
+    "session_id": "u_dba_1_8_11_16"
+  },
+  {
+    "timestamp": "2026-07-09T11:55:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "LOGOUT",
+    "records_touched": 16,
+    "source_ip": "10.0.3.142",
+    "session_id": "u_support_1_8_11_55"
+  },
+  {
+    "timestamp": "2026-07-09T11:56:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 17,
+    "source_ip": "10.0.1.73",
+    "session_id": "u_support_1_8_11_55"
+  },
+  {
+    "timestamp": "2026-07-09T12:24:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 1,
+    "source_ip": "10.0.3.239",
+    "session_id": "u_support_1_8_12_24"
+  },
+  {
+    "timestamp": "2026-07-09T12:25:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 11,
+    "source_ip": "10.0.2.36",
+    "session_id": "u_support_1_8_12_24"
+  },
+  {
+    "timestamp": "2026-07-09T12:26:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 10,
+    "source_ip": "10.0.4.179",
+    "session_id": "u_support_1_8_12_24"
+  },
+  {
+    "timestamp": "2026-07-09T12:27:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 16,
+    "source_ip": "10.0.4.158",
+    "session_id": "u_support_1_8_12_24"
+  },
+  {
+    "timestamp": "2026-07-09T13:39:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "LOGIN",
+    "records_touched": 18,
+    "source_ip": "10.0.2.80",
+    "session_id": "u_vendor_1_8_13_39"
+  },
+  {
+    "timestamp": "2026-07-09T13:40:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 7,
+    "source_ip": "10.0.3.174",
+    "session_id": "u_vendor_1_8_13_39"
+  },
+  {
+    "timestamp": "2026-07-09T13:41:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "PASSWORD_RESET",
+    "records_touched": 15,
+    "source_ip": "10.0.4.197",
+    "session_id": "u_vendor_1_8_13_39"
+  },
+  {
+    "timestamp": "2026-07-09T13:42:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "QUERY_EXPORT",
+    "records_touched": 13,
+    "source_ip": "10.0.5.136",
+    "session_id": "u_vendor_1_8_13_39"
+  },
+  {
+    "timestamp": "2026-07-09T13:43:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "QUERY_READ",
+    "records_touched": 6,
+    "source_ip": "10.0.2.206",
+    "session_id": "u_vendor_1_8_13_39"
+  },
+  {
+    "timestamp": "2026-07-09T14:14:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "action": "LOGIN",
+    "records_touched": 17,
+    "source_ip": "10.0.1.136",
+    "session_id": "u_dba_1_8_14_14"
+  },
+  {
+    "timestamp": "2026-07-09T14:15:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "action": "PASSWORD_RESET",
+    "records_touched": 7,
+    "source_ip": "10.0.3.90",
+    "session_id": "u_dba_1_8_14_14"
+  },
+  {
+    "timestamp": "2026-07-09T14:16:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "action": "LOGOUT",
+    "records_touched": 5,
+    "source_ip": "10.0.2.27",
+    "session_id": "u_dba_1_8_14_14"
+  },
+  {
+    "timestamp": "2026-07-09T15:29:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "LOGOUT",
+    "records_touched": 7,
+    "source_ip": "10.0.3.155",
+    "session_id": "u_dba_2_8_15_29"
+  },
+  {
+    "timestamp": "2026-07-09T15:30:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 17,
+    "source_ip": "10.0.2.246",
+    "session_id": "u_dba_2_8_15_29"
+  },
+  {
+    "timestamp": "2026-07-09T15:31:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "LOGIN",
+    "records_touched": 15,
+    "source_ip": "10.0.1.208",
+    "session_id": "u_dba_2_8_15_29"
+  },
+  {
+    "timestamp": "2026-07-09T15:32:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "QUERY_EXPORT",
+    "records_touched": 3,
+    "source_ip": "10.0.5.166",
+    "session_id": "u_dba_2_8_15_29"
+  },
+  {
+    "timestamp": "2026-07-09T15:33:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "LOGIN",
+    "records_touched": 2,
+    "source_ip": "10.0.2.182",
+    "session_id": "u_dba_2_8_15_29"
+  },
+  {
+    "timestamp": "2026-07-09T15:33:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "action": "QUERY_READ",
+    "records_touched": 10,
+    "source_ip": "10.0.4.105",
+    "session_id": "u_sysadmin_1_8_15_33"
+  },
+  {
+    "timestamp": "2026-07-09T15:34:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "action": "QUERY_EXPORT",
+    "records_touched": 20,
+    "source_ip": "10.0.1.203",
+    "session_id": "u_sysadmin_1_8_15_33"
+  },
+  {
+    "timestamp": "2026-07-09T15:35:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "action": "QUERY_EXPORT",
+    "records_touched": 3,
+    "source_ip": "10.0.3.25",
+    "session_id": "u_sysadmin_1_8_15_33"
+  },
+  {
+    "timestamp": "2026-07-09T15:36:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "action": "LOGOUT",
+    "records_touched": 13,
+    "source_ip": "10.0.3.65",
+    "session_id": "u_sysadmin_1_8_15_33"
+  },
+  {
+    "timestamp": "2026-07-09T15:56:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "LOGOUT",
+    "records_touched": 5,
+    "source_ip": "10.0.5.97",
+    "session_id": "u_vendor_1_8_15_56"
+  },
+  {
+    "timestamp": "2026-07-09T15:57:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "QUERY_READ",
+    "records_touched": 6,
+    "source_ip": "10.0.2.213",
+    "session_id": "u_vendor_1_8_15_56"
+  },
+  {
+    "timestamp": "2026-07-09T15:58:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "PASSWORD_RESET",
+    "records_touched": 6,
+    "source_ip": "10.0.4.12",
+    "session_id": "u_vendor_1_8_15_56"
+  },
+  {
+    "timestamp": "2026-07-09T15:59:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "QUERY_READ",
+    "records_touched": 12,
+    "source_ip": "10.0.2.249",
+    "session_id": "u_vendor_1_8_15_56"
+  },
+  {
+    "timestamp": "2026-07-09T16:28:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "QUERY_READ",
+    "records_touched": 10,
+    "source_ip": "10.0.1.166",
+    "session_id": "u_dba_2_8_16_28"
+  },
+  {
+    "timestamp": "2026-07-09T16:29:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "LOGIN",
+    "records_touched": 20,
+    "source_ip": "10.0.5.130",
+    "session_id": "u_dba_2_8_16_28"
+  },
+  {
+    "timestamp": "2026-07-09T16:47:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "LOGOUT",
+    "records_touched": 12,
+    "source_ip": "10.0.1.93",
+    "session_id": "u_vendor_1_8_16_47"
+  },
+  {
+    "timestamp": "2026-07-09T16:48:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "QUERY_EXPORT",
+    "records_touched": 6,
+    "source_ip": "10.0.2.88",
+    "session_id": "u_vendor_1_8_16_47"
+  },
+  {
+    "timestamp": "2026-07-09T16:49:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 7,
+    "source_ip": "10.0.2.36",
+    "session_id": "u_vendor_1_8_16_47"
+  },
+  {
+    "timestamp": "2026-07-09T16:50:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "QUERY_READ",
+    "records_touched": 3,
+    "source_ip": "10.0.3.217",
+    "session_id": "u_vendor_1_8_16_47"
+  },
+  {
+    "timestamp": "2026-07-09T16:51:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "LOGIN",
+    "records_touched": 17,
+    "source_ip": "10.0.5.214",
+    "session_id": "u_vendor_1_8_16_47"
+  },
+  {
+    "timestamp": "2026-07-09T17:55:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "action": "LOGIN",
+    "records_touched": 19,
+    "source_ip": "10.0.2.235",
+    "session_id": "u_sysadmin_1_8_17_55"
+  },
+  {
+    "timestamp": "2026-07-09T17:56:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "action": "QUERY_EXPORT",
+    "records_touched": 10,
+    "source_ip": "10.0.4.34",
+    "session_id": "u_sysadmin_1_8_17_55"
+  },
+  {
+    "timestamp": "2026-07-09T17:57:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "action": "PASSWORD_RESET",
+    "records_touched": 3,
+    "source_ip": "10.0.3.144",
+    "session_id": "u_sysadmin_1_8_17_55"
+  },
+  {
+    "timestamp": "2026-07-09T17:58:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "action": "QUERY_READ",
+    "records_touched": 11,
+    "source_ip": "10.0.2.172",
+    "session_id": "u_sysadmin_1_8_17_55"
+  },
+  {
+    "timestamp": "2026-07-09T18:20:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_READ",
+    "records_touched": 3,
+    "source_ip": "10.0.4.114",
+    "session_id": "u_dba_2_8_18_20"
+  },
+  {
+    "timestamp": "2026-07-09T18:21:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_EXPORT",
+    "records_touched": 9,
+    "source_ip": "10.0.5.15",
+    "session_id": "u_dba_2_8_18_20"
+  },
+  {
+    "timestamp": "2026-07-09T18:22:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_READ",
+    "records_touched": 17,
+    "source_ip": "10.0.1.80",
+    "session_id": "u_dba_2_8_18_20"
+  },
+  {
+    "timestamp": "2026-07-10T09:33:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "action": "QUERY_READ",
+    "records_touched": 2,
+    "source_ip": "10.0.4.252",
+    "session_id": "u_sysadmin_1_9_9_33"
+  },
+  {
+    "timestamp": "2026-07-10T09:34:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "action": "QUERY_EXPORT",
+    "records_touched": 9,
+    "source_ip": "10.0.1.92",
+    "session_id": "u_sysadmin_1_9_9_33"
+  },
+  {
+    "timestamp": "2026-07-10T09:35:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "action": "LOGIN",
+    "records_touched": 12,
+    "source_ip": "10.0.2.188",
+    "session_id": "u_sysadmin_1_9_9_33"
+  },
+  {
+    "timestamp": "2026-07-10T09:36:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "action": "LOGIN",
+    "records_touched": 19,
+    "source_ip": "10.0.3.35",
+    "session_id": "u_sysadmin_1_9_9_33"
+  },
+  {
+    "timestamp": "2026-07-10T09:37:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "action": "LOGIN",
+    "records_touched": 12,
+    "source_ip": "10.0.5.87",
+    "session_id": "u_sysadmin_1_9_9_33"
+  },
+  {
+    "timestamp": "2026-07-10T10:01:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "action": "LOGIN",
+    "records_touched": 18,
+    "source_ip": "10.0.5.136",
+    "session_id": "u_dba_1_9_10_1"
+  },
+  {
+    "timestamp": "2026-07-10T10:02:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 4,
+    "source_ip": "10.0.3.61",
+    "session_id": "u_dba_1_9_10_1"
+  },
+  {
+    "timestamp": "2026-07-10T10:03:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "action": "QUERY_READ",
+    "records_touched": 4,
+    "source_ip": "10.0.1.62",
+    "session_id": "u_dba_1_9_10_1"
+  },
+  {
+    "timestamp": "2026-07-10T10:05:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "QUERY_READ",
+    "records_touched": 15,
+    "source_ip": "10.0.5.184",
+    "session_id": "u_vendor_1_9_10_5"
+  },
+  {
+    "timestamp": "2026-07-10T10:06:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 6,
+    "source_ip": "10.0.4.90",
+    "session_id": "u_vendor_1_9_10_5"
+  },
+  {
+    "timestamp": "2026-07-10T10:07:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 2,
+    "source_ip": "10.0.3.158",
+    "session_id": "u_vendor_1_9_10_5"
+  },
+  {
+    "timestamp": "2026-07-10T10:08:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "QUERY_READ",
+    "records_touched": 9,
+    "source_ip": "10.0.1.20",
+    "session_id": "u_vendor_1_9_10_5"
+  },
+  {
+    "timestamp": "2026-07-10T10:53:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "action": "LOGOUT",
+    "records_touched": 6,
+    "source_ip": "10.0.2.17",
+    "session_id": "u_sysadmin_1_9_10_53"
+  },
+  {
+    "timestamp": "2026-07-10T10:54:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 2,
+    "source_ip": "10.0.3.52",
+    "session_id": "u_sysadmin_1_9_10_53"
+  },
+  {
+    "timestamp": "2026-07-10T10:55:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "action": "LOGIN",
+    "records_touched": 7,
+    "source_ip": "10.0.1.81",
+    "session_id": "u_sysadmin_1_9_10_53"
+  },
+  {
+    "timestamp": "2026-07-10T10:56:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "action": "QUERY_EXPORT",
+    "records_touched": 17,
+    "source_ip": "10.0.4.254",
+    "session_id": "u_sysadmin_1_9_10_53"
+  },
+  {
+    "timestamp": "2026-07-10T10:57:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "action": "LOGOUT",
+    "records_touched": 16,
+    "source_ip": "10.0.3.10",
+    "session_id": "u_sysadmin_1_9_10_53"
+  },
+  {
+    "timestamp": "2026-07-10T11:18:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "LOGOUT",
+    "records_touched": 12,
+    "source_ip": "10.0.2.147",
+    "session_id": "u_dba_2_9_11_18"
+  },
+  {
+    "timestamp": "2026-07-10T11:18:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "LOGOUT",
+    "records_touched": 11,
+    "source_ip": "10.0.3.32",
+    "session_id": "u_vendor_1_9_11_18"
+  },
+  {
+    "timestamp": "2026-07-10T11:19:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_READ",
+    "records_touched": 6,
+    "source_ip": "10.0.1.135",
+    "session_id": "u_dba_2_9_11_18"
+  },
+  {
+    "timestamp": "2026-07-10T11:19:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "QUERY_READ",
+    "records_touched": 14,
+    "source_ip": "10.0.4.191",
+    "session_id": "u_vendor_1_9_11_18"
+  },
+  {
+    "timestamp": "2026-07-10T13:57:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "LOGIN",
+    "records_touched": 16,
+    "source_ip": "10.0.4.95",
+    "session_id": "u_vendor_1_9_13_57"
+  },
+  {
+    "timestamp": "2026-07-10T13:58:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "PASSWORD_RESET",
+    "records_touched": 9,
+    "source_ip": "10.0.1.187",
+    "session_id": "u_vendor_1_9_13_57"
+  },
+  {
+    "timestamp": "2026-07-10T13:59:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 3,
+    "source_ip": "10.0.4.155",
+    "session_id": "u_vendor_1_9_13_57"
+  },
+  {
+    "timestamp": "2026-07-10T14:00:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "LOGIN",
+    "records_touched": 18,
+    "source_ip": "10.0.3.83",
+    "session_id": "u_vendor_1_9_13_57"
+  },
+  {
+    "timestamp": "2026-07-10T15:58:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_READ",
+    "records_touched": 15,
+    "source_ip": "10.0.2.157",
+    "session_id": "u_support_1_9_15_58"
+  },
+  {
+    "timestamp": "2026-07-10T15:59:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_EXPORT",
+    "records_touched": 16,
+    "source_ip": "10.0.2.32",
+    "session_id": "u_support_1_9_15_58"
+  },
+  {
+    "timestamp": "2026-07-10T16:00:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_READ",
+    "records_touched": 3,
+    "source_ip": "10.0.4.45",
+    "session_id": "u_support_1_9_15_58"
+  },
+  {
+    "timestamp": "2026-07-10T16:01:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "LOGOUT",
+    "records_touched": 15,
+    "source_ip": "10.0.1.208",
+    "session_id": "u_support_1_9_15_58"
+  },
+  {
+    "timestamp": "2026-07-10T18:02:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_READ",
+    "records_touched": 12,
+    "source_ip": "10.0.4.196",
+    "session_id": "u_support_1_9_18_2"
+  },
+  {
+    "timestamp": "2026-07-10T18:03:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 19,
+    "source_ip": "10.0.2.136",
+    "session_id": "u_support_1_9_18_2"
+  },
+  {
+    "timestamp": "2026-07-10T18:04:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_EXPORT",
+    "records_touched": 13,
+    "source_ip": "10.0.3.167",
+    "session_id": "u_support_1_9_18_2"
+  },
+  {
+    "timestamp": "2026-07-10T18:05:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_EXPORT",
+    "records_touched": 8,
+    "source_ip": "10.0.1.7",
+    "session_id": "u_support_1_9_18_2"
+  },
+  {
+    "timestamp": "2026-07-10T18:06:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "LOGOUT",
+    "records_touched": 6,
+    "source_ip": "10.0.4.133",
+    "session_id": "u_support_1_9_18_2"
+  },
+  {
+    "timestamp": "2026-07-10T18:29:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "QUERY_READ",
+    "records_touched": 20,
+    "source_ip": "10.0.5.5",
+    "session_id": "u_dba_2_9_18_29"
+  },
+  {
+    "timestamp": "2026-07-10T18:30:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "LOGOUT",
+    "records_touched": 17,
+    "source_ip": "10.0.5.62",
+    "session_id": "u_dba_2_9_18_29"
+  },
+  {
+    "timestamp": "2026-07-10T19:25:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 5,
+    "source_ip": "10.0.5.174",
+    "session_id": "u_support_1_9_19_25"
+  },
+  {
+    "timestamp": "2026-07-10T19:26:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 2,
+    "source_ip": "10.0.2.18",
+    "session_id": "u_support_1_9_19_25"
+  },
+  {
+    "timestamp": "2026-07-10T19:27:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 12,
+    "source_ip": "10.0.3.99",
+    "session_id": "u_support_1_9_19_25"
+  },
+  {
+    "timestamp": "2026-07-11T02:00:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 8214,
+    "source_ip": "203.0.113.44",
+    "session_id": "u_dba_1_anom_1"
+  },
+  {
+    "timestamp": "2026-07-11T02:05:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_EXPORT",
+    "records_touched": 10404,
+    "source_ip": "203.0.113.44",
+    "session_id": "u_dba_1_anom_1"
+  },
+  {
+    "timestamp": "2026-07-11T02:10:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_EXPORT",
+    "records_touched": 8768,
+    "source_ip": "203.0.113.44",
+    "session_id": "u_dba_1_anom_1"
+  },
+  {
+    "timestamp": "2026-07-11T02:15:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "FILE_DOWNLOAD",
+    "records_touched": 11223,
+    "source_ip": "203.0.113.44",
+    "session_id": "u_dba_1_anom_1"
+  },
+  {
+    "timestamp": "2026-07-11T02:20:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "LOGOUT",
+    "records_touched": 14335,
+    "source_ip": "203.0.113.44",
+    "session_id": "u_dba_1_anom_1"
+  },
+  {
+    "timestamp": "2026-07-11T10:28:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 18,
+    "source_ip": "10.0.5.47",
+    "session_id": "u_dba_2_10_10_28"
+  },
+  {
+    "timestamp": "2026-07-11T10:29:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_READ",
+    "records_touched": 14,
+    "source_ip": "10.0.5.234",
+    "session_id": "u_dba_2_10_10_28"
+  },
+  {
+    "timestamp": "2026-07-11T10:30:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 4,
+    "source_ip": "10.0.5.40",
+    "session_id": "u_dba_2_10_10_28"
+  },
+  {
+    "timestamp": "2026-07-11T10:31:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_READ",
+    "records_touched": 6,
+    "source_ip": "10.0.2.83",
+    "session_id": "u_dba_2_10_10_28"
+  },
+  {
+    "timestamp": "2026-07-11T12:09:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_READ",
+    "records_touched": 13,
+    "source_ip": "10.0.5.108",
+    "session_id": "u_support_1_10_12_9"
+  },
+  {
+    "timestamp": "2026-07-11T12:10:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 6,
+    "source_ip": "10.0.3.240",
+    "session_id": "u_support_1_10_12_9"
+  },
+  {
+    "timestamp": "2026-07-11T12:22:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_READ",
+    "records_touched": 7,
+    "source_ip": "10.0.5.71",
+    "session_id": "u_dba_2_10_12_22"
+  },
+  {
+    "timestamp": "2026-07-11T12:23:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 10,
+    "source_ip": "10.0.5.137",
+    "session_id": "u_dba_2_10_12_22"
+  },
+  {
+    "timestamp": "2026-07-11T14:32:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "LOGIN",
+    "records_touched": 5,
+    "source_ip": "10.0.2.203",
+    "session_id": "u_dba_1_10_14_32"
+  },
+  {
+    "timestamp": "2026-07-11T14:33:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "QUERY_READ",
+    "records_touched": 1,
+    "source_ip": "10.0.3.142",
+    "session_id": "u_dba_1_10_14_32"
+  },
+  {
+    "timestamp": "2026-07-11T14:38:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "LOGOUT",
+    "records_touched": 11,
+    "source_ip": "10.0.3.250",
+    "session_id": "u_support_1_10_14_38"
+  },
+  {
+    "timestamp": "2026-07-11T14:39:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 5,
+    "source_ip": "10.0.3.132",
+    "session_id": "u_support_1_10_14_38"
+  },
+  {
+    "timestamp": "2026-07-11T14:40:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "PASSWORD_RESET",
+    "records_touched": 4,
+    "source_ip": "10.0.3.62",
+    "session_id": "u_support_1_10_14_38"
+  },
+  {
+    "timestamp": "2026-07-11T14:41:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_READ",
+    "records_touched": 4,
+    "source_ip": "10.0.3.116",
+    "session_id": "u_support_1_10_14_38"
+  },
+  {
+    "timestamp": "2026-07-11T14:42:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "action": "LOGOUT",
+    "records_touched": 18,
+    "source_ip": "10.0.3.229",
+    "session_id": "u_dba_1_10_14_42"
+  },
+  {
+    "timestamp": "2026-07-11T14:43:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "action": "QUERY_READ",
+    "records_touched": 6,
+    "source_ip": "10.0.2.204",
+    "session_id": "u_dba_1_10_14_42"
+  },
+  {
+    "timestamp": "2026-07-11T15:19:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "LOGOUT",
+    "records_touched": 2,
+    "source_ip": "10.0.2.113",
+    "session_id": "u_support_1_10_15_19"
+  },
+  {
+    "timestamp": "2026-07-11T15:20:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_READ",
+    "records_touched": 16,
+    "source_ip": "10.0.4.53",
+    "session_id": "u_support_1_10_15_19"
+  },
+  {
+    "timestamp": "2026-07-11T16:36:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "QUERY_READ",
+    "records_touched": 18,
+    "source_ip": "10.0.3.165",
+    "session_id": "u_vendor_1_10_16_36"
+  },
+  {
+    "timestamp": "2026-07-11T16:37:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "QUERY_READ",
+    "records_touched": 16,
+    "source_ip": "10.0.2.207",
+    "session_id": "u_vendor_1_10_16_36"
+  },
+  {
+    "timestamp": "2026-07-11T16:41:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "action": "LOGIN",
+    "records_touched": 20,
+    "source_ip": "10.0.5.87",
+    "session_id": "u_sysadmin_1_10_16_41"
+  },
+  {
+    "timestamp": "2026-07-11T16:42:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "action": "PASSWORD_RESET",
+    "records_touched": 2,
+    "source_ip": "10.0.1.21",
+    "session_id": "u_sysadmin_1_10_16_41"
+  },
+  {
+    "timestamp": "2026-07-11T16:43:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "action": "LOGIN",
+    "records_touched": 19,
+    "source_ip": "10.0.3.167",
+    "session_id": "u_sysadmin_1_10_16_41"
+  },
+  {
+    "timestamp": "2026-07-11T18:23:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "action": "LOGOUT",
+    "records_touched": 3,
+    "source_ip": "10.0.1.80",
+    "session_id": "u_dba_1_10_18_23"
+  },
+  {
+    "timestamp": "2026-07-11T18:24:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 16,
+    "source_ip": "10.0.5.106",
+    "session_id": "u_dba_1_10_18_23"
+  },
+  {
+    "timestamp": "2026-07-11T18:25:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "action": "QUERY_READ",
+    "records_touched": 19,
+    "source_ip": "10.0.1.33",
+    "session_id": "u_dba_1_10_18_23"
+  },
+  {
+    "timestamp": "2026-07-12T09:23:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_READ",
+    "records_touched": 19,
+    "source_ip": "10.0.3.204",
+    "session_id": "u_dba_2_11_9_23"
+  },
+  {
+    "timestamp": "2026-07-12T09:24:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "LOGOUT",
+    "records_touched": 1,
+    "source_ip": "10.0.5.122",
+    "session_id": "u_dba_2_11_9_23"
+  },
+  {
+    "timestamp": "2026-07-12T10:08:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "QUERY_READ",
+    "records_touched": 11,
+    "source_ip": "10.0.5.241",
+    "session_id": "u_dba_2_11_10_8"
+  },
+  {
+    "timestamp": "2026-07-12T10:09:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "QUERY_EXPORT",
+    "records_touched": 5,
+    "source_ip": "10.0.2.155",
+    "session_id": "u_dba_2_11_10_8"
+  },
+  {
+    "timestamp": "2026-07-12T10:10:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "PASSWORD_RESET",
+    "records_touched": 13,
+    "source_ip": "10.0.5.11",
+    "session_id": "u_dba_2_11_10_8"
+  },
+  {
+    "timestamp": "2026-07-12T10:11:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "LOGIN",
+    "records_touched": 2,
+    "source_ip": "10.0.2.183",
+    "session_id": "u_dba_2_11_10_8"
+  },
+  {
+    "timestamp": "2026-07-12T10:12:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "QUERY_READ",
+    "records_touched": 16,
+    "source_ip": "10.0.5.117",
+    "session_id": "u_dba_2_11_10_8"
+  },
+  {
+    "timestamp": "2026-07-12T11:02:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "action": "LOGIN",
+    "records_touched": 15,
+    "source_ip": "10.0.3.108",
+    "session_id": "u_sysadmin_1_11_11_2"
+  },
+  {
+    "timestamp": "2026-07-12T11:03:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "action": "QUERY_READ",
+    "records_touched": 14,
+    "source_ip": "10.0.2.106",
+    "session_id": "u_sysadmin_1_11_11_2"
+  },
+  {
+    "timestamp": "2026-07-12T11:04:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "action": "LOGOUT",
+    "records_touched": 20,
+    "source_ip": "10.0.4.224",
+    "session_id": "u_sysadmin_1_11_11_2"
+  },
+  {
+    "timestamp": "2026-07-12T11:38:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "LOGOUT",
+    "records_touched": 11,
+    "source_ip": "10.0.2.101",
+    "session_id": "u_dba_2_11_11_38"
+  },
+  {
+    "timestamp": "2026-07-12T11:39:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "PASSWORD_RESET",
+    "records_touched": 10,
+    "source_ip": "10.0.5.87",
+    "session_id": "u_dba_2_11_11_38"
+  },
+  {
+    "timestamp": "2026-07-12T11:40:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "PASSWORD_RESET",
+    "records_touched": 17,
+    "source_ip": "10.0.5.126",
+    "session_id": "u_dba_2_11_11_38"
+  },
+  {
+    "timestamp": "2026-07-12T11:41:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "LOGOUT",
+    "records_touched": 19,
+    "source_ip": "10.0.3.122",
+    "session_id": "u_dba_2_11_11_38"
+  },
+  {
+    "timestamp": "2026-07-12T13:00:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "IAM_PAM_Console",
+    "action": "LOGIN",
+    "records_touched": 2,
+    "source_ip": "198.51.100.9",
+    "session_id": "u_vendor_1_anom_1"
+  },
+  {
+    "timestamp": "2026-07-12T13:03:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "IAM_PAM_Console",
+    "action": "PRIVILEGE_ESCALATION",
+    "records_touched": 4,
+    "source_ip": "198.51.100.9",
+    "session_id": "u_vendor_1_anom_1"
+  },
+  {
+    "timestamp": "2026-07-12T13:06:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "IAM_PAM_Console",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 5,
+    "source_ip": "198.51.100.9",
+    "session_id": "u_vendor_1_anom_1"
+  },
+  {
+    "timestamp": "2026-07-12T13:09:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "IAM_PAM_Console",
+    "action": "LOGOUT",
+    "records_touched": 3,
+    "source_ip": "198.51.100.9",
+    "session_id": "u_vendor_1_anom_1"
+  },
+  {
+    "timestamp": "2026-07-12T14:12:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "LOGOUT",
+    "records_touched": 15,
+    "source_ip": "10.0.4.226",
+    "session_id": "u_dba_1_11_14_12"
+  },
+  {
+    "timestamp": "2026-07-12T14:13:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "QUERY_EXPORT",
+    "records_touched": 16,
+    "source_ip": "10.0.1.24",
+    "session_id": "u_dba_1_11_14_12"
+  },
+  {
+    "timestamp": "2026-07-12T14:14:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 17,
+    "source_ip": "10.0.4.248",
+    "session_id": "u_dba_1_11_14_12"
+  },
+  {
+    "timestamp": "2026-07-12T14:15:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "QUERY_READ",
+    "records_touched": 7,
+    "source_ip": "10.0.5.91",
+    "session_id": "u_dba_1_11_14_12"
+  },
+  {
+    "timestamp": "2026-07-12T14:16:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "LOGIN",
+    "records_touched": 2,
+    "source_ip": "10.0.3.127",
+    "session_id": "u_dba_1_11_14_12"
+  },
+  {
+    "timestamp": "2026-07-12T14:35:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "action": "QUERY_READ",
+    "records_touched": 17,
+    "source_ip": "10.0.4.196",
+    "session_id": "u_dba_1_11_14_35"
+  },
+  {
+    "timestamp": "2026-07-12T14:36:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "action": "LOGOUT",
+    "records_touched": 9,
+    "source_ip": "10.0.5.175",
+    "session_id": "u_dba_1_11_14_35"
+  },
+  {
+    "timestamp": "2026-07-12T14:43:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "QUERY_READ",
+    "records_touched": 5,
+    "source_ip": "10.0.3.11",
+    "session_id": "u_vendor_1_11_14_43"
+  },
+  {
+    "timestamp": "2026-07-12T14:44:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "QUERY_EXPORT",
+    "records_touched": 3,
+    "source_ip": "10.0.3.237",
+    "session_id": "u_vendor_1_11_14_43"
+  },
+  {
+    "timestamp": "2026-07-12T14:45:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 9,
+    "source_ip": "10.0.4.55",
+    "session_id": "u_vendor_1_11_14_43"
+  },
+  {
+    "timestamp": "2026-07-12T14:45:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "LOGOUT",
+    "records_touched": 5,
+    "source_ip": "10.0.1.247",
+    "session_id": "u_support_1_11_14_45"
+  },
+  {
+    "timestamp": "2026-07-12T14:46:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "QUERY_READ",
+    "records_touched": 18,
+    "source_ip": "10.0.3.239",
+    "session_id": "u_vendor_1_11_14_43"
+  },
+  {
+    "timestamp": "2026-07-12T14:46:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "LOGOUT",
+    "records_touched": 6,
+    "source_ip": "10.0.4.168",
+    "session_id": "u_support_1_11_14_45"
+  },
+  {
+    "timestamp": "2026-07-12T14:47:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "LOGOUT",
+    "records_touched": 9,
+    "source_ip": "10.0.2.28",
+    "session_id": "u_vendor_1_11_14_43"
+  },
+  {
+    "timestamp": "2026-07-12T15:03:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "LOGOUT",
+    "records_touched": 11,
+    "source_ip": "10.0.4.135",
+    "session_id": "u_vendor_1_11_15_3"
+  },
+  {
+    "timestamp": "2026-07-12T15:04:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 11,
+    "source_ip": "10.0.2.118",
+    "session_id": "u_vendor_1_11_15_3"
+  },
+  {
+    "timestamp": "2026-07-12T15:05:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "LOGOUT",
+    "records_touched": 11,
+    "source_ip": "10.0.5.91",
+    "session_id": "u_vendor_1_11_15_3"
+  },
+  {
+    "timestamp": "2026-07-12T15:49:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "LOGIN",
+    "records_touched": 8,
+    "source_ip": "10.0.3.143",
+    "session_id": "u_vendor_1_11_15_49"
+  },
+  {
+    "timestamp": "2026-07-12T15:50:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "QUERY_EXPORT",
+    "records_touched": 8,
+    "source_ip": "10.0.3.198",
+    "session_id": "u_vendor_1_11_15_49"
+  },
+  {
+    "timestamp": "2026-07-12T15:51:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "QUERY_EXPORT",
+    "records_touched": 7,
+    "source_ip": "10.0.4.82",
+    "session_id": "u_vendor_1_11_15_49"
+  },
+  {
+    "timestamp": "2026-07-12T15:52:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 12,
+    "source_ip": "10.0.5.240",
+    "session_id": "u_vendor_1_11_15_49"
+  },
+  {
+    "timestamp": "2026-07-12T15:53:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "LOGOUT",
+    "records_touched": 9,
+    "source_ip": "10.0.3.32",
+    "session_id": "u_vendor_1_11_15_49"
+  },
+  {
+    "timestamp": "2026-07-12T16:30:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_READ",
+    "records_touched": 10,
+    "source_ip": "10.0.1.233",
+    "session_id": "u_support_1_11_16_30"
+  },
+  {
+    "timestamp": "2026-07-12T16:31:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 19,
+    "source_ip": "10.0.2.137",
+    "session_id": "u_support_1_11_16_30"
+  },
+  {
+    "timestamp": "2026-07-12T16:32:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 6,
+    "source_ip": "10.0.4.226",
+    "session_id": "u_support_1_11_16_30"
+  },
+  {
+    "timestamp": "2026-07-12T16:33:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 2,
+    "source_ip": "10.0.4.202",
+    "session_id": "u_support_1_11_16_30"
+  },
+  {
+    "timestamp": "2026-07-12T17:36:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "action": "LOGOUT",
+    "records_touched": 16,
+    "source_ip": "10.0.2.135",
+    "session_id": "u_sysadmin_1_11_17_36"
+  },
+  {
+    "timestamp": "2026-07-12T17:37:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "action": "LOGOUT",
+    "records_touched": 20,
+    "source_ip": "10.0.4.38",
+    "session_id": "u_sysadmin_1_11_17_36"
+  },
+  {
+    "timestamp": "2026-07-12T18:15:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "LOGOUT",
+    "records_touched": 17,
+    "source_ip": "10.0.2.164",
+    "session_id": "u_support_1_11_18_15"
+  },
+  {
+    "timestamp": "2026-07-12T18:16:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 2,
+    "source_ip": "10.0.1.106",
+    "session_id": "u_support_1_11_18_15"
+  },
+  {
+    "timestamp": "2026-07-12T18:56:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "action": "LOGOUT",
+    "records_touched": 1,
+    "source_ip": "10.0.1.111",
+    "session_id": "u_dba_1_11_18_56"
+  },
+  {
+    "timestamp": "2026-07-12T18:57:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "action": "QUERY_READ",
+    "records_touched": 9,
+    "source_ip": "10.0.3.196",
+    "session_id": "u_dba_1_11_18_56"
+  },
+  {
+    "timestamp": "2026-07-12T18:58:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 12,
+    "source_ip": "10.0.1.103",
+    "session_id": "u_dba_1_11_18_56"
+  },
+  {
+    "timestamp": "2026-07-12T18:59:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "action": "LOGIN",
+    "records_touched": 19,
+    "source_ip": "10.0.5.50",
+    "session_id": "u_dba_1_11_18_56"
+  },
+  {
+    "timestamp": "2026-07-13T08:53:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "action": "LOGIN",
+    "records_touched": 11,
+    "source_ip": "10.0.5.114",
+    "session_id": "u_sysadmin_1_12_8_53"
+  },
+  {
+    "timestamp": "2026-07-13T08:54:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "action": "LOGIN",
+    "records_touched": 7,
+    "source_ip": "10.0.5.126",
+    "session_id": "u_sysadmin_1_12_8_53"
+  },
+  {
+    "timestamp": "2026-07-13T08:55:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "action": "LOGIN",
+    "records_touched": 17,
+    "source_ip": "10.0.4.208",
+    "session_id": "u_sysadmin_1_12_8_53"
+  },
+  {
+    "timestamp": "2026-07-13T11:30:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 9,
+    "source_ip": "10.0.4.61",
+    "session_id": "u_dba_2_12_11_30"
+  },
+  {
+    "timestamp": "2026-07-13T11:31:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 9,
+    "source_ip": "10.0.3.78",
+    "session_id": "u_dba_2_12_11_30"
+  },
+  {
+    "timestamp": "2026-07-13T11:32:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "LOGOUT",
+    "records_touched": 19,
+    "source_ip": "10.0.1.67",
+    "session_id": "u_dba_2_12_11_30"
+  },
+  {
+    "timestamp": "2026-07-13T11:48:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "action": "LOGOUT",
+    "records_touched": 15,
+    "source_ip": "10.0.5.181",
+    "session_id": "u_sysadmin_1_12_11_48"
+  },
+  {
+    "timestamp": "2026-07-13T11:49:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "action": "QUERY_READ",
+    "records_touched": 3,
+    "source_ip": "10.0.5.29",
+    "session_id": "u_sysadmin_1_12_11_48"
+  },
+  {
+    "timestamp": "2026-07-13T11:59:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "action": "LOGIN",
+    "records_touched": 10,
+    "source_ip": "10.0.5.155",
+    "session_id": "u_dba_1_12_11_59"
+  },
+  {
+    "timestamp": "2026-07-13T12:00:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "action": "LOGIN",
+    "records_touched": 11,
+    "source_ip": "10.0.3.117",
+    "session_id": "u_dba_1_12_11_59"
+  },
+  {
+    "timestamp": "2026-07-13T12:44:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "action": "QUERY_READ",
+    "records_touched": 20,
+    "source_ip": "10.0.2.57",
+    "session_id": "u_sysadmin_1_12_12_44"
+  },
+  {
+    "timestamp": "2026-07-13T12:45:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "action": "QUERY_READ",
+    "records_touched": 16,
+    "source_ip": "10.0.2.117",
+    "session_id": "u_sysadmin_1_12_12_44"
+  },
+  {
+    "timestamp": "2026-07-13T12:46:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "action": "PASSWORD_RESET",
+    "records_touched": 12,
+    "source_ip": "10.0.4.180",
+    "session_id": "u_sysadmin_1_12_12_44"
+  },
+  {
+    "timestamp": "2026-07-13T12:47:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "action": "LOGOUT",
+    "records_touched": 16,
+    "source_ip": "10.0.5.206",
+    "session_id": "u_sysadmin_1_12_12_44"
+  },
+  {
+    "timestamp": "2026-07-13T13:08:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "LOGOUT",
+    "records_touched": 2,
+    "source_ip": "10.0.5.119",
+    "session_id": "u_vendor_1_12_13_8"
+  },
+  {
+    "timestamp": "2026-07-13T13:09:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "QUERY_EXPORT",
+    "records_touched": 1,
+    "source_ip": "10.0.4.66",
+    "session_id": "u_vendor_1_12_13_8"
+  },
+  {
+    "timestamp": "2026-07-13T13:10:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "LOGIN",
+    "records_touched": 7,
+    "source_ip": "10.0.5.19",
+    "session_id": "u_vendor_1_12_13_8"
+  },
+  {
+    "timestamp": "2026-07-13T13:11:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "LOGIN",
+    "records_touched": 14,
+    "source_ip": "10.0.3.180",
+    "session_id": "u_vendor_1_12_13_8"
+  },
+  {
+    "timestamp": "2026-07-13T13:12:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "LOGIN",
+    "records_touched": 18,
+    "source_ip": "10.0.1.240",
+    "session_id": "u_vendor_1_12_13_8"
+  },
+  {
+    "timestamp": "2026-07-13T14:44:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "LOGOUT",
+    "records_touched": 4,
+    "source_ip": "10.0.4.79",
+    "session_id": "u_dba_2_12_14_44"
+  },
+  {
+    "timestamp": "2026-07-13T14:45:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "LOGIN",
+    "records_touched": 13,
+    "source_ip": "10.0.5.237",
+    "session_id": "u_dba_2_12_14_44"
+  },
+  {
+    "timestamp": "2026-07-13T14:50:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 20,
+    "source_ip": "10.0.4.212",
+    "session_id": "u_dba_2_12_14_50"
+  },
+  {
+    "timestamp": "2026-07-13T14:51:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 17,
+    "source_ip": "10.0.3.23",
+    "session_id": "u_dba_2_12_14_50"
+  },
+  {
+    "timestamp": "2026-07-13T14:52:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_READ",
+    "records_touched": 4,
+    "source_ip": "10.0.2.252",
+    "session_id": "u_dba_2_12_14_50"
+  },
+  {
+    "timestamp": "2026-07-13T16:02:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 5,
+    "source_ip": "10.0.4.96",
+    "session_id": "u_support_1_12_16_2"
+  },
+  {
+    "timestamp": "2026-07-13T16:03:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 15,
+    "source_ip": "10.0.4.97",
+    "session_id": "u_support_1_12_16_2"
+  },
+  {
+    "timestamp": "2026-07-13T16:04:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "LOGIN",
+    "records_touched": 18,
+    "source_ip": "10.0.2.168",
+    "session_id": "u_support_1_12_16_2"
+  },
+  {
+    "timestamp": "2026-07-13T16:05:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_EXPORT",
+    "records_touched": 4,
+    "source_ip": "10.0.2.138",
+    "session_id": "u_support_1_12_16_2"
+  },
+  {
+    "timestamp": "2026-07-13T16:06:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_READ",
+    "records_touched": 17,
+    "source_ip": "10.0.2.187",
+    "session_id": "u_support_1_12_16_2"
+  },
+  {
+    "timestamp": "2026-07-13T17:33:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "action": "LOGOUT",
+    "records_touched": 15,
+    "source_ip": "10.0.3.50",
+    "session_id": "u_dba_1_12_17_33"
+  },
+  {
+    "timestamp": "2026-07-13T17:34:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "action": "LOGIN",
+    "records_touched": 11,
+    "source_ip": "10.0.2.188",
+    "session_id": "u_dba_1_12_17_33"
+  },
+  {
+    "timestamp": "2026-07-13T17:35:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "action": "QUERY_READ",
+    "records_touched": 9,
+    "source_ip": "10.0.2.4",
+    "session_id": "u_dba_1_12_17_33"
+  },
+  {
+    "timestamp": "2026-07-13T23:00:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "IAM_PAM_Console",
+    "action": "PASSWORD_RESET",
+    "records_touched": 1,
+    "source_ip": "10.0.9.201",
+    "session_id": "u_support_1_anom_1"
+  },
+  {
+    "timestamp": "2026-07-13T23:01:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "IAM_PAM_Console",
+    "action": "PASSWORD_RESET",
+    "records_touched": 1,
+    "source_ip": "10.0.9.201",
+    "session_id": "u_support_1_anom_1"
+  },
+  {
+    "timestamp": "2026-07-13T23:02:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "IAM_PAM_Console",
+    "action": "PASSWORD_RESET",
+    "records_touched": 1,
+    "source_ip": "10.0.9.201",
+    "session_id": "u_support_1_anom_1"
+  },
+  {
+    "timestamp": "2026-07-13T23:03:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "IAM_PAM_Console",
+    "action": "PASSWORD_RESET",
+    "records_touched": 1,
+    "source_ip": "10.0.9.201",
+    "session_id": "u_support_1_anom_1"
+  },
+  {
+    "timestamp": "2026-07-13T23:04:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "IAM_PAM_Console",
+    "action": "PASSWORD_RESET",
+    "records_touched": 1,
+    "source_ip": "10.0.9.201",
+    "session_id": "u_support_1_anom_1"
+  },
+  {
+    "timestamp": "2026-07-13T23:05:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "IAM_PAM_Console",
+    "action": "PASSWORD_RESET",
+    "records_touched": 1,
+    "source_ip": "10.0.9.201",
+    "session_id": "u_support_1_anom_1"
+  },
+  {
+    "timestamp": "2026-07-13T23:06:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "IAM_PAM_Console",
+    "action": "PASSWORD_RESET",
+    "records_touched": 1,
+    "source_ip": "10.0.9.201",
+    "session_id": "u_support_1_anom_1"
+  },
+  {
+    "timestamp": "2026-07-13T23:07:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "IAM_PAM_Console",
+    "action": "PASSWORD_RESET",
+    "records_touched": 1,
+    "source_ip": "10.0.9.201",
+    "session_id": "u_support_1_anom_1"
+  },
+  {
+    "timestamp": "2026-07-14T03:00:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "Payment_Gateway",
+    "action": "LOGIN",
+    "records_touched": 1554,
+    "source_ip": "45.33.22.11",
+    "session_id": "u_sysadmin_1_anom_1"
+  },
+  {
+    "timestamp": "2026-07-14T03:04:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "Payment_Gateway",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 2501,
+    "source_ip": "45.33.22.11",
+    "session_id": "u_sysadmin_1_anom_1"
+  },
+  {
+    "timestamp": "2026-07-14T03:08:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "Payment_Gateway",
+    "action": "QUERY_EXPORT",
+    "records_touched": 2509,
+    "source_ip": "45.33.22.11",
+    "session_id": "u_sysadmin_1_anom_1"
+  },
+  {
+    "timestamp": "2026-07-14T03:12:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "Payment_Gateway",
+    "action": "LOGOUT",
+    "records_touched": 2387,
+    "source_ip": "45.33.22.11",
+    "session_id": "u_sysadmin_1_anom_1"
+  },
+  {
+    "timestamp": "2026-07-14T09:25:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "LOGOUT",
+    "records_touched": 7,
+    "source_ip": "10.0.1.36",
+    "session_id": "u_dba_2_13_9_25"
+  },
+  {
+    "timestamp": "2026-07-14T09:26:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "PASSWORD_RESET",
+    "records_touched": 10,
+    "source_ip": "10.0.2.209",
+    "session_id": "u_dba_2_13_9_25"
+  },
+  {
+    "timestamp": "2026-07-14T09:27:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "LOGOUT",
+    "records_touched": 19,
+    "source_ip": "10.0.3.148",
+    "session_id": "u_dba_2_13_9_25"
+  },
+  {
+    "timestamp": "2026-07-14T09:48:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "QUERY_READ",
+    "records_touched": 18,
+    "source_ip": "10.0.4.137",
+    "session_id": "u_dba_1_13_9_48"
+  },
+  {
+    "timestamp": "2026-07-14T09:49:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 8,
+    "source_ip": "10.0.2.118",
+    "session_id": "u_dba_1_13_9_48"
+  },
+  {
+    "timestamp": "2026-07-14T09:50:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "QUERY_EXPORT",
+    "records_touched": 5,
+    "source_ip": "10.0.3.49",
+    "session_id": "u_dba_1_13_9_48"
+  },
+  {
+    "timestamp": "2026-07-14T09:51:00",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "LOGOUT",
+    "records_touched": 4,
+    "source_ip": "10.0.1.208",
+    "session_id": "u_dba_1_13_9_48"
+  },
+  {
+    "timestamp": "2026-07-14T11:51:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "LOGIN",
+    "records_touched": 11,
+    "source_ip": "10.0.3.245",
+    "session_id": "u_vendor_1_13_11_51"
+  },
+  {
+    "timestamp": "2026-07-14T11:52:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "LOGIN",
+    "records_touched": 7,
+    "source_ip": "10.0.2.247",
+    "session_id": "u_vendor_1_13_11_51"
+  },
+  {
+    "timestamp": "2026-07-14T11:53:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "LOGIN",
+    "records_touched": 16,
+    "source_ip": "10.0.2.179",
+    "session_id": "u_vendor_1_13_11_51"
+  },
+  {
+    "timestamp": "2026-07-14T11:54:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "PASSWORD_RESET",
+    "records_touched": 7,
+    "source_ip": "10.0.4.235",
+    "session_id": "u_vendor_1_13_11_51"
+  },
+  {
+    "timestamp": "2026-07-14T11:55:00",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "action": "LOGIN",
+    "records_touched": 18,
+    "source_ip": "10.0.3.199",
+    "session_id": "u_vendor_1_13_11_51"
+  },
+  {
+    "timestamp": "2026-07-14T12:24:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "action": "LOGIN",
+    "records_touched": 8,
+    "source_ip": "10.0.3.220",
+    "session_id": "u_sysadmin_1_13_12_24"
+  },
+  {
+    "timestamp": "2026-07-14T12:25:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "action": "QUERY_READ",
+    "records_touched": 15,
+    "source_ip": "10.0.1.144",
+    "session_id": "u_sysadmin_1_13_12_24"
+  },
+  {
+    "timestamp": "2026-07-14T12:26:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 14,
+    "source_ip": "10.0.5.136",
+    "session_id": "u_sysadmin_1_13_12_24"
+  },
+  {
+    "timestamp": "2026-07-14T12:27:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "action": "QUERY_READ",
+    "records_touched": 13,
+    "source_ip": "10.0.2.66",
+    "session_id": "u_sysadmin_1_13_12_24"
+  },
+  {
+    "timestamp": "2026-07-14T12:28:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "action": "LOGIN",
+    "records_touched": 11,
+    "source_ip": "10.0.1.237",
+    "session_id": "u_sysadmin_1_13_12_24"
+  },
+  {
+    "timestamp": "2026-07-14T12:47:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_READ",
+    "records_touched": 18,
+    "source_ip": "10.0.5.149",
+    "session_id": "u_support_1_13_12_47"
+  },
+  {
+    "timestamp": "2026-07-14T12:48:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "LOGOUT",
+    "records_touched": 14,
+    "source_ip": "10.0.3.40",
+    "session_id": "u_support_1_13_12_47"
+  },
+  {
+    "timestamp": "2026-07-14T14:35:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "action": "QUERY_READ",
+    "records_touched": 13,
+    "source_ip": "10.0.5.82",
+    "session_id": "u_sysadmin_1_13_14_35"
+  },
+  {
+    "timestamp": "2026-07-14T14:36:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "action": "LOGOUT",
+    "records_touched": 14,
+    "source_ip": "10.0.4.39",
+    "session_id": "u_sysadmin_1_13_14_35"
+  },
+  {
+    "timestamp": "2026-07-14T15:29:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_READ",
+    "records_touched": 12,
+    "source_ip": "10.0.5.226",
+    "session_id": "u_support_1_13_15_29"
+  },
+  {
+    "timestamp": "2026-07-14T15:30:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 15,
+    "source_ip": "10.0.1.206",
+    "session_id": "u_support_1_13_15_29"
+  },
+  {
+    "timestamp": "2026-07-14T15:31:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 11,
+    "source_ip": "10.0.2.95",
+    "session_id": "u_support_1_13_15_29"
+  },
+  {
+    "timestamp": "2026-07-14T15:32:00",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_READ",
+    "records_touched": 14,
+    "source_ip": "10.0.1.145",
+    "session_id": "u_support_1_13_15_29"
+  },
+  {
+    "timestamp": "2026-07-14T15:39:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "LOGIN",
+    "records_touched": 3,
+    "source_ip": "10.0.1.153",
+    "session_id": "u_dba_2_13_15_39"
+  },
+  {
+    "timestamp": "2026-07-14T15:40:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "LOGIN",
+    "records_touched": 15,
+    "source_ip": "10.0.5.173",
+    "session_id": "u_dba_2_13_15_39"
+  },
+  {
+    "timestamp": "2026-07-14T15:41:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "action": "LOGOUT",
+    "records_touched": 2,
+    "source_ip": "10.0.2.190",
+    "session_id": "u_dba_2_13_15_39"
+  },
+  {
+    "timestamp": "2026-07-14T15:54:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "action": "LOGOUT",
+    "records_touched": 7,
+    "source_ip": "10.0.1.69",
+    "session_id": "u_sysadmin_1_13_15_54"
+  },
+  {
+    "timestamp": "2026-07-14T15:55:00",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "action": "QUERY_READ",
+    "records_touched": 20,
+    "source_ip": "10.0.5.11",
+    "session_id": "u_sysadmin_1_13_15_54"
+  },
+  {
+    "timestamp": "2026-07-14T18:49:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "QUERY_READ",
+    "records_touched": 5,
+    "source_ip": "10.0.5.57",
+    "session_id": "u_dba_2_13_18_49"
+  },
+  {
+    "timestamp": "2026-07-14T18:50:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "CONFIG_CHANGE",
+    "records_touched": 10,
+    "source_ip": "10.0.3.16",
+    "session_id": "u_dba_2_13_18_49"
+  },
+  {
+    "timestamp": "2026-07-14T18:51:00",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "action": "LOGOUT",
+    "records_touched": 19,
+    "source_ip": "10.0.2.161",
+    "session_id": "u_dba_2_13_18_49"
+  }
+]

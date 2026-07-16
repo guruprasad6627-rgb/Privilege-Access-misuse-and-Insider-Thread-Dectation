@@ -1,0 +1,4466 @@
+[
+  {
+    "session_id": "u_dba_1_anom_1",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-11T02:00:00",
+    "n_actions": 5,
+    "total_records": 52944,
+    "sensitive_count": 3,
+    "off_hours": 1,
+    "off_scope_systems": 1,
+    "duration_min": 20.0,
+    "n_distinct_ips": 1,
+    "source_ip": "203.0.113.44",
+    "actions": [
+      "LOGIN",
+      "QUERY_EXPORT",
+      "QUERY_EXPORT",
+      "FILE_DOWNLOAD",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 98.0,
+    "rule_bonus": 60,
+    "reasons": [
+      "Activity occurred outside normal working hours for this role",
+      "Accessed 1 system(s) outside this user's normal scope",
+      "Performed 3 sensitive actions (export/download/config/escalation) in one session",
+      "Touched an unusually high volume of records (52,944)"
+    ],
+    "risk_score": 100.0,
+    "risk_band": "High"
+  },
+  {
+    "session_id": "u_vendor_1_anom_1",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "IAM_PAM_Console",
+    "timestamp": "2026-07-12T13:00:00",
+    "n_actions": 4,
+    "total_records": 14,
+    "sensitive_count": 2,
+    "off_hours": 0,
+    "off_scope_systems": 1,
+    "duration_min": 9.0,
+    "n_distinct_ips": 1,
+    "source_ip": "198.51.100.9",
+    "actions": [
+      "LOGIN",
+      "PRIVILEGE_ESCALATION",
+      "CONFIG_CHANGE",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 86.6,
+    "rule_bonus": 60,
+    "reasons": [
+      "Accessed 1 system(s) outside this user's normal scope",
+      "Performed 2 sensitive actions (export/download/config/escalation) in one session",
+      "Privilege escalation action detected in session"
+    ],
+    "risk_score": 100.0,
+    "risk_band": "High"
+  },
+  {
+    "session_id": "u_support_1_anom_1",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "IAM_PAM_Console",
+    "timestamp": "2026-07-13T23:00:00",
+    "n_actions": 8,
+    "total_records": 8,
+    "sensitive_count": 8,
+    "off_hours": 1,
+    "off_scope_systems": 1,
+    "duration_min": 7.0,
+    "n_distinct_ips": 1,
+    "source_ip": "10.0.9.201",
+    "actions": [
+      "PASSWORD_RESET",
+      "PASSWORD_RESET",
+      "PASSWORD_RESET",
+      "PASSWORD_RESET",
+      "PASSWORD_RESET",
+      "PASSWORD_RESET",
+      "PASSWORD_RESET",
+      "PASSWORD_RESET"
+    ],
+    "ml_anomaly_score": 100.0,
+    "rule_bonus": 60,
+    "reasons": [
+      "Activity occurred outside normal working hours for this role",
+      "Accessed 1 system(s) outside this user's normal scope",
+      "Performed 8 sensitive actions (export/download/config/escalation) in one session",
+      "Rapid, repeated password-reset pattern consistent with credential harvesting"
+    ],
+    "risk_score": 100.0,
+    "risk_band": "High"
+  },
+  {
+    "session_id": "u_sysadmin_1_anom_1",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "Payment_Gateway",
+    "timestamp": "2026-07-14T03:00:00",
+    "n_actions": 4,
+    "total_records": 8951,
+    "sensitive_count": 2,
+    "off_hours": 1,
+    "off_scope_systems": 1,
+    "duration_min": 12.0,
+    "n_distinct_ips": 1,
+    "source_ip": "45.33.22.11",
+    "actions": [
+      "LOGIN",
+      "CONFIG_CHANGE",
+      "QUERY_EXPORT",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 88.9,
+    "rule_bonus": 60,
+    "reasons": [
+      "Activity occurred outside normal working hours for this role",
+      "Accessed 1 system(s) outside this user's normal scope",
+      "Performed 2 sensitive actions (export/download/config/escalation) in one session",
+      "Touched an unusually high volume of records (8,951)"
+    ],
+    "risk_score": 100.0,
+    "risk_band": "High"
+  },
+  {
+    "session_id": "u_vendor_1_2_16_4",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "timestamp": "2026-07-03T16:04:00",
+    "n_actions": 5,
+    "total_records": 61,
+    "sensitive_count": 2,
+    "off_hours": 1,
+    "off_scope_systems": 0,
+    "duration_min": 4.0,
+    "n_distinct_ips": 5,
+    "source_ip": "10.0.2.184",
+    "actions": [
+      "LOGOUT",
+      "CONFIG_CHANGE",
+      "QUERY_READ",
+      "CONFIG_CHANGE",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 55.8,
+    "rule_bonus": 40,
+    "reasons": [
+      "Activity occurred outside normal working hours for this role",
+      "Performed 2 sensitive actions (export/download/config/escalation) in one session"
+    ],
+    "risk_score": 79.1,
+    "risk_band": "High"
+  },
+  {
+    "session_id": "u_vendor_1_8_16_47",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "timestamp": "2026-07-09T16:47:00",
+    "n_actions": 5,
+    "total_records": 45,
+    "sensitive_count": 2,
+    "off_hours": 1,
+    "off_scope_systems": 0,
+    "duration_min": 4.0,
+    "n_distinct_ips": 5,
+    "source_ip": "10.0.1.93",
+    "actions": [
+      "LOGOUT",
+      "QUERY_EXPORT",
+      "CONFIG_CHANGE",
+      "QUERY_READ",
+      "LOGIN"
+    ],
+    "ml_anomaly_score": 53.7,
+    "rule_bonus": 40,
+    "reasons": [
+      "Activity occurred outside normal working hours for this role",
+      "Performed 2 sensitive actions (export/download/config/escalation) in one session"
+    ],
+    "risk_score": 77.6,
+    "risk_band": "High"
+  },
+  {
+    "session_id": "u_sysadmin_1_8_17_55",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "timestamp": "2026-07-09T17:55:00",
+    "n_actions": 4,
+    "total_records": 43,
+    "sensitive_count": 2,
+    "off_hours": 1,
+    "off_scope_systems": 0,
+    "duration_min": 3.0,
+    "n_distinct_ips": 4,
+    "source_ip": "10.0.2.235",
+    "actions": [
+      "LOGIN",
+      "QUERY_EXPORT",
+      "PASSWORD_RESET",
+      "QUERY_READ"
+    ],
+    "ml_anomaly_score": 47.8,
+    "rule_bonus": 40,
+    "reasons": [
+      "Activity occurred outside normal working hours for this role",
+      "Performed 2 sensitive actions (export/download/config/escalation) in one session"
+    ],
+    "risk_score": 73.5,
+    "risk_band": "High"
+  },
+  {
+    "session_id": "u_support_1_7_19_51",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-08T19:51:00",
+    "n_actions": 2,
+    "total_records": 5,
+    "sensitive_count": 0,
+    "off_hours": 1,
+    "off_scope_systems": 0,
+    "duration_min": 1.0,
+    "n_distinct_ips": 2,
+    "source_ip": "10.0.4.5",
+    "actions": [
+      "QUERY_READ",
+      "QUERY_READ"
+    ],
+    "ml_anomaly_score": 65.1,
+    "rule_bonus": 20,
+    "reasons": [
+      "Activity occurred outside normal working hours for this role"
+    ],
+    "risk_score": 65.6,
+    "risk_band": "High"
+  },
+  {
+    "session_id": "u_dba_2_0_18_56",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-01T18:56:00",
+    "n_actions": 3,
+    "total_records": 17,
+    "sensitive_count": 0,
+    "off_hours": 1,
+    "off_scope_systems": 0,
+    "duration_min": 2.0,
+    "n_distinct_ips": 3,
+    "source_ip": "10.0.1.170",
+    "actions": [
+      "LOGOUT",
+      "QUERY_READ",
+      "LOGIN"
+    ],
+    "ml_anomaly_score": 52.4,
+    "rule_bonus": 20,
+    "reasons": [
+      "Activity occurred outside normal working hours for this role"
+    ],
+    "risk_score": 56.7,
+    "risk_band": "Medium"
+  },
+  {
+    "session_id": "u_vendor_1_0_10_38",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "timestamp": "2026-07-01T10:38:00",
+    "n_actions": 5,
+    "total_records": 23,
+    "sensitive_count": 3,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 4.0,
+    "n_distinct_ips": 5,
+    "source_ip": "10.0.3.225",
+    "actions": [
+      "LOGIN",
+      "QUERY_EXPORT",
+      "PASSWORD_RESET",
+      "CONFIG_CHANGE",
+      "LOGIN"
+    ],
+    "ml_anomaly_score": 50.8,
+    "rule_bonus": 20,
+    "reasons": [
+      "Performed 3 sensitive actions (export/download/config/escalation) in one session"
+    ],
+    "risk_score": 55.6,
+    "risk_band": "Medium"
+  },
+  {
+    "session_id": "u_dba_1_11_18_56",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "timestamp": "2026-07-12T18:56:00",
+    "n_actions": 4,
+    "total_records": 41,
+    "sensitive_count": 1,
+    "off_hours": 1,
+    "off_scope_systems": 0,
+    "duration_min": 3.0,
+    "n_distinct_ips": 4,
+    "source_ip": "10.0.1.111",
+    "actions": [
+      "LOGOUT",
+      "QUERY_READ",
+      "CONFIG_CHANGE",
+      "LOGIN"
+    ],
+    "ml_anomaly_score": 47.3,
+    "rule_bonus": 20,
+    "reasons": [
+      "Activity occurred outside normal working hours for this role"
+    ],
+    "risk_score": 53.1,
+    "risk_band": "Medium"
+  },
+  {
+    "session_id": "u_vendor_1_2_14_15",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "timestamp": "2026-07-03T14:15:00",
+    "n_actions": 5,
+    "total_records": 85,
+    "sensitive_count": 3,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 4.0,
+    "n_distinct_ips": 5,
+    "source_ip": "10.0.5.253",
+    "actions": [
+      "LOGIN",
+      "PASSWORD_RESET",
+      "CONFIG_CHANGE",
+      "PASSWORD_RESET",
+      "QUERY_READ"
+    ],
+    "ml_anomaly_score": 46.2,
+    "rule_bonus": 20,
+    "reasons": [
+      "Performed 3 sensitive actions (export/download/config/escalation) in one session"
+    ],
+    "risk_score": 52.3,
+    "risk_band": "Medium"
+  },
+  {
+    "session_id": "u_sysadmin_1_1_17_36",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "timestamp": "2026-07-02T17:36:00",
+    "n_actions": 2,
+    "total_records": 19,
+    "sensitive_count": 0,
+    "off_hours": 1,
+    "off_scope_systems": 0,
+    "duration_min": 1.0,
+    "n_distinct_ips": 2,
+    "source_ip": "10.0.5.68",
+    "actions": [
+      "LOGOUT",
+      "LOGIN"
+    ],
+    "ml_anomaly_score": 41.4,
+    "rule_bonus": 20,
+    "reasons": [
+      "Activity occurred outside normal working hours for this role"
+    ],
+    "risk_score": 49.0,
+    "risk_band": "Medium"
+  },
+  {
+    "session_id": "u_dba_2_4_18_48",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-05T18:48:00",
+    "n_actions": 2,
+    "total_records": 20,
+    "sensitive_count": 0,
+    "off_hours": 1,
+    "off_scope_systems": 0,
+    "duration_min": 1.0,
+    "n_distinct_ips": 2,
+    "source_ip": "10.0.2.93",
+    "actions": [
+      "LOGIN",
+      "LOGIN"
+    ],
+    "ml_anomaly_score": 41.3,
+    "rule_bonus": 20,
+    "reasons": [
+      "Activity occurred outside normal working hours for this role"
+    ],
+    "risk_score": 48.9,
+    "risk_band": "Medium"
+  },
+  {
+    "session_id": "u_support_1_9_19_25",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-10T19:25:00",
+    "n_actions": 3,
+    "total_records": 19,
+    "sensitive_count": 1,
+    "off_hours": 1,
+    "off_scope_systems": 0,
+    "duration_min": 2.0,
+    "n_distinct_ips": 3,
+    "source_ip": "10.0.5.174",
+    "actions": [
+      "LOGIN",
+      "CONFIG_CHANGE",
+      "LOGIN"
+    ],
+    "ml_anomaly_score": 40.9,
+    "rule_bonus": 20,
+    "reasons": [
+      "Activity occurred outside normal working hours for this role"
+    ],
+    "risk_score": 48.6,
+    "risk_band": "Medium"
+  },
+  {
+    "session_id": "u_dba_2_9_18_29",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "timestamp": "2026-07-10T18:29:00",
+    "n_actions": 2,
+    "total_records": 37,
+    "sensitive_count": 0,
+    "off_hours": 1,
+    "off_scope_systems": 0,
+    "duration_min": 1.0,
+    "n_distinct_ips": 2,
+    "source_ip": "10.0.5.5",
+    "actions": [
+      "QUERY_READ",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 39.6,
+    "rule_bonus": 20,
+    "reasons": [
+      "Activity occurred outside normal working hours for this role"
+    ],
+    "risk_score": 47.7,
+    "risk_band": "Medium"
+  },
+  {
+    "session_id": "u_support_1_5_19_9",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-06T19:09:00",
+    "n_actions": 2,
+    "total_records": 32,
+    "sensitive_count": 0,
+    "off_hours": 1,
+    "off_scope_systems": 0,
+    "duration_min": 1.0,
+    "n_distinct_ips": 2,
+    "source_ip": "10.0.5.85",
+    "actions": [
+      "LOGIN",
+      "LOGIN"
+    ],
+    "ml_anomaly_score": 38.9,
+    "rule_bonus": 20,
+    "reasons": [
+      "Activity occurred outside normal working hours for this role"
+    ],
+    "risk_score": 47.2,
+    "risk_band": "Medium"
+  },
+  {
+    "session_id": "u_sysadmin_1_4_12_30",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "timestamp": "2026-07-05T12:30:00",
+    "n_actions": 5,
+    "total_records": 28,
+    "sensitive_count": 2,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 4.0,
+    "n_distinct_ips": 5,
+    "source_ip": "10.0.1.65",
+    "actions": [
+      "QUERY_READ",
+      "CONFIG_CHANGE",
+      "CONFIG_CHANGE",
+      "LOGIN",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 36.2,
+    "rule_bonus": 20,
+    "reasons": [
+      "Performed 2 sensitive actions (export/download/config/escalation) in one session"
+    ],
+    "risk_score": 45.3,
+    "risk_band": "Medium"
+  },
+  {
+    "session_id": "u_vendor_1_10_16_36",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "timestamp": "2026-07-11T16:36:00",
+    "n_actions": 2,
+    "total_records": 34,
+    "sensitive_count": 0,
+    "off_hours": 1,
+    "off_scope_systems": 0,
+    "duration_min": 1.0,
+    "n_distinct_ips": 2,
+    "source_ip": "10.0.3.165",
+    "actions": [
+      "QUERY_READ",
+      "QUERY_READ"
+    ],
+    "ml_anomaly_score": 35.6,
+    "rule_bonus": 20,
+    "reasons": [
+      "Activity occurred outside normal working hours for this role"
+    ],
+    "risk_score": 44.9,
+    "risk_band": "Medium"
+  },
+  {
+    "session_id": "u_sysadmin_1_11_17_36",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "timestamp": "2026-07-12T17:36:00",
+    "n_actions": 2,
+    "total_records": 36,
+    "sensitive_count": 0,
+    "off_hours": 1,
+    "off_scope_systems": 0,
+    "duration_min": 1.0,
+    "n_distinct_ips": 2,
+    "source_ip": "10.0.2.135",
+    "actions": [
+      "LOGOUT",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 35.2,
+    "rule_bonus": 20,
+    "reasons": [
+      "Activity occurred outside normal working hours for this role"
+    ],
+    "risk_score": 44.6,
+    "risk_band": "Medium"
+  },
+  {
+    "session_id": "u_dba_2_8_18_20",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-09T18:20:00",
+    "n_actions": 3,
+    "total_records": 29,
+    "sensitive_count": 1,
+    "off_hours": 1,
+    "off_scope_systems": 0,
+    "duration_min": 2.0,
+    "n_distinct_ips": 3,
+    "source_ip": "10.0.4.114",
+    "actions": [
+      "QUERY_READ",
+      "QUERY_EXPORT",
+      "QUERY_READ"
+    ],
+    "ml_anomaly_score": 31.1,
+    "rule_bonus": 20,
+    "reasons": [
+      "Activity occurred outside normal working hours for this role"
+    ],
+    "risk_score": 41.8,
+    "risk_band": "Medium"
+  },
+  {
+    "session_id": "u_support_1_2_19_17",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-03T19:17:00",
+    "n_actions": 3,
+    "total_records": 41,
+    "sensitive_count": 1,
+    "off_hours": 1,
+    "off_scope_systems": 0,
+    "duration_min": 2.0,
+    "n_distinct_ips": 3,
+    "source_ip": "10.0.1.183",
+    "actions": [
+      "QUERY_READ",
+      "QUERY_EXPORT",
+      "QUERY_READ"
+    ],
+    "ml_anomaly_score": 27.1,
+    "rule_bonus": 20,
+    "reasons": [
+      "Activity occurred outside normal working hours for this role"
+    ],
+    "risk_score": 39.0,
+    "risk_band": "Medium"
+  },
+  {
+    "session_id": "u_support_1_3_19_57",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-04T19:57:00",
+    "n_actions": 3,
+    "total_records": 41,
+    "sensitive_count": 1,
+    "off_hours": 1,
+    "off_scope_systems": 0,
+    "duration_min": 2.0,
+    "n_distinct_ips": 3,
+    "source_ip": "10.0.5.248",
+    "actions": [
+      "QUERY_READ",
+      "QUERY_EXPORT",
+      "QUERY_READ"
+    ],
+    "ml_anomaly_score": 27.1,
+    "rule_bonus": 20,
+    "reasons": [
+      "Activity occurred outside normal working hours for this role"
+    ],
+    "risk_score": 39.0,
+    "risk_band": "Medium"
+  },
+  {
+    "session_id": "u_sysadmin_1_7_12_36",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "timestamp": "2026-07-08T12:36:00",
+    "n_actions": 5,
+    "total_records": 38,
+    "sensitive_count": 3,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 4.0,
+    "n_distinct_ips": 5,
+    "source_ip": "10.0.5.173",
+    "actions": [
+      "LOGOUT",
+      "PASSWORD_RESET",
+      "QUERY_EXPORT",
+      "QUERY_EXPORT",
+      "LOGIN"
+    ],
+    "ml_anomaly_score": 26.9,
+    "rule_bonus": 20,
+    "reasons": [
+      "Performed 3 sensitive actions (export/download/config/escalation) in one session"
+    ],
+    "risk_score": 38.8,
+    "risk_band": "Medium"
+  },
+  {
+    "session_id": "u_vendor_1_8_13_39",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "timestamp": "2026-07-09T13:39:00",
+    "n_actions": 5,
+    "total_records": 59,
+    "sensitive_count": 3,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 4.0,
+    "n_distinct_ips": 5,
+    "source_ip": "10.0.2.80",
+    "actions": [
+      "LOGIN",
+      "CONFIG_CHANGE",
+      "PASSWORD_RESET",
+      "QUERY_EXPORT",
+      "QUERY_READ"
+    ],
+    "ml_anomaly_score": 26.8,
+    "rule_bonus": 20,
+    "reasons": [
+      "Performed 3 sensitive actions (export/download/config/escalation) in one session"
+    ],
+    "risk_score": 38.8,
+    "risk_band": "Medium"
+  },
+  {
+    "session_id": "u_dba_2_13_18_49",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-14T18:49:00",
+    "n_actions": 3,
+    "total_records": 34,
+    "sensitive_count": 1,
+    "off_hours": 1,
+    "off_scope_systems": 0,
+    "duration_min": 2.0,
+    "n_distinct_ips": 3,
+    "source_ip": "10.0.5.57",
+    "actions": [
+      "QUERY_READ",
+      "CONFIG_CHANGE",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 26.0,
+    "rule_bonus": 20,
+    "reasons": [
+      "Activity occurred outside normal working hours for this role"
+    ],
+    "risk_score": 38.2,
+    "risk_band": "Medium"
+  },
+  {
+    "session_id": "u_dba_1_10_18_23",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "timestamp": "2026-07-11T18:23:00",
+    "n_actions": 3,
+    "total_records": 38,
+    "sensitive_count": 1,
+    "off_hours": 1,
+    "off_scope_systems": 0,
+    "duration_min": 2.0,
+    "n_distinct_ips": 3,
+    "source_ip": "10.0.1.80",
+    "actions": [
+      "LOGOUT",
+      "CONFIG_CHANGE",
+      "QUERY_READ"
+    ],
+    "ml_anomaly_score": 25.4,
+    "rule_bonus": 20,
+    "reasons": [
+      "Activity occurred outside normal working hours for this role"
+    ],
+    "risk_score": 37.8,
+    "risk_band": "Medium"
+  },
+  {
+    "session_id": "u_dba_2_5_18_51",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "timestamp": "2026-07-06T18:51:00",
+    "n_actions": 3,
+    "total_records": 36,
+    "sensitive_count": 1,
+    "off_hours": 1,
+    "off_scope_systems": 0,
+    "duration_min": 2.0,
+    "n_distinct_ips": 3,
+    "source_ip": "10.0.1.142",
+    "actions": [
+      "QUERY_READ",
+      "CONFIG_CHANGE",
+      "LOGIN"
+    ],
+    "ml_anomaly_score": 24.7,
+    "rule_bonus": 20,
+    "reasons": [
+      "Activity occurred outside normal working hours for this role"
+    ],
+    "risk_score": 37.3,
+    "risk_band": "Medium"
+  },
+  {
+    "session_id": "u_support_1_7_9_0",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-08T09:00:00",
+    "n_actions": 4,
+    "total_records": 23,
+    "sensitive_count": 2,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 3.0,
+    "n_distinct_ips": 4,
+    "source_ip": "10.0.3.75",
+    "actions": [
+      "LOGIN",
+      "QUERY_EXPORT",
+      "CONFIG_CHANGE",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 23.7,
+    "rule_bonus": 20,
+    "reasons": [
+      "Performed 2 sensitive actions (export/download/config/escalation) in one session"
+    ],
+    "risk_score": 36.6,
+    "risk_band": "Medium"
+  },
+  {
+    "session_id": "u_support_1_10_14_38",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-11T14:38:00",
+    "n_actions": 4,
+    "total_records": 24,
+    "sensitive_count": 2,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 3.0,
+    "n_distinct_ips": 4,
+    "source_ip": "10.0.3.250",
+    "actions": [
+      "LOGOUT",
+      "CONFIG_CHANGE",
+      "PASSWORD_RESET",
+      "QUERY_READ"
+    ],
+    "ml_anomaly_score": 22.4,
+    "rule_bonus": 20,
+    "reasons": [
+      "Performed 2 sensitive actions (export/download/config/escalation) in one session"
+    ],
+    "risk_score": 35.7,
+    "risk_band": "Medium"
+  },
+  {
+    "session_id": "u_sysadmin_1_0_13_13",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "timestamp": "2026-07-01T13:13:00",
+    "n_actions": 5,
+    "total_records": 72,
+    "sensitive_count": 2,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 4.0,
+    "n_distinct_ips": 5,
+    "source_ip": "10.0.2.68",
+    "actions": [
+      "LOGOUT",
+      "QUERY_READ",
+      "QUERY_EXPORT",
+      "PASSWORD_RESET",
+      "LOGIN"
+    ],
+    "ml_anomaly_score": 22.3,
+    "rule_bonus": 20,
+    "reasons": [
+      "Performed 2 sensitive actions (export/download/config/escalation) in one session"
+    ],
+    "risk_score": 35.6,
+    "risk_band": "Medium"
+  },
+  {
+    "session_id": "u_sysadmin_1_7_9_26",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "timestamp": "2026-07-08T09:26:00",
+    "n_actions": 5,
+    "total_records": 41,
+    "sensitive_count": 3,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 4.0,
+    "n_distinct_ips": 5,
+    "source_ip": "10.0.3.154",
+    "actions": [
+      "LOGOUT",
+      "QUERY_EXPORT",
+      "PASSWORD_RESET",
+      "CONFIG_CHANGE",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 22.1,
+    "rule_bonus": 20,
+    "reasons": [
+      "Performed 3 sensitive actions (export/download/config/escalation) in one session"
+    ],
+    "risk_score": 35.5,
+    "risk_band": "Medium"
+  },
+  {
+    "session_id": "u_support_1_5_16_0",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-06T16:00:00",
+    "n_actions": 5,
+    "total_records": 48,
+    "sensitive_count": 3,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 4.0,
+    "n_distinct_ips": 5,
+    "source_ip": "10.0.1.121",
+    "actions": [
+      "LOGOUT",
+      "QUERY_EXPORT",
+      "CONFIG_CHANGE",
+      "PASSWORD_RESET",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 21.5,
+    "rule_bonus": 20,
+    "reasons": [
+      "Performed 3 sensitive actions (export/download/config/escalation) in one session"
+    ],
+    "risk_score": 35.0,
+    "risk_band": "Medium"
+  },
+  {
+    "session_id": "u_dba_1_10_14_32",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "timestamp": "2026-07-11T14:32:00",
+    "n_actions": 2,
+    "total_records": 6,
+    "sensitive_count": 0,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 1.0,
+    "n_distinct_ips": 2,
+    "source_ip": "10.0.2.203",
+    "actions": [
+      "LOGIN",
+      "QUERY_READ"
+    ],
+    "ml_anomaly_score": 48.9,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 34.2,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_2_5_17_52",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "timestamp": "2026-07-06T17:52:00",
+    "n_actions": 5,
+    "total_records": 45,
+    "sensitive_count": 3,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 4.0,
+    "n_distinct_ips": 5,
+    "source_ip": "10.0.2.133",
+    "actions": [
+      "QUERY_READ",
+      "QUERY_EXPORT",
+      "CONFIG_CHANGE",
+      "PASSWORD_RESET",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 19.5,
+    "rule_bonus": 20,
+    "reasons": [
+      "Performed 3 sensitive actions (export/download/config/escalation) in one session"
+    ],
+    "risk_score": 33.6,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_vendor_1_11_15_49",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "timestamp": "2026-07-12T15:49:00",
+    "n_actions": 5,
+    "total_records": 44,
+    "sensitive_count": 3,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 4.0,
+    "n_distinct_ips": 5,
+    "source_ip": "10.0.3.143",
+    "actions": [
+      "LOGIN",
+      "QUERY_EXPORT",
+      "QUERY_EXPORT",
+      "CONFIG_CHANGE",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 19.4,
+    "rule_bonus": 20,
+    "reasons": [
+      "Performed 3 sensitive actions (export/download/config/escalation) in one session"
+    ],
+    "risk_score": 33.6,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_2_3_9_54",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-04T09:54:00",
+    "n_actions": 5,
+    "total_records": 68,
+    "sensitive_count": 2,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 4.0,
+    "n_distinct_ips": 5,
+    "source_ip": "10.0.3.193",
+    "actions": [
+      "LOGIN",
+      "CONFIG_CHANGE",
+      "PASSWORD_RESET",
+      "QUERY_READ",
+      "LOGIN"
+    ],
+    "ml_anomaly_score": 18.3,
+    "rule_bonus": 20,
+    "reasons": [
+      "Performed 2 sensitive actions (export/download/config/escalation) in one session"
+    ],
+    "risk_score": 32.8,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_support_1_7_15_36",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-08T15:36:00",
+    "n_actions": 5,
+    "total_records": 38,
+    "sensitive_count": 2,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 4.0,
+    "n_distinct_ips": 5,
+    "source_ip": "10.0.4.6",
+    "actions": [
+      "QUERY_READ",
+      "QUERY_EXPORT",
+      "QUERY_EXPORT",
+      "LOGIN",
+      "QUERY_READ"
+    ],
+    "ml_anomaly_score": 17.4,
+    "rule_bonus": 20,
+    "reasons": [
+      "Performed 2 sensitive actions (export/download/config/escalation) in one session"
+    ],
+    "risk_score": 32.2,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_2_11_11_38",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "timestamp": "2026-07-12T11:38:00",
+    "n_actions": 4,
+    "total_records": 57,
+    "sensitive_count": 2,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 3.0,
+    "n_distinct_ips": 4,
+    "source_ip": "10.0.2.101",
+    "actions": [
+      "LOGOUT",
+      "PASSWORD_RESET",
+      "PASSWORD_RESET",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 15.4,
+    "rule_bonus": 20,
+    "reasons": [
+      "Performed 2 sensitive actions (export/download/config/escalation) in one session"
+    ],
+    "risk_score": 30.8,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_vendor_1_9_10_5",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "timestamp": "2026-07-10T10:05:00",
+    "n_actions": 4,
+    "total_records": 32,
+    "sensitive_count": 2,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 3.0,
+    "n_distinct_ips": 4,
+    "source_ip": "10.0.5.184",
+    "actions": [
+      "QUERY_READ",
+      "CONFIG_CHANGE",
+      "CONFIG_CHANGE",
+      "QUERY_READ"
+    ],
+    "ml_anomaly_score": 14.4,
+    "rule_bonus": 20,
+    "reasons": [
+      "Performed 2 sensitive actions (export/download/config/escalation) in one session"
+    ],
+    "risk_score": 30.1,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_sysadmin_1_0_8_55",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "timestamp": "2026-07-01T08:55:00",
+    "n_actions": 3,
+    "total_records": 36,
+    "sensitive_count": 0,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 2.0,
+    "n_distinct_ips": 2,
+    "source_ip": "10.0.4.153",
+    "actions": [
+      "LOGOUT",
+      "LOGIN",
+      "QUERY_READ"
+    ],
+    "ml_anomaly_score": 42.3,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 29.6,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_sysadmin_1_2_9_46",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "timestamp": "2026-07-03T09:46:00",
+    "n_actions": 4,
+    "total_records": 55,
+    "sensitive_count": 2,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 3.0,
+    "n_distinct_ips": 4,
+    "source_ip": "10.0.3.104",
+    "actions": [
+      "LOGOUT",
+      "QUERY_EXPORT",
+      "CONFIG_CHANGE",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 12.3,
+    "rule_bonus": 20,
+    "reasons": [
+      "Performed 2 sensitive actions (export/download/config/escalation) in one session"
+    ],
+    "risk_score": 28.6,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_1_13_9_48",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "timestamp": "2026-07-14T09:48:00",
+    "n_actions": 4,
+    "total_records": 35,
+    "sensitive_count": 2,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 3.0,
+    "n_distinct_ips": 4,
+    "source_ip": "10.0.4.137",
+    "actions": [
+      "QUERY_READ",
+      "CONFIG_CHANGE",
+      "QUERY_EXPORT",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 12.0,
+    "rule_bonus": 20,
+    "reasons": [
+      "Performed 2 sensitive actions (export/download/config/escalation) in one session"
+    ],
+    "risk_score": 28.4,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_2_1_16_18",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-02T16:18:00",
+    "n_actions": 5,
+    "total_records": 62,
+    "sensitive_count": 2,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 4.0,
+    "n_distinct_ips": 5,
+    "source_ip": "10.0.3.56",
+    "actions": [
+      "LOGIN",
+      "LOGIN",
+      "QUERY_EXPORT",
+      "CONFIG_CHANGE",
+      "LOGIN"
+    ],
+    "ml_anomaly_score": 11.7,
+    "rule_bonus": 20,
+    "reasons": [
+      "Performed 2 sensitive actions (export/download/config/escalation) in one session"
+    ],
+    "risk_score": 28.2,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_1_5_17_34",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "timestamp": "2026-07-06T17:34:00",
+    "n_actions": 5,
+    "total_records": 62,
+    "sensitive_count": 2,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 4.0,
+    "n_distinct_ips": 5,
+    "source_ip": "10.0.1.228",
+    "actions": [
+      "LOGIN",
+      "CONFIG_CHANGE",
+      "LOGIN",
+      "PASSWORD_RESET",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 11.7,
+    "rule_bonus": 20,
+    "reasons": [
+      "Performed 2 sensitive actions (export/download/config/escalation) in one session"
+    ],
+    "risk_score": 28.2,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_2_6_13_40",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-07T13:40:00",
+    "n_actions": 4,
+    "total_records": 36,
+    "sensitive_count": 2,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 3.0,
+    "n_distinct_ips": 4,
+    "source_ip": "10.0.2.99",
+    "actions": [
+      "QUERY_READ",
+      "CONFIG_CHANGE",
+      "PASSWORD_RESET",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 11.0,
+    "rule_bonus": 20,
+    "reasons": [
+      "Performed 2 sensitive actions (export/download/config/escalation) in one session"
+    ],
+    "risk_score": 27.7,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_2_3_14_21",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-04T14:21:00",
+    "n_actions": 4,
+    "total_records": 37,
+    "sensitive_count": 1,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 3.0,
+    "n_distinct_ips": 3,
+    "source_ip": "10.0.1.121",
+    "actions": [
+      "QUERY_READ",
+      "LOGIN",
+      "QUERY_EXPORT",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 39.4,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 27.6,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_2_7_16_4",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "timestamp": "2026-07-08T16:04:00",
+    "n_actions": 4,
+    "total_records": 53,
+    "sensitive_count": 2,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 3.0,
+    "n_distinct_ips": 4,
+    "source_ip": "10.0.1.33",
+    "actions": [
+      "LOGOUT",
+      "QUERY_EXPORT",
+      "QUERY_EXPORT",
+      "QUERY_READ"
+    ],
+    "ml_anomaly_score": 10.6,
+    "rule_bonus": 20,
+    "reasons": [
+      "Performed 2 sensitive actions (export/download/config/escalation) in one session"
+    ],
+    "risk_score": 27.4,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_1_5_11_30",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "timestamp": "2026-07-06T11:30:00",
+    "n_actions": 4,
+    "total_records": 39,
+    "sensitive_count": 2,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 3.0,
+    "n_distinct_ips": 4,
+    "source_ip": "10.0.4.163",
+    "actions": [
+      "LOGIN",
+      "CONFIG_CHANGE",
+      "CONFIG_CHANGE",
+      "LOGIN"
+    ],
+    "ml_anomaly_score": 10.4,
+    "rule_bonus": 20,
+    "reasons": [
+      "Performed 2 sensitive actions (export/download/config/escalation) in one session"
+    ],
+    "risk_score": 27.3,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_vendor_1_7_13_42",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "timestamp": "2026-07-08T13:42:00",
+    "n_actions": 5,
+    "total_records": 54,
+    "sensitive_count": 2,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 4.0,
+    "n_distinct_ips": 5,
+    "source_ip": "10.0.4.70",
+    "actions": [
+      "LOGOUT",
+      "QUERY_READ",
+      "CONFIG_CHANGE",
+      "PASSWORD_RESET",
+      "QUERY_READ"
+    ],
+    "ml_anomaly_score": 10.1,
+    "rule_bonus": 20,
+    "reasons": [
+      "Performed 2 sensitive actions (export/download/config/escalation) in one session"
+    ],
+    "risk_score": 27.1,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_1_4_11_31",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "timestamp": "2026-07-05T11:31:00",
+    "n_actions": 4,
+    "total_records": 41,
+    "sensitive_count": 2,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 3.0,
+    "n_distinct_ips": 4,
+    "source_ip": "10.0.3.226",
+    "actions": [
+      "QUERY_READ",
+      "PASSWORD_RESET",
+      "PASSWORD_RESET",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 9.9,
+    "rule_bonus": 20,
+    "reasons": [
+      "Performed 2 sensitive actions (export/download/config/escalation) in one session"
+    ],
+    "risk_score": 26.9,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_1_7_10_47",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "timestamp": "2026-07-08T10:47:00",
+    "n_actions": 5,
+    "total_records": 44,
+    "sensitive_count": 2,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 4.0,
+    "n_distinct_ips": 5,
+    "source_ip": "10.0.5.152",
+    "actions": [
+      "QUERY_READ",
+      "LOGIN",
+      "PASSWORD_RESET",
+      "CONFIG_CHANGE",
+      "QUERY_READ"
+    ],
+    "ml_anomaly_score": 9.7,
+    "rule_bonus": 20,
+    "reasons": [
+      "Performed 2 sensitive actions (export/download/config/escalation) in one session"
+    ],
+    "risk_score": 26.8,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_2_8_15_29",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "timestamp": "2026-07-09T15:29:00",
+    "n_actions": 5,
+    "total_records": 44,
+    "sensitive_count": 2,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 4.0,
+    "n_distinct_ips": 5,
+    "source_ip": "10.0.3.155",
+    "actions": [
+      "LOGOUT",
+      "CONFIG_CHANGE",
+      "LOGIN",
+      "QUERY_EXPORT",
+      "LOGIN"
+    ],
+    "ml_anomaly_score": 9.7,
+    "rule_bonus": 20,
+    "reasons": [
+      "Performed 2 sensitive actions (export/download/config/escalation) in one session"
+    ],
+    "risk_score": 26.8,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_vendor_1_11_14_43",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "timestamp": "2026-07-12T14:43:00",
+    "n_actions": 5,
+    "total_records": 44,
+    "sensitive_count": 2,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 4.0,
+    "n_distinct_ips": 5,
+    "source_ip": "10.0.3.11",
+    "actions": [
+      "QUERY_READ",
+      "QUERY_EXPORT",
+      "CONFIG_CHANGE",
+      "QUERY_READ",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 9.7,
+    "rule_bonus": 20,
+    "reasons": [
+      "Performed 2 sensitive actions (export/download/config/escalation) in one session"
+    ],
+    "risk_score": 26.8,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_2_11_10_8",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "timestamp": "2026-07-12T10:08:00",
+    "n_actions": 5,
+    "total_records": 47,
+    "sensitive_count": 2,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 4.0,
+    "n_distinct_ips": 5,
+    "source_ip": "10.0.5.241",
+    "actions": [
+      "QUERY_READ",
+      "QUERY_EXPORT",
+      "PASSWORD_RESET",
+      "LOGIN",
+      "QUERY_READ"
+    ],
+    "ml_anomaly_score": 9.5,
+    "rule_bonus": 20,
+    "reasons": [
+      "Performed 2 sensitive actions (export/download/config/escalation) in one session"
+    ],
+    "risk_score": 26.6,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_support_1_13_15_29",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-14T15:29:00",
+    "n_actions": 4,
+    "total_records": 52,
+    "sensitive_count": 2,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 3.0,
+    "n_distinct_ips": 4,
+    "source_ip": "10.0.5.226",
+    "actions": [
+      "QUERY_READ",
+      "CONFIG_CHANGE",
+      "CONFIG_CHANGE",
+      "QUERY_READ"
+    ],
+    "ml_anomaly_score": 9.4,
+    "rule_bonus": 20,
+    "reasons": [
+      "Performed 2 sensitive actions (export/download/config/escalation) in one session"
+    ],
+    "risk_score": 26.6,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_1_4_12_44",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "timestamp": "2026-07-05T12:44:00",
+    "n_actions": 5,
+    "total_records": 49,
+    "sensitive_count": 2,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 4.0,
+    "n_distinct_ips": 5,
+    "source_ip": "10.0.1.76",
+    "actions": [
+      "QUERY_READ",
+      "QUERY_READ",
+      "PASSWORD_RESET",
+      "PASSWORD_RESET",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 9.3,
+    "rule_bonus": 20,
+    "reasons": [
+      "Performed 2 sensitive actions (export/download/config/escalation) in one session"
+    ],
+    "risk_score": 26.5,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_sysadmin_1_9_10_53",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "timestamp": "2026-07-10T10:53:00",
+    "n_actions": 5,
+    "total_records": 48,
+    "sensitive_count": 2,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 4.0,
+    "n_distinct_ips": 5,
+    "source_ip": "10.0.2.17",
+    "actions": [
+      "LOGOUT",
+      "CONFIG_CHANGE",
+      "LOGIN",
+      "QUERY_EXPORT",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 9.1,
+    "rule_bonus": 20,
+    "reasons": [
+      "Performed 2 sensitive actions (export/download/config/escalation) in one session"
+    ],
+    "risk_score": 26.4,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_1_11_14_12",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "timestamp": "2026-07-12T14:12:00",
+    "n_actions": 5,
+    "total_records": 57,
+    "sensitive_count": 2,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 4.0,
+    "n_distinct_ips": 5,
+    "source_ip": "10.0.4.226",
+    "actions": [
+      "LOGOUT",
+      "QUERY_EXPORT",
+      "CONFIG_CHANGE",
+      "QUERY_READ",
+      "LOGIN"
+    ],
+    "ml_anomaly_score": 8.6,
+    "rule_bonus": 20,
+    "reasons": [
+      "Performed 2 sensitive actions (export/download/config/escalation) in one session"
+    ],
+    "risk_score": 26.0,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_2_5_16_18",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-06T16:18:00",
+    "n_actions": 2,
+    "total_records": 7,
+    "sensitive_count": 0,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 1.0,
+    "n_distinct_ips": 2,
+    "source_ip": "10.0.3.65",
+    "actions": [
+      "QUERY_READ",
+      "QUERY_READ"
+    ],
+    "ml_anomaly_score": 37.0,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 25.9,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_vendor_1_7_12_46",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "timestamp": "2026-07-08T12:46:00",
+    "n_actions": 2,
+    "total_records": 7,
+    "sensitive_count": 0,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 1.0,
+    "n_distinct_ips": 2,
+    "source_ip": "10.0.2.194",
+    "actions": [
+      "LOGIN",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 37.0,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 25.9,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_vendor_1_1_10_47",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "timestamp": "2026-07-02T10:47:00",
+    "n_actions": 4,
+    "total_records": 50,
+    "sensitive_count": 2,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 3.0,
+    "n_distinct_ips": 4,
+    "source_ip": "10.0.2.184",
+    "actions": [
+      "QUERY_READ",
+      "QUERY_EXPORT",
+      "CONFIG_CHANGE",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 8.3,
+    "rule_bonus": 20,
+    "reasons": [
+      "Performed 2 sensitive actions (export/download/config/escalation) in one session"
+    ],
+    "risk_score": 25.8,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_2_3_15_46",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "timestamp": "2026-07-04T15:46:00",
+    "n_actions": 5,
+    "total_records": 59,
+    "sensitive_count": 2,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 4.0,
+    "n_distinct_ips": 5,
+    "source_ip": "10.0.5.7",
+    "actions": [
+      "LOGIN",
+      "CONFIG_CHANGE",
+      "LOGIN",
+      "CONFIG_CHANGE",
+      "QUERY_READ"
+    ],
+    "ml_anomaly_score": 8.1,
+    "rule_bonus": 20,
+    "reasons": [
+      "Performed 2 sensitive actions (export/download/config/escalation) in one session"
+    ],
+    "risk_score": 25.7,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_support_1_9_18_2",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-10T18:02:00",
+    "n_actions": 5,
+    "total_records": 58,
+    "sensitive_count": 2,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 4.0,
+    "n_distinct_ips": 5,
+    "source_ip": "10.0.4.196",
+    "actions": [
+      "QUERY_READ",
+      "LOGIN",
+      "QUERY_EXPORT",
+      "QUERY_EXPORT",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 8.1,
+    "rule_bonus": 20,
+    "reasons": [
+      "Performed 2 sensitive actions (export/download/config/escalation) in one session"
+    ],
+    "risk_score": 25.7,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_support_1_12_16_2",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-13T16:02:00",
+    "n_actions": 5,
+    "total_records": 59,
+    "sensitive_count": 2,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 4.0,
+    "n_distinct_ips": 5,
+    "source_ip": "10.0.4.96",
+    "actions": [
+      "LOGIN",
+      "CONFIG_CHANGE",
+      "LOGIN",
+      "QUERY_EXPORT",
+      "QUERY_READ"
+    ],
+    "ml_anomaly_score": 8.1,
+    "rule_bonus": 20,
+    "reasons": [
+      "Performed 2 sensitive actions (export/download/config/escalation) in one session"
+    ],
+    "risk_score": 25.7,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_vendor_1_5_14_30",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "timestamp": "2026-07-06T14:30:00",
+    "n_actions": 4,
+    "total_records": 49,
+    "sensitive_count": 2,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 3.0,
+    "n_distinct_ips": 4,
+    "source_ip": "10.0.4.117",
+    "actions": [
+      "LOGOUT",
+      "QUERY_EXPORT",
+      "CONFIG_CHANGE",
+      "QUERY_READ"
+    ],
+    "ml_anomaly_score": 7.8,
+    "rule_bonus": 20,
+    "reasons": [
+      "Performed 2 sensitive actions (export/download/config/escalation) in one session"
+    ],
+    "risk_score": 25.5,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_support_1_8_10_48",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-09T10:48:00",
+    "n_actions": 4,
+    "total_records": 45,
+    "sensitive_count": 2,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 3.0,
+    "n_distinct_ips": 4,
+    "source_ip": "10.0.2.213",
+    "actions": [
+      "QUERY_READ",
+      "CONFIG_CHANGE",
+      "CONFIG_CHANGE",
+      "LOGIN"
+    ],
+    "ml_anomaly_score": 7.9,
+    "rule_bonus": 20,
+    "reasons": [
+      "Performed 2 sensitive actions (export/download/config/escalation) in one session"
+    ],
+    "risk_score": 25.5,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_support_1_4_12_41",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-05T12:41:00",
+    "n_actions": 4,
+    "total_records": 48,
+    "sensitive_count": 2,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 3.0,
+    "n_distinct_ips": 4,
+    "source_ip": "10.0.1.43",
+    "actions": [
+      "LOGIN",
+      "QUERY_EXPORT",
+      "QUERY_EXPORT",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 7.7,
+    "rule_bonus": 20,
+    "reasons": [
+      "Performed 2 sensitive actions (export/download/config/escalation) in one session"
+    ],
+    "risk_score": 25.4,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_sysadmin_1_8_15_33",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "timestamp": "2026-07-09T15:33:00",
+    "n_actions": 4,
+    "total_records": 46,
+    "sensitive_count": 2,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 3.0,
+    "n_distinct_ips": 4,
+    "source_ip": "10.0.4.105",
+    "actions": [
+      "QUERY_READ",
+      "QUERY_EXPORT",
+      "QUERY_EXPORT",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 7.0,
+    "rule_bonus": 20,
+    "reasons": [
+      "Performed 2 sensitive actions (export/download/config/escalation) in one session"
+    ],
+    "risk_score": 24.9,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_vendor_1_9_13_57",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "timestamp": "2026-07-10T13:57:00",
+    "n_actions": 4,
+    "total_records": 46,
+    "sensitive_count": 2,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 3.0,
+    "n_distinct_ips": 4,
+    "source_ip": "10.0.4.95",
+    "actions": [
+      "LOGIN",
+      "PASSWORD_RESET",
+      "CONFIG_CHANGE",
+      "LOGIN"
+    ],
+    "ml_anomaly_score": 7.0,
+    "rule_bonus": 20,
+    "reasons": [
+      "Performed 2 sensitive actions (export/download/config/escalation) in one session"
+    ],
+    "risk_score": 24.9,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_1_0_10_1",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "timestamp": "2026-07-01T10:01:00",
+    "n_actions": 3,
+    "total_records": 9,
+    "sensitive_count": 1,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 2.0,
+    "n_distinct_ips": 3,
+    "source_ip": "10.0.1.174",
+    "actions": [
+      "LOGIN",
+      "PASSWORD_RESET",
+      "LOGIN"
+    ],
+    "ml_anomaly_score": 35.2,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 24.6,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_support_1_6_14_6",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-07T14:06:00",
+    "n_actions": 4,
+    "total_records": 56,
+    "sensitive_count": 0,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 3.0,
+    "n_distinct_ips": 4,
+    "source_ip": "10.0.3.49",
+    "actions": [
+      "LOGIN",
+      "LOGIN",
+      "QUERY_READ",
+      "QUERY_READ"
+    ],
+    "ml_anomaly_score": 34.9,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 24.4,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_sysadmin_1_11_11_2",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "timestamp": "2026-07-12T11:02:00",
+    "n_actions": 3,
+    "total_records": 49,
+    "sensitive_count": 0,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 2.0,
+    "n_distinct_ips": 3,
+    "source_ip": "10.0.3.108",
+    "actions": [
+      "LOGIN",
+      "QUERY_READ",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 34.0,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 23.8,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_vendor_1_12_13_8",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "timestamp": "2026-07-13T13:08:00",
+    "n_actions": 5,
+    "total_records": 42,
+    "sensitive_count": 1,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 4.0,
+    "n_distinct_ips": 5,
+    "source_ip": "10.0.5.119",
+    "actions": [
+      "LOGOUT",
+      "QUERY_EXPORT",
+      "LOGIN",
+      "LOGIN",
+      "LOGIN"
+    ],
+    "ml_anomaly_score": 32.5,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 22.8,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_support_1_11_14_45",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-12T14:45:00",
+    "n_actions": 2,
+    "total_records": 11,
+    "sensitive_count": 0,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 1.0,
+    "n_distinct_ips": 2,
+    "source_ip": "10.0.1.247",
+    "actions": [
+      "LOGOUT",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 32.3,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 22.6,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_support_1_5_18_4",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-06T18:04:00",
+    "n_actions": 4,
+    "total_records": 18,
+    "sensitive_count": 1,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 3.0,
+    "n_distinct_ips": 4,
+    "source_ip": "10.0.4.251",
+    "actions": [
+      "LOGIN",
+      "LOGIN",
+      "QUERY_EXPORT",
+      "LOGIN"
+    ],
+    "ml_anomaly_score": 30.2,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 21.1,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_vendor_1_2_11_42",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "timestamp": "2026-07-03T11:42:00",
+    "n_actions": 4,
+    "total_records": 51,
+    "sensitive_count": 0,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 3.0,
+    "n_distinct_ips": 4,
+    "source_ip": "10.0.3.24",
+    "actions": [
+      "LOGOUT",
+      "QUERY_READ",
+      "QUERY_READ",
+      "LOGIN"
+    ],
+    "ml_anomaly_score": 29.9,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 20.9,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_2_6_15_17",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "timestamp": "2026-07-07T15:17:00",
+    "n_actions": 2,
+    "total_records": 36,
+    "sensitive_count": 0,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 1.0,
+    "n_distinct_ips": 2,
+    "source_ip": "10.0.3.199",
+    "actions": [
+      "LOGOUT",
+      "LOGIN"
+    ],
+    "ml_anomaly_score": 29.2,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 20.4,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_sysadmin_1_13_12_24",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "timestamp": "2026-07-14T12:24:00",
+    "n_actions": 5,
+    "total_records": 61,
+    "sensitive_count": 1,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 4.0,
+    "n_distinct_ips": 5,
+    "source_ip": "10.0.3.220",
+    "actions": [
+      "LOGIN",
+      "QUERY_READ",
+      "CONFIG_CHANGE",
+      "QUERY_READ",
+      "LOGIN"
+    ],
+    "ml_anomaly_score": 29.0,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 20.3,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_support_1_0_14_1",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-01T14:01:00",
+    "n_actions": 3,
+    "total_records": 13,
+    "sensitive_count": 0,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 2.0,
+    "n_distinct_ips": 3,
+    "source_ip": "10.0.1.59",
+    "actions": [
+      "LOGIN",
+      "LOGIN",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 26.7,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 18.7,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_1_1_12_34",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "timestamp": "2026-07-02T12:34:00",
+    "n_actions": 3,
+    "total_records": 13,
+    "sensitive_count": 0,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 2.0,
+    "n_distinct_ips": 3,
+    "source_ip": "10.0.3.119",
+    "actions": [
+      "QUERY_READ",
+      "QUERY_READ",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 26.7,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 18.7,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_sysadmin_1_6_15_51",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "timestamp": "2026-07-07T15:51:00",
+    "n_actions": 4,
+    "total_records": 45,
+    "sensitive_count": 0,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 3.0,
+    "n_distinct_ips": 4,
+    "source_ip": "10.0.1.37",
+    "actions": [
+      "LOGIN",
+      "QUERY_READ",
+      "LOGIN",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 26.5,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 18.5,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_support_1_11_16_30",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-12T16:30:00",
+    "n_actions": 4,
+    "total_records": 37,
+    "sensitive_count": 0,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 3.0,
+    "n_distinct_ips": 4,
+    "source_ip": "10.0.1.233",
+    "actions": [
+      "QUERY_READ",
+      "LOGIN",
+      "LOGIN",
+      "LOGIN"
+    ],
+    "ml_anomaly_score": 26.2,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 18.3,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_sysadmin_1_9_9_33",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "timestamp": "2026-07-10T09:33:00",
+    "n_actions": 5,
+    "total_records": 54,
+    "sensitive_count": 1,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 4.0,
+    "n_distinct_ips": 5,
+    "source_ip": "10.0.4.252",
+    "actions": [
+      "QUERY_READ",
+      "QUERY_EXPORT",
+      "LOGIN",
+      "LOGIN",
+      "LOGIN"
+    ],
+    "ml_anomaly_score": 25.8,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 18.1,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_2_6_12_39",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-07T12:39:00",
+    "n_actions": 3,
+    "total_records": 11,
+    "sensitive_count": 1,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 2.0,
+    "n_distinct_ips": 3,
+    "source_ip": "10.0.1.80",
+    "actions": [
+      "LOGOUT",
+      "CONFIG_CHANGE",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 25.6,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 17.9,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_2_10_10_28",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-11T10:28:00",
+    "n_actions": 4,
+    "total_records": 42,
+    "sensitive_count": 0,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 3.0,
+    "n_distinct_ips": 4,
+    "source_ip": "10.0.5.47",
+    "actions": [
+      "LOGIN",
+      "QUERY_READ",
+      "LOGIN",
+      "QUERY_READ"
+    ],
+    "ml_anomaly_score": 24.9,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 17.4,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_sysadmin_1_4_10_17",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "timestamp": "2026-07-05T10:17:00",
+    "n_actions": 2,
+    "total_records": 14,
+    "sensitive_count": 0,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 1.0,
+    "n_distinct_ips": 2,
+    "source_ip": "10.0.2.164",
+    "actions": [
+      "LOGOUT",
+      "QUERY_READ"
+    ],
+    "ml_anomaly_score": 24.6,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 17.2,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_support_1_0_16_13",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-01T16:13:00",
+    "n_actions": 5,
+    "total_records": 49,
+    "sensitive_count": 1,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 4.0,
+    "n_distinct_ips": 5,
+    "source_ip": "10.0.4.49",
+    "actions": [
+      "LOGIN",
+      "LOGIN",
+      "CONFIG_CHANGE",
+      "LOGIN",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 24.2,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 16.9,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_2_2_10_24",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "timestamp": "2026-07-03T10:24:00",
+    "n_actions": 5,
+    "total_records": 50,
+    "sensitive_count": 1,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 4.0,
+    "n_distinct_ips": 5,
+    "source_ip": "10.0.4.90",
+    "actions": [
+      "LOGIN",
+      "QUERY_EXPORT",
+      "QUERY_READ",
+      "LOGIN",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 23.9,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 16.7,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_support_1_8_12_24",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-09T12:24:00",
+    "n_actions": 4,
+    "total_records": 38,
+    "sensitive_count": 0,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 3.0,
+    "n_distinct_ips": 4,
+    "source_ip": "10.0.3.239",
+    "actions": [
+      "LOGIN",
+      "LOGIN",
+      "LOGIN",
+      "LOGIN"
+    ],
+    "ml_anomaly_score": 23.8,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 16.7,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_vendor_1_4_14_47",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "timestamp": "2026-07-05T14:47:00",
+    "n_actions": 3,
+    "total_records": 16,
+    "sensitive_count": 0,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 2.0,
+    "n_distinct_ips": 3,
+    "source_ip": "10.0.3.170",
+    "actions": [
+      "LOGOUT",
+      "LOGIN",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 23.7,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 16.6,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_vendor_1_6_15_43",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "timestamp": "2026-07-07T15:43:00",
+    "n_actions": 5,
+    "total_records": 58,
+    "sensitive_count": 1,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 4.0,
+    "n_distinct_ips": 5,
+    "source_ip": "10.0.1.173",
+    "actions": [
+      "LOGOUT",
+      "QUERY_READ",
+      "PASSWORD_RESET",
+      "LOGIN",
+      "QUERY_READ"
+    ],
+    "ml_anomaly_score": 23.6,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 16.5,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_vendor_1_0_11_29",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "timestamp": "2026-07-01T11:29:00",
+    "n_actions": 4,
+    "total_records": 39,
+    "sensitive_count": 0,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 3.0,
+    "n_distinct_ips": 4,
+    "source_ip": "10.0.5.234",
+    "actions": [
+      "LOGOUT",
+      "LOGIN",
+      "QUERY_READ",
+      "LOGIN"
+    ],
+    "ml_anomaly_score": 23.5,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 16.4,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_vendor_1_13_11_51",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "timestamp": "2026-07-14T11:51:00",
+    "n_actions": 5,
+    "total_records": 59,
+    "sensitive_count": 1,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 4.0,
+    "n_distinct_ips": 5,
+    "source_ip": "10.0.3.245",
+    "actions": [
+      "LOGIN",
+      "LOGIN",
+      "LOGIN",
+      "PASSWORD_RESET",
+      "LOGIN"
+    ],
+    "ml_anomaly_score": 23.4,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 16.4,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_sysadmin_1_12_12_44",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "timestamp": "2026-07-13T12:44:00",
+    "n_actions": 4,
+    "total_records": 64,
+    "sensitive_count": 1,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 3.0,
+    "n_distinct_ips": 4,
+    "source_ip": "10.0.2.57",
+    "actions": [
+      "QUERY_READ",
+      "QUERY_READ",
+      "PASSWORD_RESET",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 23.1,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 16.2,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_2_13_15_39",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "timestamp": "2026-07-14T15:39:00",
+    "n_actions": 3,
+    "total_records": 20,
+    "sensitive_count": 0,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 2.0,
+    "n_distinct_ips": 3,
+    "source_ip": "10.0.1.153",
+    "actions": [
+      "LOGIN",
+      "LOGIN",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 21.9,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 15.3,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_2_0_16_24",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-01T16:24:00",
+    "n_actions": 3,
+    "total_records": 29,
+    "sensitive_count": 0,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 2.0,
+    "n_distinct_ips": 3,
+    "source_ip": "10.0.1.59",
+    "actions": [
+      "LOGOUT",
+      "LOGIN",
+      "LOGIN"
+    ],
+    "ml_anomaly_score": 18.1,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 12.7,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_support_1_8_11_55",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-09T11:55:00",
+    "n_actions": 2,
+    "total_records": 33,
+    "sensitive_count": 0,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 1.0,
+    "n_distinct_ips": 2,
+    "source_ip": "10.0.3.142",
+    "actions": [
+      "LOGOUT",
+      "LOGIN"
+    ],
+    "ml_anomaly_score": 17.2,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 12.0,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_sysadmin_1_3_11_53",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "timestamp": "2026-07-04T11:53:00",
+    "n_actions": 3,
+    "total_records": 33,
+    "sensitive_count": 0,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 2.0,
+    "n_distinct_ips": 3,
+    "source_ip": "10.0.4.172",
+    "actions": [
+      "LOGIN",
+      "LOGIN",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 16.3,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 11.4,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_sysadmin_1_12_8_53",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "timestamp": "2026-07-13T08:53:00",
+    "n_actions": 3,
+    "total_records": 35,
+    "sensitive_count": 0,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 2.0,
+    "n_distinct_ips": 3,
+    "source_ip": "10.0.5.114",
+    "actions": [
+      "LOGIN",
+      "LOGIN",
+      "LOGIN"
+    ],
+    "ml_anomaly_score": 16.1,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 11.3,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_1_12_17_33",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "timestamp": "2026-07-13T17:33:00",
+    "n_actions": 3,
+    "total_records": 35,
+    "sensitive_count": 0,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 2.0,
+    "n_distinct_ips": 3,
+    "source_ip": "10.0.3.50",
+    "actions": [
+      "LOGOUT",
+      "LOGIN",
+      "QUERY_READ"
+    ],
+    "ml_anomaly_score": 16.1,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 11.3,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_vendor_1_8_15_56",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "timestamp": "2026-07-09T15:56:00",
+    "n_actions": 4,
+    "total_records": 29,
+    "sensitive_count": 1,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 3.0,
+    "n_distinct_ips": 4,
+    "source_ip": "10.0.5.97",
+    "actions": [
+      "LOGOUT",
+      "QUERY_READ",
+      "PASSWORD_RESET",
+      "QUERY_READ"
+    ],
+    "ml_anomaly_score": 14.5,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 10.1,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_sysadmin_1_7_14_4",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "timestamp": "2026-07-08T14:04:00",
+    "n_actions": 2,
+    "total_records": 32,
+    "sensitive_count": 0,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 1.0,
+    "n_distinct_ips": 2,
+    "source_ip": "10.0.2.97",
+    "actions": [
+      "LOGIN",
+      "QUERY_READ"
+    ],
+    "ml_anomaly_score": 13.8,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 9.7,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_support_1_13_12_47",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-14T12:47:00",
+    "n_actions": 2,
+    "total_records": 32,
+    "sensitive_count": 0,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 1.0,
+    "n_distinct_ips": 2,
+    "source_ip": "10.0.5.149",
+    "actions": [
+      "QUERY_READ",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 13.8,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 9.7,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_support_1_1_14_49",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-02T14:49:00",
+    "n_actions": 4,
+    "total_records": 57,
+    "sensitive_count": 1,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 3.0,
+    "n_distinct_ips": 4,
+    "source_ip": "10.0.5.181",
+    "actions": [
+      "LOGIN",
+      "CONFIG_CHANGE",
+      "LOGIN",
+      "QUERY_READ"
+    ],
+    "ml_anomaly_score": 13.6,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 9.5,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_sysadmin_1_5_15_59",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "timestamp": "2026-07-06T15:59:00",
+    "n_actions": 4,
+    "total_records": 57,
+    "sensitive_count": 1,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 3.0,
+    "n_distinct_ips": 4,
+    "source_ip": "10.0.4.63",
+    "actions": [
+      "QUERY_READ",
+      "CONFIG_CHANGE",
+      "QUERY_READ",
+      "LOGIN"
+    ],
+    "ml_anomaly_score": 13.6,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 9.5,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_2_10_12_22",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-11T12:22:00",
+    "n_actions": 2,
+    "total_records": 17,
+    "sensitive_count": 0,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 1.0,
+    "n_distinct_ips": 2,
+    "source_ip": "10.0.5.71",
+    "actions": [
+      "QUERY_READ",
+      "LOGIN"
+    ],
+    "ml_anomaly_score": 13.0,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 9.1,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_2_12_14_44",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "timestamp": "2026-07-13T14:44:00",
+    "n_actions": 2,
+    "total_records": 17,
+    "sensitive_count": 0,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 1.0,
+    "n_distinct_ips": 2,
+    "source_ip": "10.0.4.79",
+    "actions": [
+      "LOGOUT",
+      "LOGIN"
+    ],
+    "ml_anomaly_score": 13.0,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 9.1,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_2_8_16_28",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "timestamp": "2026-07-09T16:28:00",
+    "n_actions": 2,
+    "total_records": 30,
+    "sensitive_count": 0,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 1.0,
+    "n_distinct_ips": 2,
+    "source_ip": "10.0.1.166",
+    "actions": [
+      "QUERY_READ",
+      "LOGIN"
+    ],
+    "ml_anomaly_score": 12.7,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 8.9,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_1_7_12_4",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "timestamp": "2026-07-08T12:04:00",
+    "n_actions": 3,
+    "total_records": 17,
+    "sensitive_count": 1,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 2.0,
+    "n_distinct_ips": 3,
+    "source_ip": "10.0.2.202",
+    "actions": [
+      "LOGIN",
+      "PASSWORD_RESET",
+      "LOGIN"
+    ],
+    "ml_anomaly_score": 12.4,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 8.7,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_1_0_13_9",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "timestamp": "2026-07-01T13:09:00",
+    "n_actions": 4,
+    "total_records": 33,
+    "sensitive_count": 1,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 3.0,
+    "n_distinct_ips": 4,
+    "source_ip": "10.0.4.25",
+    "actions": [
+      "LOGIN",
+      "QUERY_EXPORT",
+      "LOGIN",
+      "QUERY_READ"
+    ],
+    "ml_anomaly_score": 12.2,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 8.5,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_vendor_1_6_10_19",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "timestamp": "2026-07-07T10:19:00",
+    "n_actions": 2,
+    "total_records": 23,
+    "sensitive_count": 0,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 1.0,
+    "n_distinct_ips": 2,
+    "source_ip": "10.0.5.35",
+    "actions": [
+      "LOGIN",
+      "QUERY_READ"
+    ],
+    "ml_anomaly_score": 12.2,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 8.5,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_1_10_14_42",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "timestamp": "2026-07-11T14:42:00",
+    "n_actions": 2,
+    "total_records": 24,
+    "sensitive_count": 0,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 1.0,
+    "n_distinct_ips": 2,
+    "source_ip": "10.0.3.229",
+    "actions": [
+      "LOGOUT",
+      "QUERY_READ"
+    ],
+    "ml_anomaly_score": 11.2,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 7.8,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_1_7_11_7",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "timestamp": "2026-07-08T11:07:00",
+    "n_actions": 3,
+    "total_records": 18,
+    "sensitive_count": 1,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 2.0,
+    "n_distinct_ips": 3,
+    "source_ip": "10.0.2.151",
+    "actions": [
+      "LOGIN",
+      "QUERY_EXPORT",
+      "LOGIN"
+    ],
+    "ml_anomaly_score": 11.0,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 7.7,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_support_1_9_15_58",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-10T15:58:00",
+    "n_actions": 4,
+    "total_records": 49,
+    "sensitive_count": 1,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 3.0,
+    "n_distinct_ips": 4,
+    "source_ip": "10.0.2.157",
+    "actions": [
+      "QUERY_READ",
+      "QUERY_EXPORT",
+      "QUERY_READ",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 10.7,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 7.5,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_sysadmin_1_0_16_55",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "timestamp": "2026-07-01T16:55:00",
+    "n_actions": 2,
+    "total_records": 29,
+    "sensitive_count": 0,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 1.0,
+    "n_distinct_ips": 2,
+    "source_ip": "10.0.3.197",
+    "actions": [
+      "LOGOUT",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 10.1,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 7.1,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_vendor_1_3_15_53",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "timestamp": "2026-07-04T15:53:00",
+    "n_actions": 2,
+    "total_records": 29,
+    "sensitive_count": 0,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 1.0,
+    "n_distinct_ips": 2,
+    "source_ip": "10.0.5.207",
+    "actions": [
+      "LOGOUT",
+      "LOGIN"
+    ],
+    "ml_anomaly_score": 10.1,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 7.1,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_2_9_11_18",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-10T11:18:00",
+    "n_actions": 2,
+    "total_records": 18,
+    "sensitive_count": 0,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 1.0,
+    "n_distinct_ips": 2,
+    "source_ip": "10.0.2.147",
+    "actions": [
+      "LOGOUT",
+      "QUERY_READ"
+    ],
+    "ml_anomaly_score": 10.2,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 7.1,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_support_1_10_15_19",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-11T15:19:00",
+    "n_actions": 2,
+    "total_records": 18,
+    "sensitive_count": 0,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 1.0,
+    "n_distinct_ips": 2,
+    "source_ip": "10.0.2.113",
+    "actions": [
+      "LOGOUT",
+      "QUERY_READ"
+    ],
+    "ml_anomaly_score": 10.2,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 7.1,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_2_11_9_23",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-12T09:23:00",
+    "n_actions": 2,
+    "total_records": 20,
+    "sensitive_count": 0,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 1.0,
+    "n_distinct_ips": 2,
+    "source_ip": "10.0.3.204",
+    "actions": [
+      "QUERY_READ",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 10.1,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 7.1,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_sysadmin_1_12_11_48",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "timestamp": "2026-07-13T11:48:00",
+    "n_actions": 2,
+    "total_records": 18,
+    "sensitive_count": 0,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 1.0,
+    "n_distinct_ips": 2,
+    "source_ip": "10.0.5.181",
+    "actions": [
+      "LOGOUT",
+      "QUERY_READ"
+    ],
+    "ml_anomaly_score": 10.2,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 7.1,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_1_0_12_32",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "timestamp": "2026-07-01T12:32:00",
+    "n_actions": 3,
+    "total_records": 43,
+    "sensitive_count": 1,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 2.0,
+    "n_distinct_ips": 3,
+    "source_ip": "10.0.4.57",
+    "actions": [
+      "LOGOUT",
+      "CONFIG_CHANGE",
+      "LOGIN"
+    ],
+    "ml_anomaly_score": 10.0,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 7.0,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_1_3_12_24",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "timestamp": "2026-07-04T12:24:00",
+    "n_actions": 3,
+    "total_records": 43,
+    "sensitive_count": 1,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 2.0,
+    "n_distinct_ips": 3,
+    "source_ip": "10.0.4.85",
+    "actions": [
+      "LOGIN",
+      "PASSWORD_RESET",
+      "LOGIN"
+    ],
+    "ml_anomaly_score": 10.0,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 7.0,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_1_12_11_59",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "timestamp": "2026-07-13T11:59:00",
+    "n_actions": 2,
+    "total_records": 21,
+    "sensitive_count": 0,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 1.0,
+    "n_distinct_ips": 2,
+    "source_ip": "10.0.5.155",
+    "actions": [
+      "LOGIN",
+      "LOGIN"
+    ],
+    "ml_anomaly_score": 10.0,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 7.0,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_sysadmin_1_1_13_59",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "timestamp": "2026-07-02T13:59:00",
+    "n_actions": 3,
+    "total_records": 19,
+    "sensitive_count": 1,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 2.0,
+    "n_distinct_ips": 3,
+    "source_ip": "10.0.2.68",
+    "actions": [
+      "LOGOUT",
+      "CONFIG_CHANGE",
+      "QUERY_READ"
+    ],
+    "ml_anomaly_score": 9.9,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 6.9,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_1_2_11_2",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "timestamp": "2026-07-03T11:02:00",
+    "n_actions": 4,
+    "total_records": 38,
+    "sensitive_count": 1,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 3.0,
+    "n_distinct_ips": 4,
+    "source_ip": "10.0.2.175",
+    "actions": [
+      "LOGIN",
+      "QUERY_READ",
+      "PASSWORD_RESET",
+      "LOGIN"
+    ],
+    "ml_anomaly_score": 9.6,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 6.7,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_support_1_4_16_44",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-05T16:44:00",
+    "n_actions": 4,
+    "total_records": 46,
+    "sensitive_count": 1,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 3.0,
+    "n_distinct_ips": 4,
+    "source_ip": "10.0.3.181",
+    "actions": [
+      "LOGIN",
+      "QUERY_EXPORT",
+      "QUERY_READ",
+      "LOGIN"
+    ],
+    "ml_anomaly_score": 9.4,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 6.6,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_2_7_14_42",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-08T14:42:00",
+    "n_actions": 4,
+    "total_records": 42,
+    "sensitive_count": 1,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 3.0,
+    "n_distinct_ips": 4,
+    "source_ip": "10.0.1.24",
+    "actions": [
+      "LOGIN",
+      "LOGIN",
+      "QUERY_EXPORT",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 9.3,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 6.5,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_1_2_11_56",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "timestamp": "2026-07-03T11:56:00",
+    "n_actions": 2,
+    "total_records": 19,
+    "sensitive_count": 0,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 1.0,
+    "n_distinct_ips": 2,
+    "source_ip": "10.0.4.206",
+    "actions": [
+      "LOGIN",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 9.1,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 6.4,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_1_6_13_29",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "timestamp": "2026-07-07T13:29:00",
+    "n_actions": 2,
+    "total_records": 25,
+    "sensitive_count": 0,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 1.0,
+    "n_distinct_ips": 2,
+    "source_ip": "10.0.5.41",
+    "actions": [
+      "QUERY_READ",
+      "LOGIN"
+    ],
+    "ml_anomaly_score": 9.1,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 6.4,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_vendor_1_9_11_18",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "timestamp": "2026-07-10T11:18:00",
+    "n_actions": 2,
+    "total_records": 25,
+    "sensitive_count": 0,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 1.0,
+    "n_distinct_ips": 2,
+    "source_ip": "10.0.3.32",
+    "actions": [
+      "LOGOUT",
+      "QUERY_READ"
+    ],
+    "ml_anomaly_score": 9.1,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 6.4,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_support_1_10_12_9",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-11T12:09:00",
+    "n_actions": 2,
+    "total_records": 19,
+    "sensitive_count": 0,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 1.0,
+    "n_distinct_ips": 2,
+    "source_ip": "10.0.5.108",
+    "actions": [
+      "QUERY_READ",
+      "LOGIN"
+    ],
+    "ml_anomaly_score": 9.1,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 6.4,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_support_1_11_18_15",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-12T18:15:00",
+    "n_actions": 2,
+    "total_records": 19,
+    "sensitive_count": 0,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 1.0,
+    "n_distinct_ips": 2,
+    "source_ip": "10.0.2.164",
+    "actions": [
+      "LOGOUT",
+      "LOGIN"
+    ],
+    "ml_anomaly_score": 9.1,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 6.4,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_vendor_1_6_15_44",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "timestamp": "2026-07-07T15:44:00",
+    "n_actions": 3,
+    "total_records": 20,
+    "sensitive_count": 1,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 2.0,
+    "n_distinct_ips": 3,
+    "source_ip": "10.0.4.158",
+    "actions": [
+      "QUERY_READ",
+      "CONFIG_CHANGE",
+      "QUERY_READ"
+    ],
+    "ml_anomaly_score": 9.0,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 6.3,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_vendor_1_3_14_27",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "timestamp": "2026-07-04T14:27:00",
+    "n_actions": 2,
+    "total_records": 27,
+    "sensitive_count": 0,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 1.0,
+    "n_distinct_ips": 2,
+    "source_ip": "10.0.1.218",
+    "actions": [
+      "LOGOUT",
+      "QUERY_READ"
+    ],
+    "ml_anomaly_score": 8.1,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 5.7,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_sysadmin_1_13_14_35",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "timestamp": "2026-07-14T14:35:00",
+    "n_actions": 2,
+    "total_records": 27,
+    "sensitive_count": 0,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 1.0,
+    "n_distinct_ips": 2,
+    "source_ip": "10.0.5.82",
+    "actions": [
+      "QUERY_READ",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 8.1,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 5.7,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_sysadmin_1_13_15_54",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "timestamp": "2026-07-14T15:54:00",
+    "n_actions": 2,
+    "total_records": 27,
+    "sensitive_count": 0,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 1.0,
+    "n_distinct_ips": 2,
+    "source_ip": "10.0.1.69",
+    "actions": [
+      "LOGOUT",
+      "QUERY_READ"
+    ],
+    "ml_anomaly_score": 8.1,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 5.7,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_vendor_1_5_12_59",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "timestamp": "2026-07-06T12:59:00",
+    "n_actions": 2,
+    "total_records": 26,
+    "sensitive_count": 0,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 1.0,
+    "n_distinct_ips": 2,
+    "source_ip": "10.0.5.149",
+    "actions": [
+      "QUERY_READ",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 8.0,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 5.6,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_1_11_14_35",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "timestamp": "2026-07-12T14:35:00",
+    "n_actions": 2,
+    "total_records": 26,
+    "sensitive_count": 0,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 1.0,
+    "n_distinct_ips": 2,
+    "source_ip": "10.0.4.196",
+    "actions": [
+      "QUERY_READ",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 8.0,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 5.6,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_sysadmin_1_1_11_23",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "timestamp": "2026-07-02T11:23:00",
+    "n_actions": 3,
+    "total_records": 23,
+    "sensitive_count": 1,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 2.0,
+    "n_distinct_ips": 3,
+    "source_ip": "10.0.3.157",
+    "actions": [
+      "QUERY_READ",
+      "PASSWORD_RESET",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 7.8,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 5.5,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_2_2_17_7",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-03T17:07:00",
+    "n_actions": 3,
+    "total_records": 23,
+    "sensitive_count": 1,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 2.0,
+    "n_distinct_ips": 3,
+    "source_ip": "10.0.4.1",
+    "actions": [
+      "QUERY_READ",
+      "PASSWORD_RESET",
+      "QUERY_READ"
+    ],
+    "ml_anomaly_score": 7.8,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 5.5,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_1_9_10_1",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "timestamp": "2026-07-10T10:01:00",
+    "n_actions": 3,
+    "total_records": 26,
+    "sensitive_count": 1,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 2.0,
+    "n_distinct_ips": 3,
+    "source_ip": "10.0.5.136",
+    "actions": [
+      "LOGIN",
+      "CONFIG_CHANGE",
+      "QUERY_READ"
+    ],
+    "ml_anomaly_score": 5.8,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 4.1,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_sysadmin_1_2_8_19",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "timestamp": "2026-07-03T08:19:00",
+    "n_actions": 3,
+    "total_records": 41,
+    "sensitive_count": 1,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 2.0,
+    "n_distinct_ips": 3,
+    "source_ip": "10.0.5.168",
+    "actions": [
+      "QUERY_READ",
+      "QUERY_EXPORT",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 5.7,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 4.0,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_sysadmin_1_10_16_41",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "IAM_PAM_Console",
+    "timestamp": "2026-07-11T16:41:00",
+    "n_actions": 3,
+    "total_records": 41,
+    "sensitive_count": 1,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 2.0,
+    "n_distinct_ips": 3,
+    "source_ip": "10.0.5.87",
+    "actions": [
+      "LOGIN",
+      "PASSWORD_RESET",
+      "LOGIN"
+    ],
+    "ml_anomaly_score": 5.7,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 4.0,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_2_12_14_50",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-13T14:50:00",
+    "n_actions": 3,
+    "total_records": 41,
+    "sensitive_count": 1,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 2.0,
+    "n_distinct_ips": 3,
+    "source_ip": "10.0.4.212",
+    "actions": [
+      "LOGIN",
+      "CONFIG_CHANGE",
+      "QUERY_READ"
+    ],
+    "ml_anomaly_score": 5.7,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 4.0,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_sysadmin_1_6_13_47",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "timestamp": "2026-07-07T13:47:00",
+    "n_actions": 3,
+    "total_records": 28,
+    "sensitive_count": 1,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 2.0,
+    "n_distinct_ips": 3,
+    "source_ip": "10.0.5.225",
+    "actions": [
+      "LOGIN",
+      "QUERY_EXPORT",
+      "QUERY_READ"
+    ],
+    "ml_anomaly_score": 3.6,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 2.5,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_support_1_3_18_17",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-04T18:17:00",
+    "n_actions": 3,
+    "total_records": 39,
+    "sensitive_count": 1,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 2.0,
+    "n_distinct_ips": 3,
+    "source_ip": "10.0.4.63",
+    "actions": [
+      "LOGIN",
+      "CONFIG_CHANGE",
+      "QUERY_READ"
+    ],
+    "ml_anomaly_score": 3.4,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 2.4,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_2_1_11_4",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "timestamp": "2026-07-02T11:04:00",
+    "n_actions": 3,
+    "total_records": 38,
+    "sensitive_count": 1,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 2.0,
+    "n_distinct_ips": 3,
+    "source_ip": "10.0.5.64",
+    "actions": [
+      "QUERY_READ",
+      "PASSWORD_RESET",
+      "LOGIN"
+    ],
+    "ml_anomaly_score": 2.7,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 1.9,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_2_2_9_7",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-03T09:07:00",
+    "n_actions": 3,
+    "total_records": 37,
+    "sensitive_count": 1,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 2.0,
+    "n_distinct_ips": 3,
+    "source_ip": "10.0.1.28",
+    "actions": [
+      "LOGOUT",
+      "PASSWORD_RESET",
+      "QUERY_READ"
+    ],
+    "ml_anomaly_score": 1.3,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 0.9,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_2_4_13_19",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-05T13:19:00",
+    "n_actions": 3,
+    "total_records": 29,
+    "sensitive_count": 1,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 2.0,
+    "n_distinct_ips": 3,
+    "source_ip": "10.0.3.31",
+    "actions": [
+      "LOGIN",
+      "PASSWORD_RESET",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 1.3,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 0.9,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_1_8_14_14",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "timestamp": "2026-07-09T14:14:00",
+    "n_actions": 3,
+    "total_records": 29,
+    "sensitive_count": 1,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 2.0,
+    "n_distinct_ips": 3,
+    "source_ip": "10.0.1.136",
+    "actions": [
+      "LOGIN",
+      "PASSWORD_RESET",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 1.3,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 0.9,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_2_12_11_30",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-13T11:30:00",
+    "n_actions": 3,
+    "total_records": 37,
+    "sensitive_count": 1,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 2.0,
+    "n_distinct_ips": 3,
+    "source_ip": "10.0.4.61",
+    "actions": [
+      "LOGIN",
+      "CONFIG_CHANGE",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 1.3,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 0.9,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_1_8_11_16",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "timestamp": "2026-07-09T11:16:00",
+    "n_actions": 3,
+    "total_records": 35,
+    "sensitive_count": 1,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 2.0,
+    "n_distinct_ips": 3,
+    "source_ip": "10.0.1.46",
+    "actions": [
+      "LOGOUT",
+      "CONFIG_CHANGE",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 1.1,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 0.8,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_2_13_9_25",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-14T09:25:00",
+    "n_actions": 3,
+    "total_records": 36,
+    "sensitive_count": 1,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 2.0,
+    "n_distinct_ips": 3,
+    "source_ip": "10.0.1.36",
+    "actions": [
+      "LOGOUT",
+      "PASSWORD_RESET",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 1.0,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 0.7,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_support_1_0_11_16",
+    "user_id": "u_support_1",
+    "role": "Support",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-01T11:16:00",
+    "n_actions": 3,
+    "total_records": 30,
+    "sensitive_count": 1,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 2.0,
+    "n_distinct_ips": 3,
+    "source_ip": "10.0.3.103",
+    "actions": [
+      "LOGOUT",
+      "QUERY_EXPORT",
+      "LOGIN"
+    ],
+    "ml_anomaly_score": 0.7,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 0.5,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_vendor_1_3_14_47",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "timestamp": "2026-07-04T14:47:00",
+    "n_actions": 3,
+    "total_records": 30,
+    "sensitive_count": 1,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 2.0,
+    "n_distinct_ips": 3,
+    "source_ip": "10.0.5.7",
+    "actions": [
+      "QUERY_READ",
+      "QUERY_EXPORT",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 0.7,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 0.5,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_2_7_15_6",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "timestamp": "2026-07-08T15:06:00",
+    "n_actions": 3,
+    "total_records": 34,
+    "sensitive_count": 1,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 2.0,
+    "n_distinct_ips": 3,
+    "source_ip": "10.0.2.106",
+    "actions": [
+      "QUERY_READ",
+      "QUERY_EXPORT",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 0.4,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 0.3,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_2_1_9_5",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "CoreBanking_DB",
+    "timestamp": "2026-07-02T09:05:00",
+    "n_actions": 3,
+    "total_records": 31,
+    "sensitive_count": 1,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 2.0,
+    "n_distinct_ips": 3,
+    "source_ip": "10.0.4.55",
+    "actions": [
+      "QUERY_READ",
+      "CONFIG_CHANGE",
+      "LOGIN"
+    ],
+    "ml_anomaly_score": 0.1,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 0.1,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_1_6_11_15",
+    "user_id": "u_dba_1",
+    "role": "DB_Admin",
+    "system": "Backup_Server",
+    "timestamp": "2026-07-07T11:15:00",
+    "n_actions": 3,
+    "total_records": 31,
+    "sensitive_count": 1,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 2.0,
+    "n_distinct_ips": 3,
+    "source_ip": "10.0.1.157",
+    "actions": [
+      "LOGIN",
+      "CONFIG_CHANGE",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 0.1,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 0.1,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_dba_2_0_16_40",
+    "user_id": "u_dba_2",
+    "role": "DB_Admin",
+    "system": "Customer_Data_Store",
+    "timestamp": "2026-07-01T16:40:00",
+    "n_actions": 3,
+    "total_records": 33,
+    "sensitive_count": 1,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 2.0,
+    "n_distinct_ips": 3,
+    "source_ip": "10.0.2.172",
+    "actions": [
+      "QUERY_READ",
+      "QUERY_EXPORT",
+      "LOGIN"
+    ],
+    "ml_anomaly_score": 0.0,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 0.0,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_sysadmin_1_4_9_35",
+    "user_id": "u_sysadmin_1",
+    "role": "Sys_Admin",
+    "system": "VPN_Gateway",
+    "timestamp": "2026-07-05T09:35:00",
+    "n_actions": 3,
+    "total_records": 33,
+    "sensitive_count": 1,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 2.0,
+    "n_distinct_ips": 3,
+    "source_ip": "10.0.4.233",
+    "actions": [
+      "LOGOUT",
+      "CONFIG_CHANGE",
+      "QUERY_READ"
+    ],
+    "ml_anomaly_score": 0.0,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 0.0,
+    "risk_band": "Low"
+  },
+  {
+    "session_id": "u_vendor_1_11_15_3",
+    "user_id": "u_vendor_1",
+    "role": "Vendor",
+    "system": "Payment_Gateway",
+    "timestamp": "2026-07-12T15:03:00",
+    "n_actions": 3,
+    "total_records": 33,
+    "sensitive_count": 1,
+    "off_hours": 0,
+    "off_scope_systems": 0,
+    "duration_min": 2.0,
+    "n_distinct_ips": 3,
+    "source_ip": "10.0.4.135",
+    "actions": [
+      "LOGOUT",
+      "CONFIG_CHANGE",
+      "LOGOUT"
+    ],
+    "ml_anomaly_score": 0.0,
+    "rule_bonus": 0,
+    "reasons": [
+      "No unusual behavioral or rule-based signals detected"
+    ],
+    "risk_score": 0.0,
+    "risk_band": "Low"
+  }
+]
